@@ -208,7 +208,12 @@
   function wireLightbox() {
     $$("#lightbox [data-close]").forEach(el => el.addEventListener("click", closeLightbox));
     document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("#lightbox").hidden) closeLightbox(); });
-    const fromHash = () => { const m = location.hash.match(/^#tool-(.+)/); if (m && byId[m[1]]) openLightbox(m[1]); };
+    const fromHash = () => {
+      const match = location.hash.match(/^#tool-(.+)/);
+      if (!match) return;
+      const id = match[1] === "baoyu-design" ? "open-artifact" : match[1];
+      openLightbox(id);
+    };
     addEventListener("hashchange", fromHash);
     fromHash();
   }
