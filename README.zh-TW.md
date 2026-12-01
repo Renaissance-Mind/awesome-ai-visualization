@@ -34,6 +34,7 @@
 | [Oil Slide](https://github.com/oil-oil/oil-slide) | 將確認後的設計稿重建為 HTML 投影片及文字可編輯的 PowerPoint，也支援直式輪播圖。 |
 | [Open Artifact](https://github.com/JimLiu/open-artifact) | 原收錄名稱為 baoyu-design。現在可在本機編輯投影片、白板及儀表板，並將註解傳回 Agent。 |
 | [Paper2Any](https://github.com/OpenDCAI/Paper2Any) | 儲存庫保留原版論文製圖與投影片工作流程。作者另行開發的 Nexus Office 是獨立的託管產品。 |
+| [Azure Architecture Diagram Builder](https://aka.ms/diagram-builder) | 公開展示站維護中，GitHub 已限制原始碼儲存庫的存取。維護者尚未公布重新開放的日期。 |
 
 ## ✨ 推薦使用方式
 
@@ -243,7 +244,7 @@
 | [eval-layer](https://github.com/erezweinstein5/eval-layer) [![Star](https://img.shields.io/github/stars/erezweinstein5/eval-layer?style=flat&logo=github&label=Star)](https://github.com/erezweinstein5/eval-layer/stargazers) | Codebase / Code/technical text / Data/tables | Agent skill | Evidence table / Long report / Chart/dashboard / Web/interactive page | Agent host / Local runtime / Model API / Code analysis / Rendering/export / Templates/assets |
 | [codebase-mindmap](https://github.com/UnitedDiagram/code-mindmap-skill) [![Star](https://img.shields.io/github/stars/UnitedDiagram/code-mindmap-skill?style=flat&logo=github&label=Star)](https://github.com/UnitedDiagram/code-mindmap-skill/stargazers) | Codebase / Code/technical text | Agent skill | Code map/Repo Wiki / Mind map/knowledge map / Web/interactive page | Agent host / Local runtime / Code analysis / Rendering/export |
 | [Mellos Mapping](https://github.com/GuangminJu/mellos-mapping) [![Star](https://img.shields.io/github/stars/GuangminJu/mellos-mapping?style=flat&logo=github&label=Star)](https://github.com/GuangminJu/mellos-mapping/stargazers) | 程式碼庫 / 代碼/技術描述 / 文字/想法 | MCP Server / Agent Skill | 代碼地圖/Repo Wiki / 架構圖/流程圖 / 表格/時間線 | MCP Client / Agent 宿主 / 本機語言環境 / 代碼分析工具 / 渲染/匯出 |
-| [Azure Architecture Diagram Builder](https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder) [![Star](https://img.shields.io/github/stars/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder?style=flat&logo=github&label=Star)](https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/stargazers) | 文字/想法 / 代碼/技術描述 / DSL/代碼 / 任意/多來源 | MCP Server / 開源應用/框架 | 架構圖/流程圖 / 白板/心智圖 / SVG/PNG/PDF / 結構化資料/Markdown | 瀏覽器/帳號 / 模型 API / MCP Client / 外部檢索/資料來源 / 渲染/匯出 / 範本/素材 |
+| [Azure Architecture Diagram Builder](https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder) [![Star](https://img.shields.io/github/stars/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder?style=flat&logo=github&label=Star)](https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/stargazers) · [服務狀態](https://aka.ms/diagram-builder) | 文字/想法 / 代碼/技術描述 / DSL/代碼 / 任意/多來源 | MCP Server / 開源應用/框架 | 架構圖/流程圖 / 白板/心智圖 / SVG/PNG/PDF / 結構化資料/Markdown | 瀏覽器/帳號 / 模型 API / MCP Client / 外部檢索/資料來源 / 渲染/匯出 / 範本/素材 |
 
 ### 資料、表格與業務指標
 

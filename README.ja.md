@@ -36,6 +36,7 @@
 | [Oil Slide](https://github.com/oil-oil/oil-slide) | 承認したデザイン案から HTML スライドと文字を編集できる PowerPoint を作成する。縦型のカルーセルにも対応。 |
 | [Open Artifact](https://github.com/JimLiu/open-artifact) | 旧掲載名は baoyu-design。スライド、ホワイトボード、ダッシュボードをローカルで編集し、コメントをエージェントに返せる。 |
 | [Paper2Any](https://github.com/OpenDCAI/Paper2Any) | リポジトリには論文から図やスライドを作る従来版を収録。開発元は別のホスティングサービス Nexus Office を開発している。 |
+| [Azure Architecture Diagram Builder](https://aka.ms/diagram-builder) | 公開デモはメンテナンス中で、GitHub ではリポジトリへのアクセスが制限されている。一般公開の再開日は未定。 |
 
 ## ✨ 推奨される使い方
 
@@ -245,7 +246,7 @@ PDF、Office ファイル、Webページ、個人文書、チームのナレッ�
 | [eval-layer](https://github.com/erezweinstein5/eval-layer) [![Star](https://img.shields.io/github/stars/erezweinstein5/eval-layer?style=flat&logo=github&label=Star)](https://github.com/erezweinstein5/eval-layer/stargazers) | Codebase / Code/technical text / Data/tables | Agent skill | Evidence table / Long report / Chart/dashboard / Web/interactive page | Agent host / Local runtime / Model API / Code analysis / Rendering/export / Templates/assets |
 | [codebase-mindmap](https://github.com/UnitedDiagram/code-mindmap-skill) [![Star](https://img.shields.io/github/stars/UnitedDiagram/code-mindmap-skill?style=flat&logo=github&label=Star)](https://github.com/UnitedDiagram/code-mindmap-skill/stargazers) | Codebase / Code/technical text | Agent skill | Code map/Repo Wiki / Mind map/knowledge map / Web/interactive page | Agent host / Local runtime / Code analysis / Rendering/export |
 | [Mellos Mapping](https://github.com/GuangminJu/mellos-mapping) [![Star](https://img.shields.io/github/stars/GuangminJu/mellos-mapping?style=flat&logo=github&label=Star)](https://github.com/GuangminJu/mellos-mapping/stargazers) | コードベース / コード/技術文書 / テキスト/アイデア | MCP Server / Agent Skill | コードマップ/Repo Wiki / アーキテクチャ/フロー図 / 表/タイムライン | MCP クライアント / Agent ホスト / ローカル実行環境 / コード分析 / レンダリング/エクスポート |
-| [Azure Architecture Diagram Builder](https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder) [![Star](https://img.shields.io/github/stars/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder?style=flat&logo=github&label=Star)](https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/stargazers) | テキスト/アイデア / コード/技術文書 / DSL/コード / 任意/複数ソース | MCP Server / オープンソースアプリ/フレームワーク | アーキテクチャ/フロー図 / ホワイトボード/マインドマップ / SVG/PNG/PDF / 構造化データ/Markdown | ブラウザ/アカウント / モデル API / MCP クライアント / 外部検索/データ / レンダリング/エクスポート / テンプレート/素材 |
+| [Azure Architecture Diagram Builder](https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder) [![Star](https://img.shields.io/github/stars/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder?style=flat&logo=github&label=Star)](https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/stargazers) · [稼働状況](https://aka.ms/diagram-builder) | テキスト/アイデア / コード/技術文書 / DSL/コード / 任意/複数ソース | MCP Server / オープンソースアプリ/フレームワーク | アーキテクチャ/フロー図 / ホワイトボード/マインドマップ / SVG/PNG/PDF / 構造化データ/Markdown | ブラウザ/アカウント / モデル API / MCP クライアント / 外部検索/データ / レンダリング/エクスポート / テンプレート/素材 |
 
 ### データ・表・ビジネスメトリクス
 

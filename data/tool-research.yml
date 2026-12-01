@@ -1,4 +1,4 @@
-generated_at: '2026-12-01T20:21:48+00:00'
+generated_at: '2026-12-01T20:36:59+00:00'
 source_catalog: data/catalog.yml
 scope: Official project URLs, GitHub README/skill files, and catalog homepages. Stored as research data, not rendered in README.
 schema:
@@ -12,10 +12,10 @@ schema:
 summary:
   entries: 908
   fetched_sources_ok: 1208
-  fetched_sources_failed: 60
-  official_examples: 1942
+  fetched_sources_failed: 62
+  official_examples: 1940
   official_effect_assets: 2351
-  official_docs: 2280
+  official_docs: 2276
 entries:
 - name: Paper2Any
   category: paper-visualization
@@ -36170,104 +36170,68 @@ entries:
   - 外部检索/数据源
   - 渲染/导出
   - 模板/素材
-  catalog_note: AI-powered Azure architecture design app and MCP server that converts natural-language or imported architecture
-    images into editable topology and whiteboard-style diagrams, cost estimates, WAF validation, deployment guides, and IaC
-    outputs.
+  catalog_note: The official demo is offline for an upgrade. The maintainer lists Microsoft employees first for early access
+    and has announced no date for wider access. GitHub blocks access to the previously published repository. The author documented
+    an app and MCP server that turned text or imported architecture images into editable Azure diagrams, cost estimates and
+    deployment guides. The recorded stars and MIT license describe the July 2026 snapshot.
   fetched_sources:
   - kind: github_readme
-    url: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-    final_url: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-    status: 200
+    url: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/readme.md
+    final_url: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/readme.md
+    status: 404
     content_type: text/plain
-    title: Azure Architecture Diagram Builder
-    bytes: 66667
+    attempted_urls:
+    - url: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
+      status: 404
+    - url: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/Readme.md
+      status: 404
+    - url: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.rst
+      status: 404
+    - url: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README
+      status: 404
+    - url: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/readme.md
+      status: 404
+    error: HTTP 404
   - kind: homepage
-    url: https://azure-diagram-builder-vnet.thankfulbeach-7e8f01bc.eastus2.azurecontainerapps.io/
-    final_url: https://azure-diagram-builder-vnet.thankfulbeach-7e8f01bc.eastus2.azurecontainerapps.io/
+    url: https://wonderful-glacier-0ac28480f.5.azurestaticapps.net/
+    final_url: https://wonderful-glacier-0ac28480f.5.azurestaticapps.net/
     status: 200
     content_type: text/html
-    title: Azure Architecture Diagram Builder
-    bytes: 481
-  official_examples:
-  - kind: demo
-    title: Live Demo
-    url: https://azure-diagram-builder.yellowmushroom-f11e57c2.eastus2.azurecontainerapps.io
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  - kind: template
-    title: 'Layout Engines: Dagre vs ELK'
-    url: https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/LAYOUT_ENGINES_COMPARISON.md
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
+    title: Azure Architecture Diagram Builder — Under Maintenance
+    bytes: 4799
+  - url: https://techcommunity.microsoft.com/blog/azurearchitectureblog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590
+    final_url: https://techcommunity.microsoft.com/blog/azurearchitectureblog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590
+    status: 200
+    content_type: text/html
+    bytes: 634917
+    kind: author_article
+    title: 'Beyond the Canvas: The Azure Architecture Diagram Builder Becomes Agent-Ready | Microsoft Community Hub'
+  - url: https://api.github.com/repos/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder
+    final_url: https://api.github.com/repositories/1384179381
+    status: 403
+    content_type: application/json
+    bytes: 136
+    kind: github_api
+    title: Repository access blocked
+    block_reason: tos
   official_docs:
   - kind: docs
-    title: Documentation
-    url: https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/ARCHITECTURE.md
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
+    title: Current service availability and early access
+    url: https://aka.ms/diagram-builder
+    source: https://wonderful-glacier-0ac28480f.5.azurestaticapps.net/
   - kind: docs
-    title: Regional Pricing
-    url: https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/REGIONAL_PRICING_IMPLEMENTATION.md
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  - kind: docs
-    title: Services Pricing
-    url: https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/services_pricing.md
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  - kind: docs
-    title: Icon Mapping
-    url: https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/ICON_MAPPING.md
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  - kind: docs
-    title: Microsoft's usage guidelines
-    url: https://docs.microsoft.com/en-us/azure/architecture/icons/
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  - kind: docs
-    title: Microsoft's Trademark & Brand Guidelines
-    url: https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks/usage/general
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
+    title: Original diagram and MCP workflows, described by the author
+    url: https://techcommunity.microsoft.com/blog/azurearchitectureblog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590
+    source: https://techcommunity.microsoft.com/blog/azurearchitectureblog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590
   official_links:
-  - kind: demo
-    title: Live Demo
-    url: https://azure-diagram-builder.yellowmushroom-f11e57c2.eastus2.azurecontainerapps.io
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
   - kind: docs
-    title: Documentation
-    url: https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/ARCHITECTURE.md
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  - kind: template
-    title: 'Layout Engines: Dagre vs ELK'
-    url: https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/LAYOUT_ENGINES_COMPARISON.md
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
+    title: Current service availability and early access
+    url: https://aka.ms/diagram-builder
+    source: https://wonderful-glacier-0ac28480f.5.azurestaticapps.net/
   - kind: docs
-    title: Regional Pricing
-    url: https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/REGIONAL_PRICING_IMPLEMENTATION.md
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  - kind: docs
-    title: Services Pricing
-    url: https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/services_pricing.md
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  - kind: docs
-    title: Icon Mapping
-    url: https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/ICON_MAPPING.md
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  - kind: docs
-    title: Microsoft's usage guidelines
-    url: https://docs.microsoft.com/en-us/azure/architecture/icons/
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  - kind: docs
-    title: Microsoft's Trademark & Brand Guidelines
-    url: https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks/usage/general
-    source: https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md
-  source_headings:
-  - Azure Architecture Diagram Builder
-  - ✏️ Blueprint Diagrams (BETA)
-  - 📋 ARM Template Import
-  - 🎨 Professional Diagramming
-  - preferred; key optional). The /api/openai and /api/docs-search routes are
-  - 📚 Usage Guide
-  - Creating Diagrams
-  - 'Method 3: ARM Template Import'
-  - 📖 Documentation
-  - 🎨 Diagram rendering polish
-  - June 2026 — Blueprint Diagrams (BETA) & 12-Model Lineup
-  - 🖼️ Export Diagram as PowerPoint Slide (new)
+    title: Original diagram and MCP workflows, described by the author
+    url: https://techcommunity.microsoft.com/blog/azurearchitectureblog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590
+    source: https://techcommunity.microsoft.com/blog/azurearchitectureblog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590
 - name: Emboss
   category: research-report
   surface: library

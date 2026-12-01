@@ -15466,13 +15466,13 @@
     "Azure Architecture Diagram Builder": {
       "name": "Azure Architecture Diagram Builder",
       "url": "https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder",
-      "sourceHash": "185f3e9c18dc849616f333cd4509de5e88a2175ba1083805eba0340dc2b6d70b",
-      "generatedBy": "@cf/qwen/qwen3-30b-a3b-fp8",
-      "summary": "AI驱动的Azure架构设计工具，生成可编辑图表和部署指南",
-      "explanation": "将自然语言或导入的架构图片转换为可编辑的拓扑图、白板风格图表、成本估算、WAF验证、部署指南和IaC输出。",
+      "sourceHash": "5b2e5bf621ff0aad110253072151a3a42c8f7b535afbbb66742da15d15e65fe8",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "Azure 架构图工具的公开演示正在维护，源码仓库目前无法访问。",
+      "explanation": "原版应用和 MCP 服务可从文字或架构图片生成可编辑的 Azure 架构图，并提供成本估算和部署指南。维护者表示升级后将先向微软员工开放，尚未公布对合作伙伴和客户的开放日期。",
       "useCases": [
-        "将自然语言描述转换为Azure架构图",
-        "导入架构图片生成详细部署指南"
+        "查阅作者对旧版架构图工作流的说明",
+        "通过项目主页查看恢复开放的进度"
       ],
       "input": [
         "文本/想法",
@@ -15498,12 +15498,12 @@
         "渲染/导出",
         "模板/素材"
       ],
-      "originalDescription": "AI-powered Azure architecture design app and MCP server that converts natural-language or imported architecture images into editable topology and whiteboard-style diagrams, cost estimates, WAF validation, deployment guides, and IaC outputs.",
+      "originalDescription": "The official demo is offline for an upgrade. The maintainer lists Microsoft employees first for early access and has announced no date for wider access. GitHub blocks access to the previously published repository. The author documented an app and MCP server that turned text or imported architecture images into editable Azure diagrams, cost estimates and deployment guides. The recorded stars and MIT license describe the July 2026 snapshot.",
       "sources": [
         "https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder",
         "https://aka.ms/diagram-builder",
-        "https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md",
-        "https://azure-diagram-builder-vnet.thankfulbeach-7e8f01bc.eastus2.azurecontainerapps.io/"
+        "https://wonderful-glacier-0ac28480f.5.azurestaticapps.net/",
+        "https://techcommunity.microsoft.com/blog/azurearchitectureblog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590"
       ]
     },
     "Emboss": {
@@ -33745,7 +33745,7 @@
       ]
     }
   },
-  "generatedAt": "2026-12-01T20:27:20.698Z",
+  "generatedAt": "2026-12-01T20:38:12.354Z",
   "models": [
     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
     "@cf/qwen/qwen3-30b-a3b-fp8"

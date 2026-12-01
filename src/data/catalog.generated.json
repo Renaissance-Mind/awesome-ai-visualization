@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:21:48+00:00",
+  "generatedAt": "2026-12-01T20:36:59+00:00",
   "lastResearched": "2026-12-02",
   "sourceCatalog": "data/catalog.yml",
   "summary": {
@@ -7,9 +7,9 @@
     "openSource": 220,
     "saas": 81,
     "modelApi": 279,
-    "examples": 1942,
+    "examples": 1940,
     "effectAssets": 2351,
-    "docs": 2280
+    "docs": 2276
   },
   "facets": {
     "sourceTypes": {
@@ -37839,7 +37839,7 @@
       "stars": 43,
       "license": "MIT",
       "updated": "2026-07-30",
-      "note": "AI-powered Azure architecture design app and MCP server that converts natural-language or imported architecture images into editable topology and whiteboard-style diagrams, cost estimates, WAF validation, deployment guides, and IaC outputs.",
+      "note": "The official demo is offline for an upgrade. The maintainer lists Microsoft employees first for early access and has announced no date for wider access. GitHub blocks access to the previously published repository. The author documented an app and MCP server that turned text or imported architecture images into editable Azure diagrams, cost estimates and deployment guides. The recorded stars and MIT license describe the July 2026 snapshot.",
       "sourceTypes": [
         "文本/想法",
         "代码/技术描述",
@@ -37861,58 +37861,21 @@
       "docs": [
         {
           "kind": "docs",
-          "title": "Documentation",
-          "url": "https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/ARCHITECTURE.md",
-          "source": "https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md"
+          "title": "Current service availability and early access",
+          "url": "https://aka.ms/diagram-builder",
+          "source": "https://wonderful-glacier-0ac28480f.5.azurestaticapps.net/"
         },
         {
           "kind": "docs",
-          "title": "Regional Pricing",
-          "url": "https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/REGIONAL_PRICING_IMPLEMENTATION.md",
-          "source": "https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md"
-        },
-        {
-          "kind": "docs",
-          "title": "Services Pricing",
-          "url": "https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/services_pricing.md",
-          "source": "https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md"
-        },
-        {
-          "kind": "docs",
-          "title": "Icon Mapping",
-          "url": "https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/ICON_MAPPING.md",
-          "source": "https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md"
-        },
-        {
-          "kind": "docs",
-          "title": "Microsoft's usage guidelines",
-          "url": "https://docs.microsoft.com/en-us/azure/architecture/icons/",
-          "source": "https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md"
-        },
-        {
-          "kind": "docs",
-          "title": "Microsoft's Trademark & Brand Guidelines",
-          "url": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks/usage/general",
-          "source": "https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md"
+          "title": "Original diagram and MCP workflows, described by the author",
+          "url": "https://techcommunity.microsoft.com/blog/azurearchitectureblog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590",
+          "source": "https://techcommunity.microsoft.com/blog/azurearchitectureblog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590"
         }
       ],
-      "examples": [
-        {
-          "kind": "demo",
-          "title": "Live Demo",
-          "url": "https://azure-diagram-builder.yellowmushroom-f11e57c2.eastus2.azurecontainerapps.io",
-          "source": "https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md"
-        },
-        {
-          "kind": "template",
-          "title": "Layout Engines: Dagre vs ELK",
-          "url": "https://github.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/blob/HEAD/DOCS/LAYOUT_ENGINES_COMPARISON.md",
-          "source": "https://raw.githubusercontent.com/Arturo-Quiroga-MSFT/azure-architecture-diagram-builder/HEAD/README.md"
-        }
-      ],
+      "examples": [],
       "effectAssets": [],
-      "docsCount": 6,
-      "examplesCount": 2,
+      "docsCount": 2,
+      "examplesCount": 0,
       "effectAssetsCount": 0
     },
     {
