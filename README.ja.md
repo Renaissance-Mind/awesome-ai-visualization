@@ -19,7 +19,7 @@
 <!-- repository-activity:start -->
 ## 2024 年以降のリポジトリ開発状況
 
-2024-01 以降の月次データ。スナップショット: 2026-11-01 00:11（UTC+8）。858 リポジトリ中 836 件を集計。グラフをクリックすると対話版が開きます。当月は未完了です。
+2024-01 以降の月次データ。スナップショット: 2026-12-02 04:40（UTC+8）。865 リポジトリ中 837 件を集計。グラフをクリックすると対話版が開きます。当月は未完了です。
 
 [![カテゴリ別の月間コミット数](public/activity/ja/commits.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/ja/#commits)
 
