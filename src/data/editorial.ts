@@ -6,9 +6,9 @@ export const editorial: Record<string, { summary: string; detail: string; topic?
     detail: "在本地设计工作台中生成、预览并继续修改作品。",
     topic: "create",
   },
-  "baoyu-design": {
-    summary: "让现有的编码助手参与界面设计。",
-    detail: "生成可交互的 HTML 页面，再通过预览逐步调整。",
+  "Open Artifact": {
+    summary: "让编码助手把文档和数据做成可编辑的幻灯片、白板或仪表盘。",
+    detail: "在本地浏览器里改稿、批注，再把反馈送回原来的会话。",
     topic: "create",
   },
   PaperBanana: {
@@ -43,8 +43,8 @@ export const editorial: Record<string, { summary: string; detail: string; topic?
     topic: "create",
   },
   Paper2Any: {
-    summary: "把论文、文字与研究主题转成多种视觉产物。",
-    detail: "覆盖科研图解、技术路线、演示文稿、海报与多模态内容。",
+    summary: "把论文转成科研图、海报和可编辑的演示文稿。",
+    detail: "仓库保留原版开源代码，作者目前在托管产品 Nexus Office 上开发新功能。",
   },
   Gamma: {
     summary: "从文字和资料生成演示、文档与网页。",
@@ -68,10 +68,9 @@ export const editorial: Record<string, { summary: string; detail: string; topic?
   },
 };
 
-export const featuredNames = ["Open Design", "baoyu-design", "PaperBanana", "Graphify", "Data Formulator", "Presenton"];
+export const featuredNames = ["Open Design", "Open Artifact", "PaperBanana", "Graphify", "Data Formulator", "Presenton"];
 
-// Original, unmodified official assets are stored locally for stable first-page
-// previews. Cropping happens in CSS; the detail gallery retains the full source.
+// Local previews use official examples. The source link credits each image or video frame.
 export const localPreviews: Record<string, { path: string; source: string; title: string; crop?: string }> = {
   "Open Design": {
     path: "/catalog-previews/open-design.png",
@@ -79,11 +78,10 @@ export const localPreviews: Record<string, { path: string; source: string; title
     title: "Open Design 官方示例：Swiss International 演示",
     crop: "slide",
   },
-  "baoyu-design": {
-    path: "/catalog-previews/baoyu-design.webp",
-    source: "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/codex-reader-mac-app.webp",
-    title: "baoyu-design 官方示例：Reader 页面",
-    crop: "reader",
+  "Open Artifact": {
+    path: "/catalog-previews/open-artifact.png",
+    source: "https://github.com/user-attachments/assets/0d141d5a-5176-4ddd-af0d-51c0df259363#t=20",
+    title: "Open Artifact 官方演示中的 Juniper 设计画板",
   },
   PaperBanana: {
     path: "/catalog-previews/paperbanana.jpg",

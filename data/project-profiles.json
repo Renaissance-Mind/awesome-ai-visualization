@@ -1,25 +1,29 @@
 {
   "schemaVersion": 2,
   "model": "@cf/qwen/qwen3-30b-a3b-fp8",
-  "sourceLastResearched": "2026-11-16",
+  "sourceLastResearched": "2026-12-02",
   "entries": {
     "Paper2Any": {
       "name": "Paper2Any",
       "url": "https://github.com/OpenDCAI/Paper2Any",
-      "sourceHash": "b2eb43368d95136f8ea80fdd765623dfd5b23f8c99ec4ed3ec43d881904e261c",
-      "summary": "将论文转换为可编辑的研究图表",
-      "explanation": "Paper2Any 可以将论文、文本或主题转换为可编辑的研究图表、技术路线图、演示幻灯片、海报、脚本和多模态内容。",
+      "sourceHash": "3ac4657a880a098364a8c35d5cfcd4e5962517e62dcb0c4a88046323b86a5a54",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "用原版开源工作流把论文转成科研图、海报和可编辑的演示文稿。",
+      "explanation": "Paper2Any 仓库保留原版代码。Paper2Figure 和 Paper2PPT 可通过模型 API 制图或制稿，图片转 draw.io 以及 PDF 或图片转幻灯片还需要 SAM3 分割服务。维护者后续开发的 Nexus Office 是独立的托管产品。",
       "useCases": [
-        "将研究论文转换为可编辑的图表",
-        "生成多模态内容"
+        "从论文生成科研图或演示文稿",
+        "把已有图片转换为 draw.io 图"
       ],
       "input": [
-        "论文/科研资料"
+        "论文/科研资料",
+        "PDF/文档",
+        "文本/想法"
       ],
       "output": [
         "图形摘要/信息图",
+        "架构图/流程图",
         "PPT/演示文稿",
-        "网页/交互页面"
+        "SVG/PNG/PDF"
       ],
       "form": [
         "开源应用/框架"
@@ -32,13 +36,84 @@
         "GPU/加速器",
         "模板/素材"
       ],
-      "originalDescription": "Paper/text/topic to editable research figures, technical route diagrams, presentation slides, posters, scripts, and multimodal content.",
+      "originalDescription": "The legacy Apache-2.0 Paper2Any codebase turns papers, text and images into editable research figures, draw.io diagrams, posters and PowerPoint decks. Paper2PPT and Paper2Figure use model APIs. Image2Drawio and the PDF/image-to-slide paths require a local or external SAM3 segmentation service. ONLYOFFICE integration is optional for editing PPTX online. The authors now develop Nexus Office as a separate hosted product on a new stack.",
       "sources": [
         "https://github.com/OpenDCAI/Paper2Any",
-        "https://paper2any-studio.cpolar.cn/",
         "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
+      ]
+    },
+    "AutoIllustrate": {
+      "name": "AutoIllustrate",
+      "url": "https://github.com/SakanaAI/AutoIllustrate",
+      "sourceHash": "3d7b6657bc76907fc02288181c21d7f35b133464f704fb1edfac1b6ca37d6008",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "把论文方法章节画成可编辑的 draw.io 图，并导出 PNG。",
+      "explanation": "AutoIllustrate 用编码助手把方法描述拆成图中的方框、标签和连线。这些元素可以在 draw.io 里修改，嵌入的统计图保留为图片。工具可从源文件导出 PNG，也可调用图像模型另外生成一张风格化图片。",
+      "useCases": [
+        "从论文方法章节生成可修改的流程图",
+        "对照原始导出图和模型润色图"
       ],
-      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+      "input": [
+        "论文/科研资料",
+        "文本/想法",
+        "代码/技术描述"
+      ],
+      "output": [
+        "图形摘要/信息图",
+        "架构图/流程图",
+        "SVG/PNG/PDF"
+      ],
+      "form": [
+        "开源应用/框架"
+      ],
+      "requirements": [
+        "Agent 宿主",
+        "本地语言环境",
+        "系统工具",
+        "模型 API",
+        "渲染/导出"
+      ],
+      "originalDescription": "A command-line tool for turning a methods section or system description into an editable draw.io figure and a PNG export. The boxes, labels and connectors remain editable in draw.io. Embedded plots are images and the optional visual restyle produces a separate PNG. The default workflow uses a coding agent, Node 22+, Python 3.10+, the draw.io desktop CLI and provider access for vision audits and image generation.",
+      "sources": [
+        "https://github.com/SakanaAI/AutoIllustrate",
+        "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md"
+      ]
+    },
+    "FigTree": {
+      "name": "FigTree",
+      "url": "https://github.com/yepengliu/FigTree",
+      "sourceHash": "ed29d5a6aeb1198c727984914a688b138668858d92b444cfeb58927e8e7b7a72",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "把论文中的方法分块绘制、逐块检查，最后拼成可编辑的 SVG。",
+      "explanation": "FigTree 读取论文文本，或先从 PDF 中提取文字。它把方法图分成多个 SVG 片段，将各片段渲染成 PNG 供检查，再把修订后的片段拼成整图。生成流程由 Python 调用已登录的 Claude CLI。",
+      "useCases": [
+        "从论文或 PDF 生成方法图",
+        "在最终 SVG 中继续修改局部图形"
+      ],
+      "input": [
+        "论文/科研资料",
+        "PDF/文档"
+      ],
+      "output": [
+        "架构图/流程图",
+        "SVG/PNG/PDF"
+      ],
+      "form": [
+        "研究原型"
+      ],
+      "requirements": [
+        "Agent 宿主",
+        "本地语言环境",
+        "模型 API",
+        "文档解析/OCR",
+        "渲染/导出"
+      ],
+      "originalDescription": "Research implementation that reads paper text or extracts text from a PDF and splits a methodology figure into smaller SVG drawings. It renders each fragment to PNG, reviews the image and SVG together, and assembles the revised fragments into one editable SVG. The Python pipeline invokes an authenticated Claude CLI. Gemini access is optional for generating icons. The authors publish the code and paper without a license file in the inspected repository.",
+      "sources": [
+        "https://github.com/yepengliu/FigTree",
+        "https://arxiv.org/abs/2609.01006",
+        "https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md"
+      ]
     },
     "Paper2Slides": {
       "name": "Paper2Slides",
@@ -9209,6 +9284,44 @@
         "https://raw.githubusercontent.com/excalidraw/excalidraw-mcp/HEAD/README.md"
       ]
     },
+    "open-diagram": {
+      "name": "open-diagram",
+      "url": "https://github.com/lukendeasy/open-diagram",
+      "sourceHash": "e0cc621253cf21eafc0d75fee1791b3909b68b8abbfefe118f882d6c39493a91",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "从 Python、JSON 或 Mermaid 流程图生成架构图，并检查图中元素是否重叠。",
+      "explanation": "open-diagram 可以指出哪些面板互相重叠、哪条连线穿过了面板。Python 3.10 及以上版本可直接导出 SVG，导出 PNG 还需 Chromium 内核浏览器。它也提供 MCP 服务和 Agent Skill。",
+      "useCases": [
+        "检查系统架构图中的重叠与连线穿越",
+        "将支持的 Mermaid 流程图导出为 SVG 或 PNG"
+      ],
+      "input": [
+        "代码/技术描述",
+        "DSL/代码"
+      ],
+      "output": [
+        "架构图/流程图",
+        "SVG/PNG/PDF"
+      ],
+      "form": [
+        "API/SDK/库",
+        "MCP Server",
+        "Agent Skill"
+      ],
+      "requirements": [
+        "本地语言环境",
+        "渲染/导出",
+        "MCP Client",
+        "Agent 宿主"
+      ],
+      "originalDescription": "Renders architecture maps and process diagrams from Python or JSON, and imports a subset of Mermaid flowcharts. Layout checks name overlapping panels and lines that cross a panel. SVG export runs with Python 3.10+ and stores text as paths. PNG export adds a Chromium-based browser. A local MCP server and agent skill expose the same tools to coding assistants.",
+      "sources": [
+        "https://github.com/lukendeasy/open-diagram",
+        "https://open-diagram.dev",
+        "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md",
+        "https://open-diagram.dev/"
+      ]
+    },
     "mcp_excalidraw": {
       "name": "mcp_excalidraw",
       "url": "https://github.com/yctimlin/mcp_excalidraw",
@@ -15266,43 +15379,46 @@
         "https://raw.githubusercontent.com/lecutu/DeepSeek-PPT-skill/HEAD/README.md"
       ]
     },
-    "baoyu-design": {
-      "name": "baoyu-design",
-      "url": "https://github.com/JimLiu/baoyu-design",
-      "sourceHash": "327e57de0e5113580ca984acd2da746800b9acd87739a0402cddd74688132a73",
-      "generatedBy": "@cf/qwen/qwen3-30b-a3b-fp8",
-      "summary": "本地运行 Claude Design 风格工作流，生成 HTML 界面原型、仪表盘、线框图等",
-      "explanation": "该工具在 Cursor、Claude Code、Codex 或其他支持文件的代理中本地运行，根据输入生成 HTML 界面原型、仪表盘、线框图、着陆页、移动应用和幻灯片。",
+    "Open Artifact": {
+      "name": "Open Artifact",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "sourceHash": "885c4e1661bd2d421bceee85856523875860f70745f30f39a7f2fde2462cd39c",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "让编码助手把资料做成幻灯片、白板或仪表盘，并在本地浏览器中继续编辑。",
+      "explanation": "Open Artifact 原名 baoyu-design。助手把作品写入本地项目文件，读者在浏览器中编辑和批注，再把反馈送回会话。数据仪表盘可以读取 CSV 或 JSON，导出 HTML 或 PDF。幻灯片支持导出 PPTX、PDF、PNG 和 HTML。",
       "useCases": [
-        "生成网页界面原型",
-        "创建交互式仪表盘"
+        "把 CSV 数据做成交互仪表盘",
+        "在演示稿上批注并将反馈发回助手"
       ],
       "input": [
         "文本/想法",
-        "网页/搜索结果",
+        "数据/表格",
         "PDF/文档",
-        "代码/技术描述"
+        "Office 文档"
       ],
       "output": [
         "网页/交互页面",
-        "信息图/视觉报告",
         "PPT/演示文稿",
-        "图表/仪表盘"
+        "图表/仪表盘",
+        "白板/思维导图",
+        "报告/长文档"
       ],
       "form": [
-        "Agent Skill"
+        "开源应用/框架",
+        "Agent Skill",
+        "MCP Server"
       ],
       "requirements": [
         "Agent 宿主",
-        "模型 API",
         "本地语言环境",
         "渲染/导出",
-        "模板/素材"
+        "MCP Client"
       ],
-      "originalDescription": "Portable Agent Skill that runs a Claude Design-style workflow locally in Cursor, Claude Code, Codex, or other file-capable agents to produce polished HTML UI mockups, prototypes, dashboards, wireframes, landing pages, mobile apps, and slide decks.",
+      "originalDescription": "Formerly baoyu-design. A coding agent writes local project files for slides, whiteboards, dashboards and documents. A browser editor lets people edit the result and send comments back to the agent. Data dashboards can read CSV or JSON and export HTML or PDF. Slides export PPTX, PDF, PNG or HTML. The plugin uses Node.js 22.18+ and a local daemon. Optional model calls and external data connectors use the sources the user enables.",
       "sources": [
-        "https://github.com/JimLiu/baoyu-design",
-        "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md"
+        "https://github.com/JimLiu/open-artifact",
+        "https://openartifact.net/",
+        "https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md"
       ]
     },
     "Open CoDesign": {
@@ -33555,6 +33671,43 @@
         "https://raw.githubusercontent.com/OpenPresentation/opf/HEAD/README.md"
       ]
     },
+    "Oil Slide": {
+      "name": "Oil Slide",
+      "url": "https://github.com/oil-oil/oil-slide",
+      "sourceHash": "23187f7dad53395199feed8b1320d56e985bf8964bb75e6f5728e1ce254fd80e",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "把确认过的设计稿做成网页幻灯片、可编辑文字的 PowerPoint 或竖版图文。",
+      "explanation": "Oil Slide 根据演示主题、品牌素材或旧幻灯片生成设计稿，确认后重建为 HTML 幻灯片。导出的 PowerPoint 保留原生文本，插画可以保留为位图。它也支持 3:4 竖版图文，本地导出使用 Python 和带 Chromium 的 Playwright。",
+      "useCases": [
+        "把品牌设计稿转成文字可修改的演示文稿",
+        "为同一主题制作竖版轮播图"
+      ],
+      "input": [
+        "文本/想法",
+        "Office 文档"
+      ],
+      "output": [
+        "PPT/演示文稿",
+        "网页/交互页面",
+        "信息图/视觉报告"
+      ],
+      "form": [
+        "Agent Skill"
+      ],
+      "requirements": [
+        "Agent 宿主",
+        "本地语言环境",
+        "模型 API",
+        "渲染/导出"
+      ],
+      "originalDescription": "An agent skill turns a brief, brand materials or an old deck into visual drafts, then rebuilds approved pages as editable HTML slides and exports native PowerPoint. Slide text is editable and artwork can remain raster. It also produces portrait 3:4 carousel images. Local export uses Python 3.10+, Pillow, python-pptx and Playwright with Chromium. Designs use the host image tool or the optional Oil Slide account and credits.",
+      "sources": [
+        "https://github.com/oil-oil/oil-slide",
+        "https://slide.oiloil.org",
+        "https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md",
+        "https://slide.oiloil.org/"
+      ]
+    },
     "PowerPoint Agent Skills by geekfujiwara": {
       "name": "PowerPoint Agent Skills by geekfujiwara",
       "url": "https://github.com/geekfujiwara/powerpoint-agent-skills",
@@ -33592,7 +33745,7 @@
       ]
     }
   },
-  "generatedAt": "2026-11-16T07:07:53.893Z",
+  "generatedAt": "2026-12-01T20:27:20.698Z",
   "models": [
     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
     "@cf/qwen/qwen3-30b-a3b-fp8"

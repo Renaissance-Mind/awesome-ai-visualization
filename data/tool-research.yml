@@ -1,4 +1,4 @@
-generated_at: '2026-11-16T07:06:52+00:00'
+generated_at: '2026-12-01T20:21:48+00:00'
 source_catalog: data/catalog.yml
 scope: Official project URLs, GitHub README/skill files, and catalog homepages. Stored as research data, not rendered in README.
 schema:
@@ -10,18 +10,17 @@ schema:
   official_links: All official links matching research keywords, including examples and docs.
   source_headings: README or page headings that mention examples, demos, docs, templates, papers, or tutorials.
 summary:
-  entries: 904
-  fetched_sources_ok: 1201
+  entries: 908
+  fetched_sources_ok: 1208
   fetched_sources_failed: 60
-  official_examples: 1927
-  official_effect_assets: 2356
-  official_docs: 2263
+  official_examples: 1942
+  official_effect_assets: 2351
+  official_docs: 2280
 entries:
 - name: Paper2Any
   category: paper-visualization
   surface: open-source
   primary_url: https://github.com/OpenDCAI/Paper2Any
-  homepage: https://paper2any-studio.cpolar.cn/
   dependencies:
   - 本地语言环境
   - 模型 API
@@ -29,104 +28,220 @@ entries:
   - 渲染/导出
   - GPU/加速器
   - 模板/素材
-  catalog_note: Paper/text/topic to editable research figures, technical route diagrams, presentation slides, posters, scripts,
-    and multimodal content.
+  catalog_note: The legacy Apache-2.0 Paper2Any codebase turns papers, text and images into editable research figures, draw.io
+    diagrams, posters and PowerPoint decks. Paper2PPT and Paper2Figure use model APIs. Image2Drawio and the PDF/image-to-slide
+    paths require a local or external SAM3 segmentation service. ONLYOFFICE integration is optional for editing PPTX online.
+    The authors now develop Nexus Office as a separate hosted product on a new stack.
   fetched_sources:
   - kind: github_readme
     url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
     final_url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
     status: 200
     content_type: text/plain
-    title: Paper2Any
-    bytes: 43331
-  - kind: homepage
-    url: https://paper2any-studio.cpolar.cn/
-    final_url: https://paper2any-studio.cpolar.cn/
-    status: 200
-    content_type: text/html
-    title: Nexus
-    bytes: 607
+    title: The new Paper2Any is built for Office work
+    bytes: 49161
   official_docs:
   - kind: docs
-    title: ONLYOFFICE editable PPTX deployment
-    url: https://github.com/OpenDCAI/Paper2Any/blob/HEAD/docs/onlyoffice-editable-ppt.md
+    title: Open-source snapshot and hosted successor
+    url: https://github.com/OpenDCAI/Paper2Any#open-source-repository-vs-hosted-nexus-office
     source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
   - kind: docs
-    title: Configuration Guide
-    url: https://github.com/OpenDCAI/Paper2Any/blob/HEAD/docs/guides/configuration.md
+    title: Legacy Paper2Any guide
+    url: https://github.com/OpenDCAI/Paper2Any#legacy-paper2any-documentation
+    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
+  - kind: docs
+    title: Configuration guide
+    url: https://github.com/OpenDCAI/Paper2Any/blob/main/docs/guides/configuration.md
+    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
+  - kind: docs
+    title: Optional ONLYOFFICE editor
+    url: https://github.com/OpenDCAI/Paper2Any/blob/main/docs/onlyoffice-editable-ppt.md
     source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
   official_effect_assets:
   - kind: gif
-    title: Model Arch Demo
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2figure/model-arch-demo.gif
-    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
-  - kind: gif
-    title: Demo
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2ppt/demo.gif
-    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
-  - kind: gif
-    title: Frontend Gallery Review
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2ppt/frontend-gallery-review.gif
-    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
-  - kind: gif
-    title: Demo
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2video/demo.gif
-    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
-  - kind: gif
-    title: Polish Demo
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/pptpolish/polish-demo.gif
-    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
-  - kind: image
-    title: Technical Roadmap Output
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2figure/technical-roadmap-output.png
-    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
-  - kind: image
-    title: Paper2Poster Ppt Result
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2poster/paper2poster-ppt-result.png
-    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
-  - kind: image
-    title: Paper2Poster Png Result
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2poster/paper2poster-png-result.png
-    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
-  - kind: gif
-    title: Image To Drawio Editor
+    title: Image converted to an editable draw.io diagram
     url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/drawio/image-to-drawio-editor.gif
     source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
   - kind: gif
-    title: Framework Drawio Editor
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/drawio/framework-drawio-editor.gif
+    title: Research architecture figure
+    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2figure/model-arch-demo.gif
     source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
   - kind: gif
-    title: Frontend Canvas Edit
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2ppt/frontend-canvas-edit.gif
+    title: Paper-to-slides workflow
+    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2ppt/demo.gif
     source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
   - kind: image
-    title: Paper2Any Web Interface
-    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/ui/home.png
+    title: Technical roadmap figure
+    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2figure/technical-roadmap-output.png
+    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
+  - kind: image
+    title: Academic poster
+    url: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2poster/paper2poster-png-result.png
     source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
   official_links:
-  - kind: docs
-    title: ONLYOFFICE editable PPTX deployment
-    url: https://github.com/OpenDCAI/Paper2Any/blob/HEAD/docs/onlyoffice-editable-ppt.md
+  - kind: showcase
+    title: Legacy figure, diagram and presentation examples
+    url: https://github.com/OpenDCAI/Paper2Any#-showcase
     source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
   - kind: docs
-    title: Configuration Guide
-    url: https://github.com/OpenDCAI/Paper2Any/blob/HEAD/docs/guides/configuration.md
+    title: Open-source snapshot and hosted successor
+    url: https://github.com/OpenDCAI/Paper2Any#open-source-repository-vs-hosted-nexus-office
+    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
+  - kind: docs
+    title: Legacy Paper2Any guide
+    url: https://github.com/OpenDCAI/Paper2Any#legacy-paper2any-documentation
+    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
+  - kind: docs
+    title: Configuration guide
+    url: https://github.com/OpenDCAI/Paper2Any/blob/main/docs/guides/configuration.md
+    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
+  - kind: docs
+    title: Optional ONLYOFFICE editor
+    url: https://github.com/OpenDCAI/Paper2Any/blob/main/docs/onlyoffice-editable-ppt.md
     source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
   source_headings:
-  - Paper2Any
+  - Legacy Paper2Any documentation
   - 📸 Showcase
-  - '📝 Paper2Rebuttal: Rebuttal Drafting'
+  - 🧩 Drawio
   - '📊 Paper2Figure: Scientific Figure Generation'
   - '🎬 Paper2PPT: Paper to Presentation'
-  - '🎬 Paper2Video: PPT to Narrated Video'
   - '🖼️ Paper2Poster: Paper to Poster'
-  - '🔎 Paper2Citation: Citation Explorer'
-  - 2. Install Paper2Any-specific Dependencies (Required)
-  - 5. System dependencies (Ubuntu example; full list is mirrored in requirements-system-ubuntu.txt)
-  - '... see .env.example for full list'
-  - 2. Install Paper2Any-specific Dependencies (Recommended)
-  official_examples: []
+  official_examples:
+  - kind: showcase
+    title: Legacy figure, diagram and presentation examples
+    url: https://github.com/OpenDCAI/Paper2Any#-showcase
+    source: https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md
+- name: AutoIllustrate
+  category: paper-visualization
+  surface: open-source
+  primary_url: https://github.com/SakanaAI/AutoIllustrate
+  dependencies:
+  - Agent 宿主
+  - 本地语言环境
+  - 系统工具
+  - 模型 API
+  - 渲染/导出
+  catalog_note: A command-line tool for turning a methods section or system description into an editable draw.io figure and
+    a PNG export. The boxes, labels and connectors remain editable in draw.io. Embedded plots are images and the optional
+    visual restyle produces a separate PNG. The default workflow uses a coding agent, Node 22+, Python 3.10+, the draw.io
+    desktop CLI and provider access for vision audits and image generation.
+  fetched_sources:
+  - kind: github_readme
+    url: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+    final_url: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+    status: 200
+    content_type: text/plain
+    title: Install
+    bytes: 10838
+  official_examples:
+  - kind: example
+    title: Source methods section for the worked figure
+    url: https://github.com/SakanaAI/AutoIllustrate/blob/main/examples/ai_scientist_method.tex
+    source: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+  - kind: example
+    title: Worked figure and its two outputs
+    url: https://github.com/SakanaAI/AutoIllustrate#quickstart
+    source: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+  official_docs:
+  - kind: docs
+    title: Installation and rendering prerequisites
+    url: https://github.com/SakanaAI/AutoIllustrate/blob/main/docs/install.md
+    source: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+  - kind: docs
+    title: Figure construction and editability
+    url: https://github.com/SakanaAI/AutoIllustrate/blob/main/docs/pipeline.md
+    source: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+  official_effect_assets:
+  - kind: image
+    title: Diagram exported from the editable draw.io source
+    url: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/docs/assets/example_ai_scientist.png
+    source: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+  - kind: image
+    title: Restyled PNG of the same diagram
+    url: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/docs/assets/example_ai_scientist_enhanced.png
+    source: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+  official_links:
+  - kind: example
+    title: Source methods section for the worked figure
+    url: https://github.com/SakanaAI/AutoIllustrate/blob/main/examples/ai_scientist_method.tex
+    source: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+  - kind: example
+    title: Worked figure and its two outputs
+    url: https://github.com/SakanaAI/AutoIllustrate#quickstart
+    source: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+  - kind: docs
+    title: Installation and rendering prerequisites
+    url: https://github.com/SakanaAI/AutoIllustrate/blob/main/docs/install.md
+    source: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+  - kind: docs
+    title: Figure construction and editability
+    url: https://github.com/SakanaAI/AutoIllustrate/blob/main/docs/pipeline.md
+    source: https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md
+  source_headings:
+  - Quickstart
+  - More examples
+  - Documentation
+- name: FigTree
+  category: paper-visualization
+  surface: research
+  primary_url: https://github.com/yepengliu/FigTree
+  homepage: https://arxiv.org/abs/2609.01006
+  dependencies:
+  - Agent 宿主
+  - 本地语言环境
+  - 模型 API
+  - 文档解析/OCR
+  - 渲染/导出
+  catalog_note: Research implementation that reads paper text or extracts text from a PDF and splits a methodology figure
+    into smaller SVG drawings. It renders each fragment to PNG, reviews the image and SVG together, and assembles the revised
+    fragments into one editable SVG. The Python pipeline invokes an authenticated Claude CLI. Gemini access is optional for
+    generating icons. The authors publish the code and paper without a license file in the inspected repository.
+  fetched_sources:
+  - kind: github_readme
+    url: https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md
+    final_url: https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md
+    status: 200
+    content_type: text/plain
+    title: 'Figures as Programs: Recursive Generation of Editable Scientific Figures'
+    bytes: 5509
+  - kind: homepage
+    url: https://arxiv.org/abs/2609.01006
+    final_url: https://arxiv.org/abs/2609.01006
+    status: 200
+    content_type: text/html
+    title: '[2609.01006] Figures as Programs: Recursive Generation of Editable Scientific Figures'
+    description: 'Abstract page for arXiv paper 2609.01006: Figures as Programs: Recursive Generation of Editable Scientific
+      Figures'
+    bytes: 43088
+  official_examples:
+  - kind: paper
+    title: Figures as Programs — paper and generated figure examples
+    url: https://arxiv.org/pdf/2609.01006
+    source: https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md
+  official_docs:
+  - kind: docs
+    title: Pipeline guide
+    url: https://github.com/yepengliu/FigTree/blob/main/PIPELINE_GUIDE.md
+    source: https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md
+  - kind: docs
+    title: Input formats and CLI
+    url: https://github.com/yepengliu/FigTree#usage
+    source: https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md
+  official_links:
+  - kind: paper
+    title: Figures as Programs — paper and generated figure examples
+    url: https://arxiv.org/pdf/2609.01006
+    source: https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md
+  - kind: docs
+    title: Pipeline guide
+    url: https://github.com/yepengliu/FigTree/blob/main/PIPELINE_GUIDE.md
+    source: https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md
+  - kind: docs
+    title: Input formats and CLI
+    url: https://github.com/yepengliu/FigTree#usage
+    source: https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md
+  source_headings:
+  - Usage
 - name: Paper2Slides
   category: paper-visualization
   surface: open-source
@@ -23773,6 +23888,117 @@ entries:
     source: https://raw.githubusercontent.com/zLanqing/codex-claude-academic-skills/HEAD/README.md
   source_headings:
   - 2. office-academic-skill — 学术 Office 文档
+- name: open-diagram
+  category: diagram-generation
+  surface: library
+  primary_url: https://github.com/lukendeasy/open-diagram
+  homepage: https://open-diagram.dev
+  dependencies:
+  - 本地语言环境
+  - 渲染/导出
+  - MCP Client
+  - Agent 宿主
+  catalog_note: Renders architecture maps and process diagrams from Python or JSON, and imports a subset of Mermaid flowcharts.
+    Layout checks name overlapping panels and lines that cross a panel. SVG export runs with Python 3.10+ and stores text
+    as paths. PNG export adds a Chromium-based browser. A local MCP server and agent skill expose the same tools to coding
+    assistants.
+  fetched_sources:
+  - kind: github_readme
+    url: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+    final_url: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+    status: 200
+    content_type: text/plain
+    title: open-diagram
+    bytes: 10638
+  - kind: homepage
+    url: https://open-diagram.dev/
+    final_url: https://open-diagram.dev/
+    status: 200
+    content_type: text/html
+    title: 'open-diagram: diagrams that check their own layout'
+    description: Write a few lines of Python, JSON or Mermaid, and get a diagram checked for overlaps and text that does not
+      fit.
+    bytes: 121070
+  official_examples:
+  - kind: showcase
+    title: Diagram gallery
+    url: https://open-diagram.dev/gallery.html
+    source: https://open-diagram.dev
+  - kind: example
+    title: Systems map in Python
+    url: https://github.com/lukendeasy/open-diagram/blob/main/examples/systems_map.py
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: example
+    title: Email delivery as JSON
+    url: https://github.com/lukendeasy/open-diagram/blob/main/examples/email_delivery.json
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: example
+    title: Sign-up flow in Mermaid
+    url: https://github.com/lukendeasy/open-diagram/blob/main/examples/signup_flow.mmd
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  official_docs:
+  - kind: docs
+    title: Agent skill and MCP server
+    url: https://github.com/lukendeasy/open-diagram/blob/main/docs/agents.md
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: docs
+    title: Mermaid flowchart import and syntax coverage
+    url: https://github.com/lukendeasy/open-diagram/blob/main/docs/mermaid.md
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: docs
+    title: Python layout reference
+    url: https://github.com/lukendeasy/open-diagram/blob/main/docs/python.md
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: docs
+    title: JSON diagram format
+    url: https://github.com/lukendeasy/open-diagram/blob/main/docs/json.md
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  official_effect_assets:
+  - kind: image
+    title: Video platform systems map
+    url: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/docs/images/systems_map.png
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: image
+    title: Search request quick start
+    url: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/docs/images/quickstart.png
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  official_links:
+  - kind: showcase
+    title: Diagram gallery
+    url: https://open-diagram.dev/gallery.html
+    source: https://open-diagram.dev
+  - kind: example
+    title: Systems map in Python
+    url: https://github.com/lukendeasy/open-diagram/blob/main/examples/systems_map.py
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: example
+    title: Email delivery as JSON
+    url: https://github.com/lukendeasy/open-diagram/blob/main/examples/email_delivery.json
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: example
+    title: Sign-up flow in Mermaid
+    url: https://github.com/lukendeasy/open-diagram/blob/main/examples/signup_flow.mmd
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: docs
+    title: Agent skill and MCP server
+    url: https://github.com/lukendeasy/open-diagram/blob/main/docs/agents.md
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: docs
+    title: Mermaid flowchart import and syntax coverage
+    url: https://github.com/lukendeasy/open-diagram/blob/main/docs/mermaid.md
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: docs
+    title: Python layout reference
+    url: https://github.com/lukendeasy/open-diagram/blob/main/docs/python.md
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  - kind: docs
+    title: JSON diagram format
+    url: https://github.com/lukendeasy/open-diagram/blob/main/docs/json.md
+    source: https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md
+  source_headings:
+  - open-diagram
+  - Examples
+  - Docs
 - name: mcp_excalidraw
   category: diagram-generation
   surface: mcp
@@ -35709,65 +35935,127 @@ entries:
   - Presentation lifecycle (9)
   - Slides (12)
   - Examples
-- name: baoyu-design
+- name: Open Artifact
   category: infographic-report
-  surface: skill
-  primary_url: https://github.com/JimLiu/baoyu-design
+  surface: open-source
+  primary_url: https://github.com/JimLiu/open-artifact
+  homepage: https://openartifact.net/
   dependencies:
   - Agent 宿主
-  - 模型 API
   - 本地语言环境
   - 渲染/导出
-  - 模板/素材
-  catalog_note: Portable Agent Skill that runs a Claude Design-style workflow locally in Cursor, Claude Code, Codex, or other
-    file-capable agents to produce polished HTML UI mockups, prototypes, dashboards, wireframes, landing pages, mobile apps,
-    and slide decks.
+  - MCP Client
+  catalog_note: Formerly baoyu-design. A coding agent writes local project files for slides, whiteboards, dashboards and documents.
+    A browser editor lets people edit the result and send comments back to the agent. Data dashboards can read CSV or JSON
+    and export HTML or PDF. Slides export PPTX, PDF, PNG or HTML. The plugin uses Node.js 22.18+ and a local daemon. Optional
+    model calls and external data connectors use the sources the user enables.
   fetched_sources:
   - kind: github_readme
-    url: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md
-    final_url: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md
+    url: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
+    final_url: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
     status: 200
     content_type: text/plain
-    title: baoyu-design
-    bytes: 21777
+    title: Open Artifact
+    bytes: 19106
+  - kind: homepage
+    url: https://openartifact.net/
+    final_url: https://openartifact.net/
+    status: 200
+    content_type: text/html
+    title: 'Open Artifact: artifacts your agent makes and you can edit'
+    description: Open Artifact lets any coding agent make things people can open, edit and comment on, not just files. Slides,
+      designs, whiteboards, sheets, dashboards, docs and films as plain loca
+    bytes: 68510
   official_examples:
-  - kind: template
-    title: '`starter-components/`'
-    url: https://github.com/JimLiu/baoyu-design/blob/HEAD/skills/baoyu-design/starter-components/
-    source: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md
-  official_effect_assets:
-  - kind: image
-    title: Cursor running baoyu-design
-    url: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/cursor-reader-mac-app.webp
-    source: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md
-  - kind: image
-    title: Codex running baoyu-design
-    url: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/codex-reader-mac-app.webp
-    source: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md
-  - kind: image
-    title: Claude running baoyu-design
-    url: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/claude-reader-mac-app.webp
-    source: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md
-  - kind: image
-    title: Claude Design running the same Reader Mac App prompt
-    url: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/claude-design-reader-mac-app.webp
-    source: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md
-  - kind: image
-    title: preview.html of a design system imported from the Chakra UI Figma Kit .fig
-    url: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/figma-import-chakra-preview.webp
-    source: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md
-  - kind: image
-    title: Chart
-    url: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/chart.png
-    source: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md
+  - kind: demo
+    title: Slides editor
+    url: https://openartifact.net/playground/slides/
+    source: https://openartifact.net/
+  - kind: demo
+    title: Data dashboard
+    url: https://openartifact.net/playground/data/
+    source: https://openartifact.net/
+  - kind: demo
+    title: Whiteboard
+    url: https://openartifact.net/playground/whiteboard/
+    source: https://openartifact.net/
+  - kind: demo
+    title: Page editor
+    url: https://openartifact.net/playground/page/
+    source: https://openartifact.net/
+  - kind: example
+    title: First Light slide deck source
+    url: https://github.com/JimLiu/open-artifact/tree/main/website/playground/showcase/slides
+    source: https://openartifact.net/playground/slides/
+  official_docs:
+  - kind: docs
+    title: Artifact types and export formats
+    url: https://github.com/JimLiu/open-artifact/blob/main/docs/artifact-types.md
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
+  - kind: docs
+    title: Agent, CLI and MCP workflow
+    url: https://github.com/JimLiu/open-artifact/blob/main/docs/agent-guide.md
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
+  - kind: docs
+    title: Model sources and connectors
+    url: https://github.com/JimLiu/open-artifact/blob/main/docs/settings.md
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
+  - kind: docs
+    title: Slide editor and export
+    url: https://github.com/JimLiu/open-artifact/blob/main/docs/types/slides.md
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
+  - kind: docs
+    title: Dashboard data sources
+    url: https://github.com/JimLiu/open-artifact/blob/main/docs/types/data.md
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
   official_links:
-  - kind: template
-    title: '`starter-components/`'
-    url: https://github.com/JimLiu/baoyu-design/blob/HEAD/skills/baoyu-design/starter-components/
-    source: https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md
+  - kind: demo
+    title: Slides editor
+    url: https://openartifact.net/playground/slides/
+    source: https://openartifact.net/
+  - kind: demo
+    title: Data dashboard
+    url: https://openartifact.net/playground/data/
+    source: https://openartifact.net/
+  - kind: demo
+    title: Whiteboard
+    url: https://openartifact.net/playground/whiteboard/
+    source: https://openartifact.net/
+  - kind: demo
+    title: Page editor
+    url: https://openartifact.net/playground/page/
+    source: https://openartifact.net/
+  - kind: example
+    title: First Light slide deck source
+    url: https://github.com/JimLiu/open-artifact/tree/main/website/playground/showcase/slides
+    source: https://openartifact.net/playground/slides/
+  - kind: docs
+    title: Artifact types and export formats
+    url: https://github.com/JimLiu/open-artifact/blob/main/docs/artifact-types.md
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
+  - kind: docs
+    title: Agent, CLI and MCP workflow
+    url: https://github.com/JimLiu/open-artifact/blob/main/docs/agent-guide.md
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
+  - kind: docs
+    title: Model sources and connectors
+    url: https://github.com/JimLiu/open-artifact/blob/main/docs/settings.md
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
+  - kind: docs
+    title: Slide editor and export
+    url: https://github.com/JimLiu/open-artifact/blob/main/docs/types/slides.md
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
+  - kind: docs
+    title: Dashboard data sources
+    url: https://github.com/JimLiu/open-artifact/blob/main/docs/types/data.md
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
   source_headings:
-  - Slide animations
-  - Example prompts
+  - Documentation
+  official_effect_assets:
+  - kind: video
+    title: Local editing and agent feedback demo
+    url: https://github.com/user-attachments/assets/0d141d5a-5176-4ddd-af0d-51c0df259363
+    source: https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md
 - name: Open CoDesign
   category: infographic-report
   surface: open-source
@@ -71125,6 +71413,92 @@ entries:
     - Usage
     - "or: npm install @openpresentation/opf"
     - OpenPresentation Boundary
+- name: Oil Slide
+  category: presentation-tools
+  surface: skill
+  primary_url: https://github.com/oil-oil/oil-slide
+  homepage: https://slide.oiloil.org
+  dependencies:
+  - Agent 宿主
+  - 本地语言环境
+  - 模型 API
+  - 渲染/导出
+  catalog_note: An agent skill turns a brief, brand materials or an old deck into visual drafts, then rebuilds approved pages
+    as editable HTML slides and exports native PowerPoint. Slide text is editable and artwork can remain raster. It also produces
+    portrait 3:4 carousel images. Local export uses Python 3.10+, Pillow, python-pptx and Playwright with Chromium. Designs
+    use the host image tool or the optional Oil Slide account and credits.
+  fetched_sources:
+  - kind: github_readme
+    url: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md
+    final_url: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md
+    status: 200
+    content_type: text/plain
+    title: 安装
+    bytes: 9644
+  - kind: homepage
+    url: https://slide.oiloil.org/
+    final_url: https://slide.oiloil.org/
+    status: 200
+    content_type: text/html
+    title: Oil Slide — 有设计感的 PPT
+    description: 和懂设计的创作搭档一起，做出有设计感的 PPT，支持画布直编与原生 PPTX 导出
+    bytes: 151079
+  official_examples:
+  - kind: showcase
+    title: 低光照行人检测算法 · 毕业设计答辩
+    url: https://slide.oiloil.org/gallery/thesis-defense-vision
+    source: https://slide.oiloil.org/
+  - kind: showcase
+    title: 2026 Q3 用户增长与留存复盘
+    url: https://slide.oiloil.org/gallery/q3-growth-review
+    source: https://slide.oiloil.org/
+  - kind: showcase
+    title: 分布式共识引擎原理精讲
+    url: https://slide.oiloil.org/gallery/consensus-engine-blueprint
+    source: https://slide.oiloil.org/
+  official_docs:
+  - kind: docs
+    title: Agent skill and visual draft workflow
+    url: https://github.com/oil-oil/oil-slide/blob/main/oil-slide/SKILL.md
+    source: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md
+  - kind: docs
+    title: HTML reconstruction and PowerPoint export
+    url: https://github.com/oil-oil/oil-slide/blob/main/oil-slide/references/restore-and-pptx.md
+    source: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md
+  official_effect_assets:
+  - kind: image
+    title: Three reconstructed HTML slide decks
+    url: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/docs/assets/showcase.webp
+    source: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md
+  - kind: image
+    title: Eight-slide illustrated deck
+    url: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/docs/assets/showcase-deepseek-anime.webp
+    source: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md
+  - kind: image
+    title: Portrait carousel examples
+    url: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/docs/assets/showcase-xhs-3x4.webp
+    source: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md
+  official_links:
+  - kind: showcase
+    title: 低光照行人检测算法 · 毕业设计答辩
+    url: https://slide.oiloil.org/gallery/thesis-defense-vision
+    source: https://slide.oiloil.org/
+  - kind: showcase
+    title: 2026 Q3 用户增长与留存复盘
+    url: https://slide.oiloil.org/gallery/q3-growth-review
+    source: https://slide.oiloil.org/
+  - kind: showcase
+    title: 分布式共识引擎原理精讲
+    url: https://slide.oiloil.org/gallery/consensus-engine-blueprint
+    source: https://slide.oiloil.org/
+  - kind: docs
+    title: Agent skill and visual draft workflow
+    url: https://github.com/oil-oil/oil-slide/blob/main/oil-slide/SKILL.md
+    source: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md
+  - kind: docs
+    title: HTML reconstruction and PowerPoint export
+    url: https://github.com/oil-oil/oil-slide/blob/main/oil-slide/references/restore-and-pptx.md
+    source: https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md
 - name: PowerPoint Agent Skills by geekfujiwara
   category: presentation-tools
   surface: skill

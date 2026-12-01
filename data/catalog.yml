@@ -1,4 +1,4 @@
-last_researched: '2026-11-16'
+last_researched: '2026-12-02'
 schema:
   category: paper-visualization | research-report | literature-map | doc-to-knowledge | infographic-report | presentation-tools
     | video-generation | codebase-map | diagram-generation | data-dashboard | commercial-site | meta-index | rendering-primitive
@@ -23,7 +23,6 @@ schema:
 entries:
 - name: Paper2Any
   url: https://github.com/OpenDCAI/Paper2Any
-  homepage: https://paper2any-studio.cpolar.cn/
   category: paper-visualization
   surface: open-source
   dependencies:
@@ -33,19 +32,81 @@ entries:
   - 渲染/导出
   - GPU/加速器
   - 模板/素材
-  stars: 2605
+  stars: 2833
   license: Apache-2.0
-  updated: '2026-06-14'
-  note: Paper/text/topic to editable research figures, technical route diagrams, presentation slides, posters, scripts, and
-    multimodal content.
+  updated: '2026-08-31'
+  note: The legacy Apache-2.0 Paper2Any codebase turns papers, text and images into editable research figures, draw.io diagrams,
+    posters and PowerPoint decks. Paper2PPT and Paper2Figure use model APIs. Image2Drawio and the PDF/image-to-slide paths
+    require a local or external SAM3 segmentation service. ONLYOFFICE integration is optional for editing PPTX online. The
+    authors now develop Nexus Office as a separate hosted product on a new stack.
   source_types:
   - 论文/科研资料
+  - PDF/文档
+  - 文本/想法
   tool_forms:
   - 开源应用/框架
   output_forms:
   - 图形摘要/信息图
+  - 架构图/流程图
   - PPT/演示文稿
-  - 网页/交互页面
+  - SVG/PNG/PDF
+  catalog_section: main
+  readme_group: paper
+- name: AutoIllustrate
+  url: https://github.com/SakanaAI/AutoIllustrate
+  category: paper-visualization
+  surface: open-source
+  dependencies:
+  - Agent 宿主
+  - 本地语言环境
+  - 系统工具
+  - 模型 API
+  - 渲染/导出
+  stars: 140
+  license: Apache-2.0
+  updated: '2026-10-15'
+  note: A command-line tool for turning a methods section or system description into an editable draw.io figure and a PNG
+    export. The boxes, labels and connectors remain editable in draw.io. Embedded plots are images and the optional visual
+    restyle produces a separate PNG. The default workflow uses a coding agent, Node 22+, Python 3.10+, the draw.io desktop
+    CLI and provider access for vision audits and image generation.
+  source_types:
+  - 论文/科研资料
+  - 文本/想法
+  - 代码/技术描述
+  tool_forms:
+  - 开源应用/框架
+  output_forms:
+  - 图形摘要/信息图
+  - 架构图/流程图
+  - SVG/PNG/PDF
+  catalog_section: main
+  readme_group: paper
+- name: FigTree
+  url: https://github.com/yepengliu/FigTree
+  homepage: https://arxiv.org/abs/2609.01006
+  category: paper-visualization
+  surface: research
+  dependencies:
+  - Agent 宿主
+  - 本地语言环境
+  - 模型 API
+  - 文档解析/OCR
+  - 渲染/导出
+  stars: 2
+  license: unknown
+  updated: '2026-10-24'
+  note: Research implementation that reads paper text or extracts text from a PDF and splits a methodology figure into smaller
+    SVG drawings. It renders each fragment to PNG, reviews the image and SVG together, and assembles the revised fragments
+    into one editable SVG. The Python pipeline invokes an authenticated Claude CLI. Gemini access is optional for generating
+    icons. The authors publish the code and paper without a license file in the inspected repository.
+  source_types:
+  - 论文/科研资料
+  - PDF/文档
+  tool_forms:
+  - 研究原型
+  output_forms:
+  - 架构图/流程图
+  - SVG/PNG/PDF
   catalog_section: main
   readme_group: paper
 - name: Paper2Slides
@@ -6436,6 +6497,34 @@ entries:
   - 网页/交互页面
   catalog_section: support_render
   readme_group: support_render
+- name: open-diagram
+  url: https://github.com/lukendeasy/open-diagram
+  homepage: https://open-diagram.dev
+  category: diagram-generation
+  surface: library
+  dependencies:
+  - 本地语言环境
+  - 渲染/导出
+  - MCP Client
+  - Agent 宿主
+  stars: 449
+  license: MIT
+  updated: '2026-11-25'
+  note: Renders architecture maps and process diagrams from Python or JSON, and imports a subset of Mermaid flowcharts. Layout
+    checks name overlapping panels and lines that cross a panel. SVG export runs with Python 3.10+ and stores text as paths.
+    PNG export adds a Chromium-based browser. A local MCP server and agent skill expose the same tools to coding assistants.
+  source_types:
+  - 代码/技术描述
+  - DSL/代码
+  tool_forms:
+  - API/SDK/库
+  - MCP Server
+  - Agent Skill
+  output_forms:
+  - 架构图/流程图
+  - SVG/PNG/PDF
+  catalog_section: support_render
+  readme_group: support_render
 - name: mcp_excalidraw
   url: https://github.com/yctimlin/mcp_excalidraw
   homepage: https://mcp-excalidraw-landing.vercel.app/
@@ -10632,32 +10721,38 @@ entries:
   - 证据表
   catalog_section: main
   readme_group: presentation
-- name: baoyu-design
-  url: https://github.com/JimLiu/baoyu-design
+- name: Open Artifact
+  url: https://github.com/JimLiu/open-artifact
+  homepage: https://openartifact.net/
   category: infographic-report
-  surface: skill
+  surface: open-source
   dependencies:
   - Agent 宿主
-  - 模型 API
   - 本地语言环境
   - 渲染/导出
-  - 模板/素材
-  stars: 2944
-  license: MIT
-  updated: '2026-07-30'
-  note: Portable Agent Skill that runs a Claude Design-style workflow locally in Cursor, Claude Code, Codex, or other file-capable agents to produce polished HTML UI mockups, prototypes, dashboards, wireframes, landing pages, mobile apps, and slide decks.
+  - MCP Client
+  stars: 865
+  license: Apache-2.0
+  updated: '2026-12-01'
+  note: Formerly baoyu-design. A coding agent writes local project files for slides, whiteboards, dashboards and documents.
+    A browser editor lets people edit the result and send comments back to the agent. Data dashboards can read CSV or JSON
+    and export HTML or PDF. Slides export PPTX, PDF, PNG or HTML. The plugin uses Node.js 22.18+ and a local daemon. Optional
+    model calls and external data connectors use the sources the user enables.
   source_types:
   - 文本/想法
-  - 网页/搜索结果
+  - 数据/表格
   - PDF/文档
-  - 代码/技术描述
+  - Office 文档
   tool_forms:
+  - 开源应用/框架
   - Agent Skill
+  - MCP Server
   output_forms:
   - 网页/交互页面
-  - 信息图/视觉报告
   - PPT/演示文稿
   - 图表/仪表盘
+  - 白板/思维导图
+  - 报告/长文档
   catalog_section: main
   readme_group: text_visual
 - name: Open CoDesign
@@ -23647,7 +23742,7 @@ entries:
     - 模型 API
     - 渲染/导出
   license: MIT
-  updated: 2026-10-13
+  updated: '2026-10-13'
   note: Orkas desktop app includes PptMaker, which turns topics, outlines and documents into editable PPTX decks,
     coordinated with research and writing agents. Bring your own model keys; runs locally on macOS, Windows and
     supported Linux systems.
@@ -23674,7 +23769,7 @@ entries:
     - 系统工具
     - 模型 API
   license: MIT
-  updated: 2026-10-13
+  updated: '2026-10-13'
   note: Agent-driven CLI, MCP server and skills for HTML motion-graphic explainers, footage editing and optional AI
     generation through an editable plan.json. Source installation needs Node 22+ and FFmpeg/ffprobe; model-provider keys
     are optional for generation and narration.
@@ -23980,6 +24075,34 @@ entries:
   - PPT/演示文稿
   - SVG/PNG/PDF
   - 结构化数据/Markdown
+  catalog_section: main
+  readme_group: presentation
+- name: Oil Slide
+  url: https://github.com/oil-oil/oil-slide
+  homepage: https://slide.oiloil.org
+  category: presentation-tools
+  surface: skill
+  dependencies:
+  - Agent 宿主
+  - 本地语言环境
+  - 模型 API
+  - 渲染/导出
+  stars: 166
+  license: MIT
+  updated: '2026-12-01'
+  note: An agent skill turns a brief, brand materials or an old deck into visual drafts, then rebuilds approved pages as editable
+    HTML slides and exports native PowerPoint. Slide text is editable and artwork can remain raster. It also produces portrait
+    3:4 carousel images. Local export uses Python 3.10+, Pillow, python-pptx and Playwright with Chromium. Designs use the
+    host image tool or the optional Oil Slide account and credits.
+  source_types:
+  - 文本/想法
+  - Office 文档
+  tool_forms:
+  - Agent Skill
+  output_forms:
+  - PPT/演示文稿
+  - 网页/交互页面
+  - 信息图/视觉报告
   catalog_section: main
   readme_group: presentation
 - name: PowerPoint Agent Skills by geekfujiwara

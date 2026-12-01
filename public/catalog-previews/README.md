@@ -1,13 +1,11 @@
 # Official preview assets
 
-These files are unmodified copies of official project examples, downloaded on
-2026-09-29. Presentation crops are applied in CSS; the detail gallery retains the
-original file. The site's UI is implemented in React, not as a generated image.
+The catalog keeps local copies of official examples for its featured projects. The PNG for Open Artifact is a full frame from the project’s demo video at 00:20, captured on 2026-12-02. The other three images were downloaded on 2026-09-29.
 
 | File | Official source |
 | --- | --- |
 | open-design.png | https://raw.githubusercontent.com/nexu-io/open-design/HEAD/docs/screenshots/skills/deck-swiss-international.png |
-| baoyu-design.webp | https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/codex-reader-mac-app.webp |
+| open-artifact.png | [Open Artifact demo at 00:20](https://github.com/user-attachments/assets/0d141d5a-5176-4ddd-af0d-51c0df259363#t=20) |
 | paperbanana.jpg | https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/assets/teaser_figure.jpg |
 | graphify.png | https://raw.githubusercontent.com/Graphify-Labs/graphify/v8/docs/graph-hero.png |
 

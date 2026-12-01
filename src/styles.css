@@ -67,7 +67,6 @@ summary::-webkit-details-marker { display: none; }
 .thumbnail { display: block; aspect-ratio: 1.8; width: 100%; overflow: hidden; position: relative; }
 .thumbnail img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .thumbnail.crop-slide img { position: absolute; max-width: none; width: 131%; height: auto; left: -26%; top: -22%; }
-.thumbnail.crop-reader img { position: absolute; max-width: none; width: 174%; height: auto; left: -70%; top: -34%; }
 .tool-copy { grid-column: 2; min-width: 0; padding: 0; }
 .tool-title, .detail-title { display: flex; align-items: center; flex-wrap: wrap; gap: 9px 13px; }
 .tool-title h2, .detail-title h1 { min-width: 0; }

@@ -1,8 +1,16 @@
 # Search Log
 
-Last researched: 2026-11-16.
+Last researched: 2026-12-02.
 
 This log records the discovery process used to seed the catalog. The goal is broad coverage with a clear audit trail, not a claim that every low-quality demo on GitHub has been included.
+
+Update on 2026-12-02. Added four projects and revised two existing records, bringing the catalog from 904 to 908 entries. Discovery combined GitHub searches for recently created diagram and presentation tools with a search for scientific figure generators.
+
+- Sakana AI’s AutoIllustrate produces editable draw.io source and a separate restyled PNG. FigTree assembles editable SVG fragments from a paper or PDF. Its public repository has no license file. The paper contains examples of the generated figures. [AutoIllustrate pipeline](https://github.com/SakanaAI/AutoIllustrate/blob/main/docs/pipeline.md) · [FigTree implementation](https://github.com/yepengliu/FigTree) · [FigTree paper](https://arxiv.org/abs/2609.01006)
+- open-diagram renders architecture maps from Python, JSON or a subset of Mermaid, with layout checks and optional Chromium PNG export. Oil Slide reconstructs approved artwork as HTML slides and PowerPoint with editable text. Checked the official diagram SVG and Oil Slide showcase image. [open-diagram gallery](https://open-diagram.dev/gallery.html) · [Oil Slide export guide](https://github.com/oil-oil/oil-slide/blob/main/oil-slide/references/restore-and-pptx.md)
+- The former baoyu-design URL now resolves to Open Artifact. Updated the existing listing and checked its eight-slide First Light example and official demo recording. Paper2Any’s authors identify the Apache-2.0 repository as a legacy snapshot and Nexus Office as a separate hosted implementation. The Paper2Any examples now point to the original paper workflows. [Open Artifact examples](https://openartifact.net/playground/slides/) · [Paper2Any project status](https://github.com/OpenDCAI/Paper2Any#open-source-repository-vs-hosted-nexus-office)
+
+The targeted scrape retrieved ten official sources across the six records. The retained examples, documentation and media cover 46 distinct destinations. Checked repository files through GitHub, fetched linked pages, inspected preview image headers and verified section anchors. Capabilities and prerequisites come from the authors’ documentation. The model generation pipelines were not run.
 
 Update on 2026-11-16: refreshed mcp_excalidraw using the current official README and GitHub API (MIT, 2,650 stars). Recorded CLI/REST access, 27 MCP tools, Node >=20, browser-only Mermaid/viewport operations, installed offline headless PNG/SVG rendering, optional embedded-scene PNGs, CJK/system-font requirements, CDN canvas fonts, encrypted optional sharing and private durable storage. Model privacy depends on the host. Targeted scraping fetched the README and homepage; preferred the current repository over the older homepage description, deduplicated demo links/assets and added official CLI/rendering/persistence/privacy sections. Coverage remains 904; other discovery results mainly repeated existing entries. Capabilities are documentation-backed, not a runtime test of the candidate.
 

@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-11-16T07:06:52+00:00",
-  "lastResearched": "2026-11-16",
+  "generatedAt": "2026-12-01T20:21:48+00:00",
+  "lastResearched": "2026-12-02",
   "sourceCatalog": "data/catalog.yml",
   "summary": {
-    "total": 904,
-    "openSource": 218,
+    "total": 908,
+    "openSource": 220,
     "saas": 81,
-    "modelApi": 277,
-    "examples": 1927,
-    "effectAssets": 2356,
-    "docs": 2263
+    "modelApi": 279,
+    "examples": 1942,
+    "effectAssets": 2351,
+    "docs": 2280
   },
   "facets": {
     "sourceTypes": {
-      "论文/科研资料": 90,
-      "PDF/文档": 263,
-      "文本/想法": 596,
-      "数据/表格": 384,
-      "代码/技术描述": 193,
+      "论文/科研资料": 92,
+      "PDF/文档": 265,
+      "文本/想法": 599,
+      "代码/技术描述": 194,
+      "数据/表格": 385,
       "任意/多源": 172,
-      "网页/搜索结果": 220,
+      "网页/搜索结果": 219,
       "代码库": 104,
-      "DSL/代码": 188,
+      "DSL/代码": 189,
       "新闻/资讯": 33,
       "知识库/个人资料": 87,
-      "Office 文档": 179,
+      "Office 文档": 181,
       "引用网络": 5,
       "数据库": 80,
       "视频/音频": 3
     },
     "toolForms": {
-      "开源应用/框架": 218,
-      "Agent Skill": 374,
+      "开源应用/框架": 220,
+      "研究原型": 14,
+      "Agent Skill": 376,
       "Skill 集合": 91,
-      "MCP Server": 297,
+      "MCP Server": 299,
       "产品/SaaS": 81,
       "数据集/评测": 5,
       "Bot/助手": 29,
-      "研究原型": 13,
-      "API/SDK/库": 144,
+      "API/SDK/库": 145,
       "Awesome/索引": 27
     },
     "outputForms": {
-      "图形摘要/信息图": 70,
-      "PPT/演示文稿": 385,
+      "图形摘要/信息图": 71,
+      "架构图/流程图": 206,
+      "PPT/演示文稿": 386,
+      "SVG/PNG/PDF": 407,
       "网页/交互页面": 334,
       "问答/学习材料": 23,
-      "报告/长文档": 132,
+      "报告/长文档": 133,
       "证据表": 84,
       "信息图/视觉报告": 123,
       "图表/仪表盘": 293,
-      "架构图/流程图": 202,
-      "SVG/PNG/PDF": 403,
       "报告/简报": 99,
-      "白板/思维导图": 51,
+      "白板/思维导图": 52,
       "图表/Mermaid": 81,
       "视频/音频": 81,
       "结构化数据/Markdown": 145,
@@ -66,29 +66,29 @@
       "图表/渲染输出": 30
     },
     "dependencies": {
-      "本地语言环境": 771,
-      "模型 API": 277,
-      "文档解析/OCR": 129,
-      "渲染/导出": 802,
+      "本地语言环境": 775,
+      "模型 API": 279,
+      "文档解析/OCR": 130,
+      "渲染/导出": 806,
       "GPU/加速器": 24,
-      "模板/素材": 457,
-      "Agent 宿主": 466,
-      "系统工具": 229,
+      "模板/素材": 456,
+      "Agent 宿主": 470,
+      "系统工具": 230,
       "浏览器/账号": 205,
       "存储/索引": 140,
-      "MCP Client": 307,
+      "MCP Client": 309,
       "外部检索/数据源": 188,
       "代码分析工具": 66
     },
     "categories": {
-      "paper-visualization": 30,
+      "paper-visualization": 32,
       "doc-to-knowledge": 72,
       "research-report": 39,
       "infographic-report": 82,
       "data-dashboard": 140,
-      "diagram-generation": 106,
+      "diagram-generation": 107,
       "literature-map": 5,
-      "presentation-tools": 277,
+      "presentation-tools": 278,
       "rendering-primitive": 29,
       "video-generation": 31,
       "codebase-map": 54,
@@ -96,17 +96,17 @@
       "meta-index": 29
     },
     "groups": {
-      "paper": 45,
+      "paper": 47,
       "text_visual": 111,
       "web_news": 9,
       "support_mindmap": 20,
       "docs": 44,
       "support_doc_parse": 24,
-      "presentation": 285,
+      "presentation": 286,
       "data": 133,
       "video": 32,
       "code": 61,
-      "support_render": 72,
+      "support_render": 73,
       "diagrams": 20,
       "indexes": 28,
       "diagram": 14,
@@ -120,7 +120,7 @@
       "name": "Paper2Any",
       "url": "https://github.com/OpenDCAI/Paper2Any",
       "primaryUrl": "https://github.com/OpenDCAI/Paper2Any",
-      "homepage": "https://paper2any-studio.cpolar.cn/",
+      "homepage": null,
       "category": "paper-visualization",
       "surface": "open-source",
       "dependencies": [
@@ -131,127 +131,239 @@
         "GPU/加速器",
         "模板/素材"
       ],
-      "stars": 2605,
+      "stars": 2833,
       "license": "Apache-2.0",
-      "updated": "2026-06-14",
-      "note": "Paper/text/topic to editable research figures, technical route diagrams, presentation slides, posters, scripts, and multimodal content.",
+      "updated": "2026-08-31",
+      "note": "The legacy Apache-2.0 Paper2Any codebase turns papers, text and images into editable research figures, draw.io diagrams, posters and PowerPoint decks. Paper2PPT and Paper2Figure use model APIs. Image2Drawio and the PDF/image-to-slide paths require a local or external SAM3 segmentation service. ONLYOFFICE integration is optional for editing PPTX online. The authors now develop Nexus Office as a separate hosted product on a new stack.",
       "sourceTypes": [
-        "论文/科研资料"
+        "论文/科研资料",
+        "PDF/文档",
+        "文本/想法"
       ],
       "toolForms": [
         "开源应用/框架"
       ],
       "outputForms": [
         "图形摘要/信息图",
+        "架构图/流程图",
         "PPT/演示文稿",
-        "网页/交互页面"
+        "SVG/PNG/PDF"
       ],
       "catalogSection": "main",
       "readmeGroup": "paper",
       "docs": [
         {
           "kind": "docs",
-          "title": "ONLYOFFICE editable PPTX deployment",
-          "url": "https://github.com/OpenDCAI/Paper2Any/blob/HEAD/docs/onlyoffice-editable-ppt.md",
+          "title": "Open-source snapshot and hosted successor",
+          "url": "https://github.com/OpenDCAI/Paper2Any#open-source-repository-vs-hosted-nexus-office",
           "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
         },
         {
           "kind": "docs",
-          "title": "Configuration Guide",
-          "url": "https://github.com/OpenDCAI/Paper2Any/blob/HEAD/docs/guides/configuration.md",
+          "title": "Legacy Paper2Any guide",
+          "url": "https://github.com/OpenDCAI/Paper2Any#legacy-paper2any-documentation",
+          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Configuration guide",
+          "url": "https://github.com/OpenDCAI/Paper2Any/blob/main/docs/guides/configuration.md",
+          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Optional ONLYOFFICE editor",
+          "url": "https://github.com/OpenDCAI/Paper2Any/blob/main/docs/onlyoffice-editable-ppt.md",
           "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
         }
       ],
-      "examples": [],
+      "examples": [
+        {
+          "kind": "showcase",
+          "title": "Legacy figure, diagram and presentation examples",
+          "url": "https://github.com/OpenDCAI/Paper2Any#-showcase",
+          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
+        }
+      ],
       "effectAssets": [
         {
           "kind": "gif",
-          "title": "Model Arch Demo",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2figure/model-arch-demo.gif",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
-        },
-        {
-          "kind": "gif",
-          "title": "Demo",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2ppt/demo.gif",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
-        },
-        {
-          "kind": "gif",
-          "title": "Frontend Gallery Review",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2ppt/frontend-gallery-review.gif",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
-        },
-        {
-          "kind": "gif",
-          "title": "Demo",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2video/demo.gif",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
-        },
-        {
-          "kind": "gif",
-          "title": "Polish Demo",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/pptpolish/polish-demo.gif",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "Technical Roadmap Output",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2figure/technical-roadmap-output.png",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "Paper2Poster Ppt Result",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2poster/paper2poster-ppt-result.png",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "Paper2Poster Png Result",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2poster/paper2poster-png-result.png",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
-        },
-        {
-          "kind": "gif",
-          "title": "Image To Drawio Editor",
+          "title": "Image converted to an editable draw.io diagram",
           "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/drawio/image-to-drawio-editor.gif",
           "thumbnailUrl": null,
           "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
         },
         {
           "kind": "gif",
-          "title": "Framework Drawio Editor",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/drawio/framework-drawio-editor.gif",
+          "title": "Research architecture figure",
+          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2figure/model-arch-demo.gif",
           "thumbnailUrl": null,
           "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
         },
         {
           "kind": "gif",
-          "title": "Frontend Canvas Edit",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2ppt/frontend-canvas-edit.gif",
+          "title": "Paper-to-slides workflow",
+          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2ppt/demo.gif",
           "thumbnailUrl": null,
           "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
         },
         {
           "kind": "image",
-          "title": "Paper2Any Web Interface",
-          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/ui/home.png",
+          "title": "Technical roadmap figure",
+          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2figure/technical-roadmap-output.png",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
+        },
+        {
+          "kind": "image",
+          "title": "Academic poster",
+          "url": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/static/new_readme/paper2poster/paper2poster-png-result.png",
           "thumbnailUrl": null,
           "source": "https://raw.githubusercontent.com/OpenDCAI/Paper2Any/HEAD/README.md"
         }
       ],
+      "docsCount": 4,
+      "examplesCount": 1,
+      "effectAssetsCount": 5
+    },
+    {
+      "name": "AutoIllustrate",
+      "url": "https://github.com/SakanaAI/AutoIllustrate",
+      "primaryUrl": "https://github.com/SakanaAI/AutoIllustrate",
+      "homepage": null,
+      "category": "paper-visualization",
+      "surface": "open-source",
+      "dependencies": [
+        "Agent 宿主",
+        "本地语言环境",
+        "系统工具",
+        "模型 API",
+        "渲染/导出"
+      ],
+      "stars": 140,
+      "license": "Apache-2.0",
+      "updated": "2026-10-15",
+      "note": "A command-line tool for turning a methods section or system description into an editable draw.io figure and a PNG export. The boxes, labels and connectors remain editable in draw.io. Embedded plots are images and the optional visual restyle produces a separate PNG. The default workflow uses a coding agent, Node 22+, Python 3.10+, the draw.io desktop CLI and provider access for vision audits and image generation.",
+      "sourceTypes": [
+        "论文/科研资料",
+        "文本/想法",
+        "代码/技术描述"
+      ],
+      "toolForms": [
+        "开源应用/框架"
+      ],
+      "outputForms": [
+        "图形摘要/信息图",
+        "架构图/流程图",
+        "SVG/PNG/PDF"
+      ],
+      "catalogSection": "main",
+      "readmeGroup": "paper",
+      "docs": [
+        {
+          "kind": "docs",
+          "title": "Installation and rendering prerequisites",
+          "url": "https://github.com/SakanaAI/AutoIllustrate/blob/main/docs/install.md",
+          "source": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Figure construction and editability",
+          "url": "https://github.com/SakanaAI/AutoIllustrate/blob/main/docs/pipeline.md",
+          "source": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "example",
+          "title": "Source methods section for the worked figure",
+          "url": "https://github.com/SakanaAI/AutoIllustrate/blob/main/examples/ai_scientist_method.tex",
+          "source": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md"
+        },
+        {
+          "kind": "example",
+          "title": "Worked figure and its two outputs",
+          "url": "https://github.com/SakanaAI/AutoIllustrate#quickstart",
+          "source": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md"
+        }
+      ],
+      "effectAssets": [
+        {
+          "kind": "image",
+          "title": "Diagram exported from the editable draw.io source",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/docs/assets/example_ai_scientist.png",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md"
+        },
+        {
+          "kind": "image",
+          "title": "Restyled PNG of the same diagram",
+          "url": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/docs/assets/example_ai_scientist_enhanced.png",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/SakanaAI/AutoIllustrate/HEAD/README.md"
+        }
+      ],
       "docsCount": 2,
-      "examplesCount": 0,
-      "effectAssetsCount": 12
+      "examplesCount": 2,
+      "effectAssetsCount": 2
+    },
+    {
+      "name": "FigTree",
+      "url": "https://github.com/yepengliu/FigTree",
+      "primaryUrl": "https://github.com/yepengliu/FigTree",
+      "homepage": "https://arxiv.org/abs/2609.01006",
+      "category": "paper-visualization",
+      "surface": "research",
+      "dependencies": [
+        "Agent 宿主",
+        "本地语言环境",
+        "模型 API",
+        "文档解析/OCR",
+        "渲染/导出"
+      ],
+      "stars": 2,
+      "license": "unknown",
+      "updated": "2026-10-24",
+      "note": "Research implementation that reads paper text or extracts text from a PDF and splits a methodology figure into smaller SVG drawings. It renders each fragment to PNG, reviews the image and SVG together, and assembles the revised fragments into one editable SVG. The Python pipeline invokes an authenticated Claude CLI. Gemini access is optional for generating icons. The authors publish the code and paper without a license file in the inspected repository.",
+      "sourceTypes": [
+        "论文/科研资料",
+        "PDF/文档"
+      ],
+      "toolForms": [
+        "研究原型"
+      ],
+      "outputForms": [
+        "架构图/流程图",
+        "SVG/PNG/PDF"
+      ],
+      "catalogSection": "main",
+      "readmeGroup": "paper",
+      "docs": [
+        {
+          "kind": "docs",
+          "title": "Pipeline guide",
+          "url": "https://github.com/yepengliu/FigTree/blob/main/PIPELINE_GUIDE.md",
+          "source": "https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Input formats and CLI",
+          "url": "https://github.com/yepengliu/FigTree#usage",
+          "source": "https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "paper",
+          "title": "Figures as Programs — paper and generated figure examples",
+          "url": "https://arxiv.org/pdf/2609.01006",
+          "source": "https://raw.githubusercontent.com/yepengliu/FigTree/HEAD/README.md"
+        }
+      ],
+      "effectAssets": [],
+      "docsCount": 2,
+      "examplesCount": 1,
+      "effectAssetsCount": 0
     },
     {
       "name": "Paper2Slides",
@@ -21618,6 +21730,110 @@
       "effectAssetsCount": 1
     },
     {
+      "name": "open-diagram",
+      "url": "https://github.com/lukendeasy/open-diagram",
+      "primaryUrl": "https://github.com/lukendeasy/open-diagram",
+      "homepage": "https://open-diagram.dev",
+      "category": "diagram-generation",
+      "surface": "library",
+      "dependencies": [
+        "本地语言环境",
+        "渲染/导出",
+        "MCP Client",
+        "Agent 宿主"
+      ],
+      "stars": 449,
+      "license": "MIT",
+      "updated": "2026-11-25",
+      "note": "Renders architecture maps and process diagrams from Python or JSON, and imports a subset of Mermaid flowcharts. Layout checks name overlapping panels and lines that cross a panel. SVG export runs with Python 3.10+ and stores text as paths. PNG export adds a Chromium-based browser. A local MCP server and agent skill expose the same tools to coding assistants.",
+      "sourceTypes": [
+        "代码/技术描述",
+        "DSL/代码"
+      ],
+      "toolForms": [
+        "API/SDK/库",
+        "MCP Server",
+        "Agent Skill"
+      ],
+      "outputForms": [
+        "架构图/流程图",
+        "SVG/PNG/PDF"
+      ],
+      "catalogSection": "support_render",
+      "readmeGroup": "support_render",
+      "docs": [
+        {
+          "kind": "docs",
+          "title": "Agent skill and MCP server",
+          "url": "https://github.com/lukendeasy/open-diagram/blob/main/docs/agents.md",
+          "source": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Mermaid flowchart import and syntax coverage",
+          "url": "https://github.com/lukendeasy/open-diagram/blob/main/docs/mermaid.md",
+          "source": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Python layout reference",
+          "url": "https://github.com/lukendeasy/open-diagram/blob/main/docs/python.md",
+          "source": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "JSON diagram format",
+          "url": "https://github.com/lukendeasy/open-diagram/blob/main/docs/json.md",
+          "source": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "showcase",
+          "title": "Diagram gallery",
+          "url": "https://open-diagram.dev/gallery.html",
+          "source": "https://open-diagram.dev"
+        },
+        {
+          "kind": "example",
+          "title": "Systems map in Python",
+          "url": "https://github.com/lukendeasy/open-diagram/blob/main/examples/systems_map.py",
+          "source": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md"
+        },
+        {
+          "kind": "example",
+          "title": "Email delivery as JSON",
+          "url": "https://github.com/lukendeasy/open-diagram/blob/main/examples/email_delivery.json",
+          "source": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md"
+        },
+        {
+          "kind": "example",
+          "title": "Sign-up flow in Mermaid",
+          "url": "https://github.com/lukendeasy/open-diagram/blob/main/examples/signup_flow.mmd",
+          "source": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md"
+        }
+      ],
+      "effectAssets": [
+        {
+          "kind": "image",
+          "title": "Video platform systems map",
+          "url": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/docs/images/systems_map.png",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md"
+        },
+        {
+          "kind": "image",
+          "title": "Search request quick start",
+          "url": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/docs/images/quickstart.png",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/lukendeasy/open-diagram/HEAD/README.md"
+        }
+      ],
+      "docsCount": 4,
+      "examplesCount": 4,
+      "effectAssetsCount": 2
+    },
+    {
       "name": "mcp_excalidraw",
       "url": "https://github.com/yctimlin/mcp_excalidraw",
       "primaryUrl": "https://github.com/yctimlin/mcp_excalidraw",
@@ -37349,96 +37565,118 @@
       "effectAssetsCount": 0
     },
     {
-      "name": "baoyu-design",
-      "url": "https://github.com/JimLiu/baoyu-design",
-      "primaryUrl": "https://github.com/JimLiu/baoyu-design",
-      "homepage": null,
+      "name": "Open Artifact",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "primaryUrl": "https://github.com/JimLiu/open-artifact",
+      "homepage": "https://openartifact.net/",
       "category": "infographic-report",
-      "surface": "skill",
+      "surface": "open-source",
       "dependencies": [
         "Agent 宿主",
-        "模型 API",
         "本地语言环境",
         "渲染/导出",
-        "模板/素材"
+        "MCP Client"
       ],
-      "stars": 2944,
-      "license": "MIT",
-      "updated": "2026-07-30",
-      "note": "Portable Agent Skill that runs a Claude Design-style workflow locally in Cursor, Claude Code, Codex, or other file-capable agents to produce polished HTML UI mockups, prototypes, dashboards, wireframes, landing pages, mobile apps, and slide decks.",
+      "stars": 865,
+      "license": "Apache-2.0",
+      "updated": "2026-12-01",
+      "note": "Formerly baoyu-design. A coding agent writes local project files for slides, whiteboards, dashboards and documents. A browser editor lets people edit the result and send comments back to the agent. Data dashboards can read CSV or JSON and export HTML or PDF. Slides export PPTX, PDF, PNG or HTML. The plugin uses Node.js 22.18+ and a local daemon. Optional model calls and external data connectors use the sources the user enables.",
       "sourceTypes": [
         "文本/想法",
-        "网页/搜索结果",
+        "数据/表格",
         "PDF/文档",
-        "代码/技术描述"
+        "Office 文档"
       ],
       "toolForms": [
-        "Agent Skill"
+        "开源应用/框架",
+        "Agent Skill",
+        "MCP Server"
       ],
       "outputForms": [
         "网页/交互页面",
-        "信息图/视觉报告",
         "PPT/演示文稿",
-        "图表/仪表盘"
+        "图表/仪表盘",
+        "白板/思维导图",
+        "报告/长文档"
       ],
       "catalogSection": "main",
       "readmeGroup": "text_visual",
-      "docs": [],
+      "docs": [
+        {
+          "kind": "docs",
+          "title": "Artifact types and export formats",
+          "url": "https://github.com/JimLiu/open-artifact/blob/main/docs/artifact-types.md",
+          "source": "https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Agent, CLI and MCP workflow",
+          "url": "https://github.com/JimLiu/open-artifact/blob/main/docs/agent-guide.md",
+          "source": "https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Model sources and connectors",
+          "url": "https://github.com/JimLiu/open-artifact/blob/main/docs/settings.md",
+          "source": "https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Slide editor and export",
+          "url": "https://github.com/JimLiu/open-artifact/blob/main/docs/types/slides.md",
+          "source": "https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Dashboard data sources",
+          "url": "https://github.com/JimLiu/open-artifact/blob/main/docs/types/data.md",
+          "source": "https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md"
+        }
+      ],
       "examples": [
         {
-          "kind": "template",
-          "title": "`starter-components/`",
-          "url": "https://github.com/JimLiu/baoyu-design/blob/HEAD/skills/baoyu-design/starter-components/",
-          "source": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md"
+          "kind": "demo",
+          "title": "Slides editor",
+          "url": "https://openartifact.net/playground/slides/",
+          "source": "https://openartifact.net/"
+        },
+        {
+          "kind": "demo",
+          "title": "Data dashboard",
+          "url": "https://openartifact.net/playground/data/",
+          "source": "https://openartifact.net/"
+        },
+        {
+          "kind": "demo",
+          "title": "Whiteboard",
+          "url": "https://openartifact.net/playground/whiteboard/",
+          "source": "https://openartifact.net/"
+        },
+        {
+          "kind": "demo",
+          "title": "Page editor",
+          "url": "https://openartifact.net/playground/page/",
+          "source": "https://openartifact.net/"
+        },
+        {
+          "kind": "example",
+          "title": "First Light slide deck source",
+          "url": "https://github.com/JimLiu/open-artifact/tree/main/website/playground/showcase/slides",
+          "source": "https://openartifact.net/playground/slides/"
         }
       ],
       "effectAssets": [
         {
-          "kind": "image",
-          "title": "Cursor running baoyu-design",
-          "url": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/cursor-reader-mac-app.webp",
+          "kind": "video",
+          "title": "Local editing and agent feedback demo",
+          "url": "https://github.com/user-attachments/assets/0d141d5a-5176-4ddd-af0d-51c0df259363",
           "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "Codex running baoyu-design",
-          "url": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/codex-reader-mac-app.webp",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "Claude running baoyu-design",
-          "url": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/claude-reader-mac-app.webp",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "Claude Design running the same Reader Mac App prompt",
-          "url": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/claude-design-reader-mac-app.webp",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "preview.html of a design system imported from the Chakra UI Figma Kit .fig",
-          "url": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/assets/screenshots/figma-import-chakra-preview.webp",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "Chart",
-          "url": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/chart.png",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/JimLiu/baoyu-design/HEAD/README.md"
+          "source": "https://raw.githubusercontent.com/JimLiu/open-artifact/HEAD/README.md"
         }
       ],
-      "docsCount": 0,
-      "examplesCount": 1,
-      "effectAssetsCount": 6
+      "docsCount": 5,
+      "examplesCount": 5,
+      "effectAssetsCount": 1
     },
     {
       "name": "Open CoDesign",
@@ -74383,6 +74621,98 @@
       "docsCount": 22,
       "examplesCount": 7,
       "effectAssetsCount": 0
+    },
+    {
+      "name": "Oil Slide",
+      "url": "https://github.com/oil-oil/oil-slide",
+      "primaryUrl": "https://github.com/oil-oil/oil-slide",
+      "homepage": "https://slide.oiloil.org",
+      "category": "presentation-tools",
+      "surface": "skill",
+      "dependencies": [
+        "Agent 宿主",
+        "本地语言环境",
+        "模型 API",
+        "渲染/导出"
+      ],
+      "stars": 166,
+      "license": "MIT",
+      "updated": "2026-12-01",
+      "note": "An agent skill turns a brief, brand materials or an old deck into visual drafts, then rebuilds approved pages as editable HTML slides and exports native PowerPoint. Slide text is editable and artwork can remain raster. It also produces portrait 3:4 carousel images. Local export uses Python 3.10+, Pillow, python-pptx and Playwright with Chromium. Designs use the host image tool or the optional Oil Slide account and credits.",
+      "sourceTypes": [
+        "文本/想法",
+        "Office 文档"
+      ],
+      "toolForms": [
+        "Agent Skill"
+      ],
+      "outputForms": [
+        "PPT/演示文稿",
+        "网页/交互页面",
+        "信息图/视觉报告"
+      ],
+      "catalogSection": "main",
+      "readmeGroup": "presentation",
+      "docs": [
+        {
+          "kind": "docs",
+          "title": "Agent skill and visual draft workflow",
+          "url": "https://github.com/oil-oil/oil-slide/blob/main/oil-slide/SKILL.md",
+          "source": "https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "HTML reconstruction and PowerPoint export",
+          "url": "https://github.com/oil-oil/oil-slide/blob/main/oil-slide/references/restore-and-pptx.md",
+          "source": "https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "showcase",
+          "title": "低光照行人检测算法 · 毕业设计答辩",
+          "url": "https://slide.oiloil.org/gallery/thesis-defense-vision",
+          "source": "https://slide.oiloil.org/"
+        },
+        {
+          "kind": "showcase",
+          "title": "2026 Q3 用户增长与留存复盘",
+          "url": "https://slide.oiloil.org/gallery/q3-growth-review",
+          "source": "https://slide.oiloil.org/"
+        },
+        {
+          "kind": "showcase",
+          "title": "分布式共识引擎原理精讲",
+          "url": "https://slide.oiloil.org/gallery/consensus-engine-blueprint",
+          "source": "https://slide.oiloil.org/"
+        }
+      ],
+      "effectAssets": [
+        {
+          "kind": "image",
+          "title": "Three reconstructed HTML slide decks",
+          "url": "https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/docs/assets/showcase.webp",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md"
+        },
+        {
+          "kind": "image",
+          "title": "Eight-slide illustrated deck",
+          "url": "https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/docs/assets/showcase-deepseek-anime.webp",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md"
+        },
+        {
+          "kind": "image",
+          "title": "Portrait carousel examples",
+          "url": "https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/docs/assets/showcase-xhs-3x4.webp",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/README.md"
+        }
+      ],
+      "docsCount": 2,
+      "examplesCount": 3,
+      "effectAssetsCount": 3
     },
     {
       "name": "PowerPoint Agent Skills by geekfujiwara",

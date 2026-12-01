@@ -342,7 +342,8 @@ export function App() {
     const index = signals.snapshot ? signalIndex(signals.snapshot) : new Map();
     return { ...catalog, entries: catalog.entries.map(entry => ({ ...entry, activity: index.get(githubRepository(entry.url)?.toLowerCase() ?? "") ?? null })) };
   }, [signals.snapshot]);
-  const toolName = params.get("tool");
+  const requestedName = params.get("tool");
+  const toolName = requestedName === "baoyu-design" ? "Open Artifact" : requestedName;
   const entry = toolName ? liveCatalog.entries.find((item) => item.name === toolName) : undefined;
   const browseParams = ["q", "topic", "source", "form", "output", "runtime", "group", "page", "sort", "activity"];
   const view = toolName || params.get("view") === "catalog" || params.get("view") === "guides" || browseParams.some(key => params.has(key)) ? "catalog" : "home";
