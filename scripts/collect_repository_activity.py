@@ -162,10 +162,23 @@ def verify_unavailable(row):
                             capture_output=True, text=True, timeout=120)
     body = json.loads(result.stdout)
     status = re.search(r"HTTP (\d+)", result.stderr)
-    return {"catalog_repo": row["catalog_repo"], "graphql_error": row["error"],
-            "rest_http_status": int(status.group(1)) if status else (200 if result.returncode == 0 else None),
-            "rest_message": body.get("message"),
-            "checked_at": datetime.now(timezone.utc).isoformat()}
+    verification = {"catalog_repo": row["catalog_repo"], "graphql_error": row["error"],
+                    "rest_http_status": int(status.group(1)) if status else (200 if result.returncode == 0 else None),
+                    "rest_message": body.get("message"),
+                    "checked_at": datetime.now(timezone.utc).isoformat()}
+    block_reason = (body.get("block") or {}).get("reason")
+    if block_reason:
+        verification["block_reason"] = block_reason
+    return verification
+
+
+def confirmed_unavailable(record):
+    if record["rest_http_status"] == 404:
+        return True
+    return (record["rest_http_status"] == 403
+            and record.get("rest_message") == "Repository access blocked"
+            and bool(record.get("block_reason")))
+
 
 
 def write_readme(output, summary):
@@ -177,7 +190,7 @@ def write_readme(output, summary):
 其中 {summary["github_catalog_entries"]} 个条目的主链接指向 GitHub，共 {summary["catalog_repo_urls"]} 个规范化仓库 URL。
 成功取得 {summary["repos_with_creation_date"]} 个仓库的元数据，
 其中 {coverage.get("ok", 0)} 个仓库取得完整默认分支历史，{coverage.get("empty", 0)} 个仓库为空。
-另有 {coverage.get("unavailable", 0)} 个仓库不可访问，REST 已复核为 HTTP 404，不计为零提交仓库。
+另有 {coverage.get("unavailable", 0)} 个仓库经 GitHub REST API 复核为不可访问，具体状态见 `unavailable.json`。这些仓库从提交统计中排除。
 
 原始月度序列覆盖 {summary["monthly_start"]} 至 {summary["monthly_end"]}，空月补零，当月标记为未结束。
 共计 {summary["total_commits"]:,} 次提交；网站分类图表从 2024-01 开始，合计见 `category-summary.json`。
@@ -279,7 +292,7 @@ def main():
     write_json(args.output / "unavailable.json", unavailable)
     incomplete = [r["catalog_repo"] for r in records
                   if r["metadata_status"] == "ok" and r["commit_status"] == "unavailable"]
-    unconfirmed = [r["catalog_repo"] for r in unavailable if r["rest_http_status"] != 404]
+    unconfirmed = [r["catalog_repo"] for r in unavailable if not confirmed_unavailable(r)]
     if incomplete or unconfirmed:
         raise RuntimeError(f"Incomplete snapshot; rerun without --refresh to resume. "
                            f"Histories: {incomplete}; unresolved metadata: {unconfirmed}")

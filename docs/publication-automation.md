@@ -20,7 +20,7 @@ On the first run of a new Shanghai calendar month, it refreshes the complete
 repository activity snapshot. `--refresh-activity` forces an extra refresh.
 Collection retries resume the pinned snapshot. A network or permission failure,
 or an incomplete Git history, fails publication instead of replacing the charts
-with partial counts. Confirmed inaccessible repositories remain recorded as 404.
+with partial counts. For inaccessible repositories, the snapshot records a GitHub 404 or a 403 with an explicit repository block and its reason. Other authorization and rate-limit errors stop publication.
 The script rebuilds category totals, eight localized pages, sixteen SVGs and the
 README chart sections. Dates, totals, category labels and coverage come from the
 snapshot. Python requires PyYAML and matplotlib; the configured Arial Unicode MS
