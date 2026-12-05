@@ -6928,6 +6928,29 @@ entries:
   - 白板/思维导图
   catalog_section: main
   readme_group: text_visual
+- name: Kite
+  url: https://kite.new/
+  homepage: https://kite.new/
+  category: diagram-generation
+  surface: product
+  dependencies:
+  - MCP Client
+  - 浏览器/账号
+  - 渲染/导出
+  - 模板/素材
+  note: Hosted design canvas that Claude, ChatGPT, Cursor and Codex connect to over remote MCP (https://kite.new/api/mcp) to draw real editable layers in the same file a team edits live; Figma copy and HTML/React/Tailwind export; free plan.
+  source_types:
+  - 文本/想法
+  - 代码/技术描述
+  tool_forms:
+  - 产品/SaaS
+  - MCP Server
+  output_forms:
+  - 网页/交互页面
+  - SVG/PNG/PDF
+  - 白板/思维导图
+  catalog_section: main
+  readme_group: text_visual
 - name: System Design Visualizer
   url: https://github.com/mallahyari/system-design-visualizer
   category: diagram-generation
