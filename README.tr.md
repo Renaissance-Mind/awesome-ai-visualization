@@ -2,8 +2,8 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
-[![Catalog](https://img.shields.io/badge/catalog-908_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--02-brightgreen)](docs/search-log.md)
+[![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--12-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | Türkçe | [Русский](README.ru.md)
 
@@ -26,17 +26,11 @@ Bazı proje adları, resmi terimler ve kısa açıklamalar arama kolaylığı ve
 [![Kategoriye göre aylık yeni depo sayısı](public/activity/tr/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/tr/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-02)
+## Latest Refresh (2026-12-12)
 
 | Proje | Güncelleme |
 | --- | --- |
-| [AutoIllustrate](https://github.com/SakanaAI/AutoIllustrate) | Makalenin yöntem bölümünden düzenlenebilir bir draw.io diyagramı üretir ve PNG olarak dışa aktarır. İsteğe bağlı olarak farklı bir görsel stil de uygular. |
-| [FigTree](https://github.com/yepengliu/FigTree) | Makale metninden veya PDF’den yöntemi çıkarır. SVG parçalarını çizip denetledikten sonra düzenlenebilir tek bir şekilde birleştirir. |
-| [open-diagram](https://github.com/lukendeasy/open-diagram) | Python, JSON ve desteklenen Mermaid akış şemalarından SVG üretir, yerleşim çakışmalarını denetler. PNG çıktısı için Chromium kullanır. |
-| [Oil Slide](https://github.com/oil-oil/oil-slide) | Onaylanan taslağı HTML slaytlarına ve metni düzenlenebilir bir PowerPoint sunumuna dönüştürür. Dikey görsel serileri de üretir. |
-| [Open Artifact](https://github.com/JimLiu/open-artifact) | Önceki katalog adı baoyu-design idi. Sunumları, beyaz tahtaları ve panoları yerelde düzenleyip yorumları ajana gönderebilirsiniz. |
-| [Paper2Any](https://github.com/OpenDCAI/Paper2Any) | Depo, makalelerden şekil ve slayt üreten özgün araçları içeriyor. Geliştiriciler Nexus Office üzerinde ayrı bir barındırılan hizmet olarak çalışıyor. |
-| [Azure Architecture Diagram Builder](https://aka.ms/diagram-builder) | Herkese açık demo bakımda ve GitHub kaynak depoya erişimi engelliyor. Yeniden açılış tarihi henüz açıklanmadı. |
+| [Slide Sage](https://github.com/rhnfzl/slide-sage) | Teknik içerik, metrik ve PPTX/PDF kaynaklarından etkileşimli HTML sunumları ve PDF; çevrimdışı paketleme, yerel dışa aktarma ve paylaşılan dosyalarda okunabilir not/veri koşulları. |
 
 ## ✨ Önerilen kullanım
 
@@ -652,6 +646,7 @@ Tools that turn text, documents, web pages, research material, or outlines into 
 | [slides-grab](https://github.com/NomaDamas/slides-grab) [![Star](https://img.shields.io/github/stars/NomaDamas/slides-grab?style=flat&logo=github&label=Star)](https://github.com/NomaDamas/slides-grab/stargazers) | Text/ideas / PDF/documents / Office docs / Web/search | Agent skill / API/SDK/library / Open-source app/framework | PPT/deck / Web/interactive page / SVG/PNG/PDF | Agent host / Local runtime / Rendering/export / System tools / Templates/assets |
 | [presentation-skill](https://github.com/siril9/presentation-skill) [![Star](https://img.shields.io/github/stars/siril9/presentation-skill?style=flat&logo=github&label=Star)](https://github.com/siril9/presentation-skill/stargazers) | Metin/fikirler / PDF/belgeler / Veri/tablolar / Makaleler/araştırma | Agent skill | PPT/sunum / Grafik/dashboard / Mimari/akış diyagramı / SVG/PNG/PDF | Agent host / Yerel runtime / Render/dışa aktarma / Şablonlar/assetler |
 | [Oil Slide](https://github.com/oil-oil/oil-slide) [![Star](https://img.shields.io/github/stars/oil-oil/oil-slide?style=flat&logo=github&label=Star)](https://github.com/oil-oil/oil-slide/stargazers) | Metin/fikirler / Office belgeleri | Agent Skill | PPT/sunum / Web/etkileşimli sayfa / İnfografik/görsel rapor | Agent host / Yerel runtime / Model API / Render/dışa aktarma |
+| [Slide Sage](https://github.com/rhnfzl/slide-sage) [![Star](https://img.shields.io/github/stars/rhnfzl/slide-sage?style=flat&logo=github&label=Star)](https://github.com/rhnfzl/slide-sage/stargazers) | Text/ideas / Data/tables / Code/technical text / Office docs / PDF/docs / Web/search | Agent skill | Web/interactive page / SVG/PNG/PDF | Agent host / Browser/account / Local runtime / Rendering/export / External data sources |
 | [PowerPoint Agent Skills by geekfujiwara](https://github.com/geekfujiwara/powerpoint-agent-skills) [![Star](https://img.shields.io/github/stars/geekfujiwara/powerpoint-agent-skills?style=flat&logo=github&label=Star)](https://github.com/geekfujiwara/powerpoint-agent-skills/stargazers) | Office documents / Text/ideas / Data/tables | Skill collection / Agent skill | PPT/deck / Architecture/flow diagram / Chart/dashboard | Agent host / Browser/account / Templates/assets |
 | [Open Presentation Format (OPF)](https://github.com/OpenPresentation/opf) [![Star](https://img.shields.io/github/stars/OpenPresentation/opf?style=flat&logo=github&label=Star)](https://github.com/OpenPresentation/opf/stargazers) | Text/ideas / Data/tables / DSL/code / Office documents | API/SDK/library / Skill collection / MCP server | PPT/deck / SVG/PNG/PDF / Structured data/Markdown | Agent host / Local runtime / Rendering/export / Templates/assets |
 | [deck](https://github.com/k1LoW/deck) [![Star](https://img.shields.io/github/stars/k1LoW/deck?style=flat&logo=github&label=Star)](https://github.com/k1LoW/deck/stargazers) | Metin/fikirler / PDF/belgeler / Web/arama | API/SDK/kütüphane | PPT/sunum | Yerel runtime / Tarayıcı/hesap / Harici arama/veri / Render/dışa aktarma / Şablonlar/assetler |

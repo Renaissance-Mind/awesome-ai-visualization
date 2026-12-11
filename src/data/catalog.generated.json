@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-01T20:36:59+00:00",
-  "lastResearched": "2026-12-02",
+  "generatedAt": "2026-12-11T23:28:27+00:00",
+  "lastResearched": "2026-12-12",
   "sourceCatalog": "data/catalog.yml",
   "summary": {
-    "total": 908,
+    "total": 909,
     "openSource": 220,
     "saas": 81,
     "modelApi": 279,
-    "examples": 1940,
+    "examples": 1944,
     "effectAssets": 2351,
-    "docs": 2276
+    "docs": 2279
   },
   "facets": {
     "sourceTypes": {
       "论文/科研资料": 92,
-      "PDF/文档": 265,
-      "文本/想法": 599,
-      "代码/技术描述": 194,
-      "数据/表格": 385,
+      "PDF/文档": 266,
+      "文本/想法": 600,
+      "代码/技术描述": 195,
+      "数据/表格": 386,
       "任意/多源": 172,
-      "网页/搜索结果": 219,
+      "网页/搜索结果": 220,
       "代码库": 104,
       "DSL/代码": 189,
       "新闻/资讯": 33,
       "知识库/个人资料": 87,
-      "Office 文档": 181,
+      "Office 文档": 182,
       "引用网络": 5,
       "数据库": 80,
       "视频/音频": 3
@@ -32,7 +32,7 @@
     "toolForms": {
       "开源应用/框架": 220,
       "研究原型": 14,
-      "Agent Skill": 376,
+      "Agent Skill": 377,
       "Skill 集合": 91,
       "MCP Server": 299,
       "产品/SaaS": 81,
@@ -45,8 +45,8 @@
       "图形摘要/信息图": 71,
       "架构图/流程图": 206,
       "PPT/演示文稿": 386,
-      "SVG/PNG/PDF": 407,
-      "网页/交互页面": 334,
+      "SVG/PNG/PDF": 408,
+      "网页/交互页面": 335,
       "问答/学习材料": 23,
       "报告/长文档": 133,
       "证据表": 84,
@@ -66,18 +66,18 @@
       "图表/渲染输出": 30
     },
     "dependencies": {
-      "本地语言环境": 775,
+      "本地语言环境": 776,
       "模型 API": 279,
       "文档解析/OCR": 130,
-      "渲染/导出": 806,
+      "渲染/导出": 807,
       "GPU/加速器": 24,
       "模板/素材": 456,
-      "Agent 宿主": 470,
+      "Agent 宿主": 471,
       "系统工具": 230,
-      "浏览器/账号": 205,
+      "浏览器/账号": 206,
       "存储/索引": 140,
       "MCP Client": 309,
-      "外部检索/数据源": 188,
+      "外部检索/数据源": 189,
       "代码分析工具": 66
     },
     "categories": {
@@ -88,7 +88,7 @@
       "data-dashboard": 140,
       "diagram-generation": 107,
       "literature-map": 5,
-      "presentation-tools": 278,
+      "presentation-tools": 279,
       "rendering-primitive": 29,
       "video-generation": 31,
       "codebase-map": 54,
@@ -102,7 +102,7 @@
       "support_mindmap": 20,
       "docs": 44,
       "support_doc_parse": 24,
-      "presentation": 286,
+      "presentation": 287,
       "data": 133,
       "video": 32,
       "code": 61,
@@ -74740,6 +74740,92 @@
       "effectAssets": [],
       "docsCount": 3,
       "examplesCount": 1,
+      "effectAssetsCount": 0
+    },
+    {
+      "name": "Slide Sage",
+      "url": "https://github.com/rhnfzl/slide-sage",
+      "primaryUrl": "https://github.com/rhnfzl/slide-sage",
+      "homepage": "https://rhnfzl.github.io/slide-sage/",
+      "category": "presentation-tools",
+      "surface": "skill",
+      "dependencies": [
+        "Agent 宿主",
+        "浏览器/账号",
+        "本地语言环境",
+        "渲染/导出",
+        "外部检索/数据源"
+      ],
+      "stars": 4,
+      "license": "MIT",
+      "updated": "2026-10-19",
+      "note": "Agent Skill for technical HTML presentations from supplied metrics, code, architecture descriptions, PPTX/PDF extraction or existing HTML decks. Produces browser-ready HTML with interactive charts, diagrams, code highlighting, navigation and speaker notes; PDF export uses local Playwright/Chromium (installed CLI or pinned npx fallback, first-run browser download). Native editable PPTX export is outside its scope. Modern browser suffices for viewing; conversion/image utilities require Python 3.11+, python-pptx, PyMuPDF and Pillow. Optional pinned chart/highlighting/animation CDNs and Google Fonts need network; opt-in inline-vendor.py downloads supported libraries, removes web fonts and rejects unsupported static remote assets, but cannot certify arbitrary custom JavaScript as network-free. No hosted editor/account, separate skill API key or GPU is documented. Agent/model calls follow host privacy. No skill telemetry; installer may collect its own install telemetry. Source material, notes and embedded data remain readable in shared HTML. Installation copies files; utilities run only when invoked.",
+      "sourceTypes": [
+        "文本/想法",
+        "数据/表格",
+        "代码/技术描述",
+        "Office 文档",
+        "PDF/文档",
+        "网页/搜索结果"
+      ],
+      "toolForms": [
+        "Agent Skill"
+      ],
+      "outputForms": [
+        "网页/交互页面",
+        "SVG/PNG/PDF"
+      ],
+      "catalogSection": "main",
+      "readmeGroup": "presentation",
+      "docs": [
+        {
+          "kind": "docs",
+          "title": "Agent workflow",
+          "url": "https://github.com/rhnfzl/slide-sage/blob/HEAD/skills/slide-sage/SKILL.md",
+          "source": "https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Security and offline boundaries",
+          "url": "https://github.com/rhnfzl/slide-sage/blob/HEAD/SECURITY.md",
+          "source": "https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Conversion requirements",
+          "url": "https://github.com/rhnfzl/slide-sage/blob/HEAD/skills/slide-sage/scripts/requirements.txt",
+          "source": "https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "showcase",
+          "title": "live gallery",
+          "url": "https://rhnfzl.github.io/slide-sage/",
+          "source": "https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md"
+        },
+        {
+          "kind": "example",
+          "title": "PRODUCT STORY Slide Sage introduction Charts, workflow diagrams, code, and the quality contract in one six-slide deck. Open deck →",
+          "url": "https://rhnfzl.github.io/slide-sage/skills/slide-sage/examples/slide-sage-intro.html",
+          "source": "https://rhnfzl.github.io/slide-sage/"
+        },
+        {
+          "kind": "example",
+          "title": "METRICS Engineering delivery review A decision-led monthly review with KPI hierarchy and a labeled sample trend chart. Open deck →",
+          "url": "https://rhnfzl.github.io/slide-sage/skills/slide-sage/examples/metrics-review.html",
+          "source": "https://rhnfzl.github.io/slide-sage/"
+        },
+        {
+          "kind": "example",
+          "title": "ARCHITECTURE Event-driven systems A concise teaching deck with a system flow, trade-offs, and code. Open deck →",
+          "url": "https://rhnfzl.github.io/slide-sage/skills/slide-sage/examples/architecture-teaching.html",
+          "source": "https://rhnfzl.github.io/slide-sage/"
+        }
+      ],
+      "effectAssets": [],
+      "docsCount": 3,
+      "examplesCount": 4,
       "effectAssetsCount": 0
     }
   ]

@@ -1,4 +1,4 @@
-last_researched: '2026-12-02'
+last_researched: '2026-12-12'
 schema:
   category: paper-visualization | research-report | literature-map | doc-to-knowledge | infographic-report | presentation-tools
     | video-generation | codebase-map | diagram-generation | data-dashboard | commercial-site | meta-index | rendering-primitive
@@ -24139,5 +24139,43 @@ entries:
   - PPT/演示文稿
   - 架构图/流程图
   - 图表/仪表盘
+  catalog_section: main
+  readme_group: presentation
+- name: Slide Sage
+  url: https://github.com/rhnfzl/slide-sage
+  homepage: https://rhnfzl.github.io/slide-sage/
+  category: presentation-tools
+  surface: skill
+  dependencies:
+  - Agent 宿主
+  - 浏览器/账号
+  - 本地语言环境
+  - 渲染/导出
+  - 外部检索/数据源
+  stars: 4
+  license: MIT
+  updated: '2026-10-19'
+  note: Agent Skill for technical HTML presentations from supplied metrics, code, architecture descriptions, PPTX/PDF
+    extraction or existing HTML decks. Produces browser-ready HTML with interactive charts, diagrams, code highlighting,
+    navigation and speaker notes; PDF export uses local Playwright/Chromium (installed CLI or pinned npx fallback,
+    first-run browser download). Native editable PPTX export is outside its scope. Modern browser suffices for viewing;
+    conversion/image utilities require Python 3.11+, python-pptx, PyMuPDF and Pillow. Optional pinned
+    chart/highlighting/animation CDNs and Google Fonts need network; opt-in inline-vendor.py downloads supported
+    libraries, removes web fonts and rejects unsupported static remote assets, but cannot certify arbitrary custom
+    JavaScript as network-free. No hosted editor/account, separate skill API key or GPU is documented. Agent/model calls
+    follow host privacy. No skill telemetry; installer may collect its own install telemetry. Source material, notes and
+    embedded data remain readable in shared HTML. Installation copies files; utilities run only when invoked.
+  source_types:
+  - 文本/想法
+  - 数据/表格
+  - 代码/技术描述
+  - Office 文档
+  - PDF/文档
+  - 网页/搜索结果
+  tool_forms:
+  - Agent Skill
+  output_forms:
+  - 网页/交互页面
+  - SVG/PNG/PDF
   catalog_section: main
   readme_group: presentation

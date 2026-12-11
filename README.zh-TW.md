@@ -2,8 +2,8 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
-[![Catalog](https://img.shields.io/badge/catalog-908_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--02-brightgreen)](docs/search-log.md)
+[![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--12-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | 繁體中文 | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md)
 
@@ -24,17 +24,11 @@
 [![各類別每月新建 repo 數](public/activity/zh-TW/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/zh-TW/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-02)
+## Latest Refresh (2026-12-12)
 
 | 專案 | 本次更新 |
 | --- | --- |
-| [AutoIllustrate](https://github.com/SakanaAI/AutoIllustrate) | 將論文方法章節繪成可編輯的 draw.io 圖並匯出 PNG，也能另存經模型潤飾的圖片。 |
-| [FigTree](https://github.com/yepengliu/FigTree) | 從論文文字或 PDF 擷取方法，分區繪製、檢查，再組合成可編輯的 SVG。 |
-| [open-diagram](https://github.com/lukendeasy/open-diagram) | 將 Python、JSON 或支援的 Mermaid 流程圖轉成 SVG，檢查版面重疊，搭配 Chromium 可匯出 PNG。 |
-| [Oil Slide](https://github.com/oil-oil/oil-slide) | 將確認後的設計稿重建為 HTML 投影片及文字可編輯的 PowerPoint，也支援直式輪播圖。 |
-| [Open Artifact](https://github.com/JimLiu/open-artifact) | 原收錄名稱為 baoyu-design。現在可在本機編輯投影片、白板及儀表板，並將註解傳回 Agent。 |
-| [Paper2Any](https://github.com/OpenDCAI/Paper2Any) | 儲存庫保留原版論文製圖與投影片工作流程。作者另行開發的 Nexus Office 是獨立的託管產品。 |
-| [Azure Architecture Diagram Builder](https://aka.ms/diagram-builder) | 公開展示站維護中，GitHub 已限制原始碼儲存庫的存取。維護者尚未公布重新開放的日期。 |
+| [Slide Sage](https://github.com/rhnfzl/slide-sage) | 將技術材料、指標與 PPTX/PDF 轉成互動 HTML 簡報與 PDF；記錄選用離線打包、本機匯出及分享檔案中可讀的備註與資料。 |
 
 ## ✨ 推薦使用方式
 
@@ -650,6 +644,7 @@
 | [slides-grab](https://github.com/NomaDamas/slides-grab) [![Star](https://img.shields.io/github/stars/NomaDamas/slides-grab?style=flat&logo=github&label=Star)](https://github.com/NomaDamas/slides-grab/stargazers) | Text/ideas / PDF/documents / Office docs / Web/search | Agent skill / API/SDK/library / Open-source app/framework | PPT/deck / Web/interactive page / SVG/PNG/PDF | Agent host / Local runtime / Rendering/export / System tools / Templates/assets |
 | [presentation-skill](https://github.com/siril9/presentation-skill) [![Star](https://img.shields.io/github/stars/siril9/presentation-skill?style=flat&logo=github&label=Star)](https://github.com/siril9/presentation-skill/stargazers) | 文字/想法 / PDF/文件 / 資料/表格 / 論文/科研資料 | Agent Skill | PPT/簡報 / 圖表/儀表板 / 架構圖/流程圖 / SVG/PNG/PDF | Agent 宿主 / 本機語言環境 / 渲染/匯出 / 範本/素材 |
 | [Oil Slide](https://github.com/oil-oil/oil-slide) [![Star](https://img.shields.io/github/stars/oil-oil/oil-slide?style=flat&logo=github&label=Star)](https://github.com/oil-oil/oil-slide/stargazers) | 文字/想法 / Office 文件 | Agent Skill | PPT/簡報 / 網頁/互動頁面 / 資訊圖/視覺報告 | Agent 宿主 / 本機語言環境 / 模型 API / 渲染/匯出 |
+| [Slide Sage](https://github.com/rhnfzl/slide-sage) [![Star](https://img.shields.io/github/stars/rhnfzl/slide-sage?style=flat&logo=github&label=Star)](https://github.com/rhnfzl/slide-sage/stargazers) | Text/ideas / Data/tables / Code/technical text / Office docs / PDF/docs / Web/search | Agent skill | Web/interactive page / SVG/PNG/PDF | Agent host / Browser/account / Local runtime / Rendering/export / External data sources |
 | [PowerPoint Agent Skills by geekfujiwara](https://github.com/geekfujiwara/powerpoint-agent-skills) [![Star](https://img.shields.io/github/stars/geekfujiwara/powerpoint-agent-skills?style=flat&logo=github&label=Star)](https://github.com/geekfujiwara/powerpoint-agent-skills/stargazers) | Office documents / Text/ideas / Data/tables | Skill collection / Agent skill | PPT/deck / Architecture/flow diagram / Chart/dashboard | Agent host / Browser/account / Templates/assets |
 | [Open Presentation Format (OPF)](https://github.com/OpenPresentation/opf) [![Star](https://img.shields.io/github/stars/OpenPresentation/opf?style=flat&logo=github&label=Star)](https://github.com/OpenPresentation/opf/stargazers) | Text/ideas / Data/tables / DSL/code / Office documents | API/SDK/library / Skill collection / MCP server | PPT/deck / SVG/PNG/PDF / Structured data/Markdown | Agent host / Local runtime / Rendering/export / Templates/assets |
 | [deck](https://github.com/k1LoW/deck) [![Star](https://img.shields.io/github/stars/k1LoW/deck?style=flat&logo=github&label=Star)](https://github.com/k1LoW/deck/stargazers) | 文字/想法 / PDF/文件 / 網頁/搜尋結果 | API/SDK/庫 | PPT/簡報 | 本機語言環境 / 瀏覽器/帳號 / 外部檢索/資料源 / 渲染/匯出 / 範本/素材 |

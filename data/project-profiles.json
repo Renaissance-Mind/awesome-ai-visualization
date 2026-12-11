@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "model": "@cf/qwen/qwen3-30b-a3b-fp8",
-  "sourceLastResearched": "2026-12-02",
+  "sourceLastResearched": "2026-12-12",
   "entries": {
     "Paper2Any": {
       "name": "Paper2Any",
@@ -33743,9 +33743,49 @@
         "https://github.com/geekfujiwara/powerpoint-agent-skills",
         "https://raw.githubusercontent.com/geekfujiwara/powerpoint-agent-skills/HEAD/README.md"
       ]
+    },
+    "Slide Sage": {
+      "name": "Slide Sage",
+      "url": "https://github.com/rhnfzl/slide-sage",
+      "sourceHash": "7d23ecd3f97f045c9f05db4c24188d46d7d2cfbf22f548a168d8dc2ad6c37489",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "生成交互式HTML演示文稿，包含图表、代码高亮和导航",
+      "explanation": "Slide Sage从提供的指标、代码、架构描述、PPTX/PDF提取或现有的HTML演示文稿中生成浏览器可用的HTML，具有交互式图表、代码高亮、导航和演讲者笔记。它使用本地Playwright/Chromium导出PDF，需要Python 3.11+和其他库。",
+      "useCases": [
+        "创建交互式HTML演示文稿",
+        "导出PDF文件"
+      ],
+      "input": [
+        "文本/想法",
+        "数据/表格",
+        "代码/技术描述",
+        "Office 文档",
+        "PDF/文档",
+        "网页/搜索结果"
+      ],
+      "output": [
+        "网页/交互页面",
+        "SVG/PNG/PDF"
+      ],
+      "form": [
+        "Agent Skill"
+      ],
+      "requirements": [
+        "Agent 宿主",
+        "浏览器/账号",
+        "本地语言环境",
+        "渲染/导出",
+        "外部检索/数据源"
+      ],
+      "originalDescription": "Agent Skill for technical HTML presentations from supplied metrics, code, architecture descriptions, PPTX/PDF extraction or existing HTML decks. Produces browser-ready HTML with interactive charts, diagrams, code highlighting, navigation and speaker notes; PDF export uses local Playwright/Chromium (installed CLI or pinned npx fallback, first-run browser download). Native editable PPTX export is outside its scope. Modern browser suffices for viewing; conversion/image utilities require Python 3.11+, python-pptx, PyMuPDF and Pillow. Optional pinned chart/highlighting/animation CDNs and Google Fonts need network; opt-in inline-vendor.py downloads supported libraries, removes web fonts and rejects unsupported static remote assets, but cannot certify arbitrary custom JavaScript as network-free. No hosted editor/account, separate skill API key or GPU is documented. Agent/model calls follow host privacy. No skill telemetry; installer may collect its own install telemetry. Source material, notes and embedded data remain readable in shared HTML. Installation copies files; utilities run only when invoked.",
+      "sources": [
+        "https://github.com/rhnfzl/slide-sage",
+        "https://rhnfzl.github.io/slide-sage/",
+        "https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md"
+      ]
     }
   },
-  "generatedAt": "2026-12-01T20:38:12.354Z",
+  "generatedAt": "2026-12-11T23:29:22.178Z",
   "models": [
     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
     "@cf/qwen/qwen3-30b-a3b-fp8"

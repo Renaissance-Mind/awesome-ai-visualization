@@ -2,8 +2,8 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
-[![Catalog](https://img.shields.io/badge/catalog-908_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--02-brightgreen)](docs/search-log.md)
+[![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--12-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | 한국어 | [Español](README.es.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md)
 
@@ -26,17 +26,11 @@
 [![분류별 월간 신규 저장소 수](public/activity/ko/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/ko/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-02)
+## Latest Refresh (2026-12-12)
 
 | 프로젝트 | 업데이트 내용 |
 | --- | --- |
-| [AutoIllustrate](https://github.com/SakanaAI/AutoIllustrate) | 논문의 방법 절을 편집 가능한 draw.io 도식으로 만들고 PNG로 내보낸다. 모델로 스타일을 다듬은 PNG도 따로 저장할 수 있다. |
-| [FigTree](https://github.com/yepengliu/FigTree) | 논문 본문이나 PDF에서 연구 방법을 추출하고 SVG 조각을 그려 검토한 뒤 편집 가능한 그림 하나로 합친다. |
-| [open-diagram](https://github.com/lukendeasy/open-diagram) | Python, JSON 또는 지원하는 Mermaid 흐름도를 SVG로 렌더링하고 도형 겹침을 검사한다. PNG 출력에는 Chromium을 사용한다. |
-| [Oil Slide](https://github.com/oil-oil/oil-slide) | 승인한 디자인을 HTML 슬라이드와 텍스트를 편집할 수 있는 PowerPoint로 재구성한다. 세로형 카드 이미지도 지원한다. |
-| [Open Artifact](https://github.com/JimLiu/open-artifact) | 이전 등재명은 baoyu-design이다. 로컬에서 슬라이드, 화이트보드, 대시보드를 편집하고 에이전트에 의견을 보낼 수 있다. |
-| [Paper2Any](https://github.com/OpenDCAI/Paper2Any) | 저장소에는 논문으로 그림과 슬라이드를 만드는 기존 코드가 있다. 개발팀은 별도 호스팅 제품인 Nexus Office를 개발하고 있다. |
-| [Azure Architecture Diagram Builder](https://aka.ms/diagram-builder) | 공개 데모는 유지보수 중이며 GitHub에서 소스 저장소 접근을 차단했다. 일반 공개 재개일은 아직 정해지지 않았다. |
+| [Slide Sage](https://github.com/rhnfzl/slide-sage) | 기술 자료·지표·PPTX/PDF를 대화형 HTML 슬라이드와 PDF로 변환합니다. 선택적 오프라인 패키징, 로컬 내보내기와 공유 파일의 노트·데이터 노출을 기록했습니다. |
 
 ## ✨ 추천 사용법
 
@@ -652,6 +646,7 @@ Tools that turn text, documents, web pages, research material, or outlines into 
 | [slides-grab](https://github.com/NomaDamas/slides-grab) [![Star](https://img.shields.io/github/stars/NomaDamas/slides-grab?style=flat&logo=github&label=Star)](https://github.com/NomaDamas/slides-grab/stargazers) | Text/ideas / PDF/documents / Office docs / Web/search | Agent skill / API/SDK/library / Open-source app/framework | PPT/deck / Web/interactive page / SVG/PNG/PDF | Agent host / Local runtime / Rendering/export / System tools / Templates/assets |
 | [presentation-skill](https://github.com/siril9/presentation-skill) [![Star](https://img.shields.io/github/stars/siril9/presentation-skill?style=flat&logo=github&label=Star)](https://github.com/siril9/presentation-skill/stargazers) | 텍스트/아이디어 / PDF/문서 / 데이터/표 / 논문/연구 자료 | Agent Skill | PPT/덱 / 차트/대시보드 / 아키텍처/플로우 다이어그램 / SVG/PNG/PDF | Agent 호스트 / 로컬 런타임 / 렌더링/내보내기 / 템플릿/소재 |
 | [Oil Slide](https://github.com/oil-oil/oil-slide) [![Star](https://img.shields.io/github/stars/oil-oil/oil-slide?style=flat&logo=github&label=Star)](https://github.com/oil-oil/oil-slide/stargazers) | 텍스트/아이디어 / Office 문서 | Agent Skill | PPT/덱 / 웹/인터랙티브 페이지 / 인포그래픽/비주얼 리포트 | Agent 호스트 / 로컬 런타임 / 모델 API / 렌더링/내보내기 |
+| [Slide Sage](https://github.com/rhnfzl/slide-sage) [![Star](https://img.shields.io/github/stars/rhnfzl/slide-sage?style=flat&logo=github&label=Star)](https://github.com/rhnfzl/slide-sage/stargazers) | Text/ideas / Data/tables / Code/technical text / Office docs / PDF/docs / Web/search | Agent skill | Web/interactive page / SVG/PNG/PDF | Agent host / Browser/account / Local runtime / Rendering/export / External data sources |
 | [PowerPoint Agent Skills by geekfujiwara](https://github.com/geekfujiwara/powerpoint-agent-skills) [![Star](https://img.shields.io/github/stars/geekfujiwara/powerpoint-agent-skills?style=flat&logo=github&label=Star)](https://github.com/geekfujiwara/powerpoint-agent-skills/stargazers) | Office documents / Text/ideas / Data/tables | Skill collection / Agent skill | PPT/deck / Architecture/flow diagram / Chart/dashboard | Agent host / Browser/account / Templates/assets |
 | [Open Presentation Format (OPF)](https://github.com/OpenPresentation/opf) [![Star](https://img.shields.io/github/stars/OpenPresentation/opf?style=flat&logo=github&label=Star)](https://github.com/OpenPresentation/opf/stargazers) | Text/ideas / Data/tables / DSL/code / Office documents | API/SDK/library / Skill collection / MCP server | PPT/deck / SVG/PNG/PDF / Structured data/Markdown | Agent host / Local runtime / Rendering/export / Templates/assets |
 | [deck](https://github.com/k1LoW/deck) [![Star](https://img.shields.io/github/stars/k1LoW/deck?style=flat&logo=github&label=Star)](https://github.com/k1LoW/deck/stargazers) | 텍스트/아이디어 / PDF/문서 / 웹/검색 | API/SDK/라이브러리 | PPT/덱 | 로컬 런타임 / 브라우저/계정 / 외부 검색/데이터 / 렌더링/내보내기 / 템플릿/소재 |

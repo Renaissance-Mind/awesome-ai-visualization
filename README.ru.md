@@ -2,8 +2,8 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
-[![Catalog](https://img.shields.io/badge/catalog-908_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--02-brightgreen)](docs/search-log.md)
+[![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--12-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Türkçe](README.tr.md) | Русский
 
@@ -26,17 +26,11 @@
 [![Новые репозитории по месяцам и категориям](public/activity/ru/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/ru/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-02)
+## Latest Refresh (2026-12-12)
 
 | Проект | Изменения |
 | --- | --- |
-| [AutoIllustrate](https://github.com/SakanaAI/AutoIllustrate) | Преобразует раздел о методах в редактируемую схему draw.io и экспортирует её в PNG. Стилизованное изображение сохраняется отдельно. |
-| [FigTree](https://github.com/yepengliu/FigTree) | Извлекает метод из текста статьи или PDF, рисует и проверяет отдельные фрагменты и собирает их в редактируемый SVG. |
-| [open-diagram](https://github.com/lukendeasy/open-diagram) | Строит SVG по Python, JSON и поддерживаемым блок-схемам Mermaid, проверяет пересечения. Для экспорта в PNG использует Chromium. |
-| [Oil Slide](https://github.com/oil-oil/oil-slide) | По утверждённому макету создаёт HTML-слайды и презентацию PowerPoint с редактируемым текстом. Поддерживает вертикальные карусели. |
-| [Open Artifact](https://github.com/JimLiu/open-artifact) | Прежнее название в каталоге — baoyu-design. Слайды, доски и панели можно редактировать локально и отправлять замечания агенту. |
-| [Paper2Any](https://github.com/OpenDCAI/Paper2Any) | В репозитории сохранены исходные инструменты для создания рисунков и слайдов по статьям. Nexus Office развивается отдельно как облачный сервис. |
-| [Azure Architecture Diagram Builder](https://aka.ms/diagram-builder) | Публичная демоверсия на обслуживании, GitHub заблокировал доступ к репозиторию. Дата возобновления публичного доступа пока не объявлена. |
+| [Slide Sage](https://github.com/rhnfzl/slide-sage) | Технические материалы, метрики и PPTX/PDF в интерактивные HTML-презентации и PDF; указаны условия автономной упаковки, локального экспорта и доступности заметок/данных при передаче файла. |
 
 ## ✨ Рекомендуемое использование
 
@@ -652,6 +646,7 @@ Tools that turn text, documents, web pages, research material, or outlines into 
 | [slides-grab](https://github.com/NomaDamas/slides-grab) [![Star](https://img.shields.io/github/stars/NomaDamas/slides-grab?style=flat&logo=github&label=Star)](https://github.com/NomaDamas/slides-grab/stargazers) | Text/ideas / PDF/documents / Office docs / Web/search | Agent skill / API/SDK/library / Open-source app/framework | PPT/deck / Web/interactive page / SVG/PNG/PDF | Agent host / Local runtime / Rendering/export / System tools / Templates/assets |
 | [presentation-skill](https://github.com/siril9/presentation-skill) [![Star](https://img.shields.io/github/stars/siril9/presentation-skill?style=flat&logo=github&label=Star)](https://github.com/siril9/presentation-skill/stargazers) | Текст/идеи / PDF/документы / Данные/таблицы / Статьи/исследования | Agent skill | PPT/презентация / График/дашборд / Архитектура/flow diagram / SVG/PNG/PDF | Agent host / Локальный runtime / Рендеринг/экспорт / Шаблоны/assets |
 | [Oil Slide](https://github.com/oil-oil/oil-slide) [![Star](https://img.shields.io/github/stars/oil-oil/oil-slide?style=flat&logo=github&label=Star)](https://github.com/oil-oil/oil-slide/stargazers) | Текст/идеи / Office-документы | Agent Skill | PPT/презентация / Веб/интерактивная страница / Инфографика/визуальный отчет | Agent host / Локальный runtime / API модели / Рендеринг/экспорт |
+| [Slide Sage](https://github.com/rhnfzl/slide-sage) [![Star](https://img.shields.io/github/stars/rhnfzl/slide-sage?style=flat&logo=github&label=Star)](https://github.com/rhnfzl/slide-sage/stargazers) | Text/ideas / Data/tables / Code/technical text / Office docs / PDF/docs / Web/search | Agent skill | Web/interactive page / SVG/PNG/PDF | Agent host / Browser/account / Local runtime / Rendering/export / External data sources |
 | [PowerPoint Agent Skills by geekfujiwara](https://github.com/geekfujiwara/powerpoint-agent-skills) [![Star](https://img.shields.io/github/stars/geekfujiwara/powerpoint-agent-skills?style=flat&logo=github&label=Star)](https://github.com/geekfujiwara/powerpoint-agent-skills/stargazers) | Office documents / Text/ideas / Data/tables | Skill collection / Agent skill | PPT/deck / Architecture/flow diagram / Chart/dashboard | Agent host / Browser/account / Templates/assets |
 | [Open Presentation Format (OPF)](https://github.com/OpenPresentation/opf) [![Star](https://img.shields.io/github/stars/OpenPresentation/opf?style=flat&logo=github&label=Star)](https://github.com/OpenPresentation/opf/stargazers) | Text/ideas / Data/tables / DSL/code / Office documents | API/SDK/library / Skill collection / MCP server | PPT/deck / SVG/PNG/PDF / Structured data/Markdown | Agent host / Local runtime / Rendering/export / Templates/assets |
 | [deck](https://github.com/k1LoW/deck) [![Star](https://img.shields.io/github/stars/k1LoW/deck?style=flat&logo=github&label=Star)](https://github.com/k1LoW/deck/stargazers) | Текст/идеи / PDF/документы / Веб/поиск | API/SDK/библиотека | PPT/презентация | Локальный runtime / Браузер/аккаунт / Внешний поиск/данные / Рендеринг/экспорт / Шаблоны/assets |

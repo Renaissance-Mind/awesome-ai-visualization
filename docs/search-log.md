@@ -1,8 +1,10 @@
 # Search Log
 
-Last researched: 2026-12-02.
+Last researched: 2026-12-12.
 
 This log records the discovery process used to seed the catalog. The goal is broad coverage with a clear audit trail, not a claim that every low-quality demo on GitHub has been included.
+
+Update on 2026-12-12: added Slide Sage after checking its official README, Agent Skill, security policy, Python requirements and current GitHub metadata (MIT, 4 stars). It converts technical material, metrics, PPTX/PDF and existing HTML into interactive HTML decks and local PDF exports. Recorded Python/Playwright/Chromium requirements, optional CDN/fonts, limited offline vendoring, readable notes/data in shared HTML and host-dependent model privacy. No native PPTX output claim. Two official pages were fetched successfully; kept gallery and three real deck examples, added workflow/security/dependency docs and excluded the branding banner from effect previews. Other discovery results overlapped existing tools. Catalog coverage is 909. Candidate capabilities are documentation-backed; the candidate was not executed.
 
 Update on 2026-12-02. Added four projects and revised three existing records, bringing the catalog from 904 to 908 entries. Discovery combined GitHub searches for recently created diagram and presentation tools with a search for scientific figure generators.
 

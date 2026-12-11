@@ -1,4 +1,4 @@
-generated_at: '2026-12-01T20:36:59+00:00'
+generated_at: '2026-12-11T23:28:27+00:00'
 source_catalog: data/catalog.yml
 scope: Official project URLs, GitHub README/skill files, and catalog homepages. Stored as research data, not rendered in README.
 schema:
@@ -10,12 +10,12 @@ schema:
   official_links: All official links matching research keywords, including examples and docs.
   source_headings: README or page headings that mention examples, demos, docs, templates, papers, or tutorials.
 summary:
-  entries: 908
-  fetched_sources_ok: 1208
+  entries: 909
+  fetched_sources_ok: 1210
   fetched_sources_failed: 62
-  official_examples: 1940
+  official_examples: 1944
   official_effect_assets: 2351
-  official_docs: 2276
+  official_docs: 2279
 entries:
 - name: Paper2Any
   category: paper-visualization
@@ -71527,3 +71527,108 @@ entries:
   source_headings:
     - Example slides
     - Improve an existing diagram
+
+- name: Slide Sage
+  category: presentation-tools
+  surface: skill
+  primary_url: https://github.com/rhnfzl/slide-sage
+  homepage: https://rhnfzl.github.io/slide-sage/
+  dependencies:
+  - Agent 宿主
+  - 浏览器/账号
+  - 本地语言环境
+  - 渲染/导出
+  - 外部检索/数据源
+  catalog_note: Agent Skill for technical HTML presentations from supplied metrics, code, architecture descriptions,
+    PPTX/PDF extraction or existing HTML decks. Produces browser-ready HTML with interactive charts, diagrams, code
+    highlighting, navigation and speaker notes; PDF export uses local Playwright/Chromium (installed CLI or pinned npx
+    fallback, first-run browser download). Native editable PPTX export is outside its scope. Modern browser suffices for
+    viewing; conversion/image utilities require Python 3.11+, python-pptx, PyMuPDF and Pillow. Optional pinned
+    chart/highlighting/animation CDNs and Google Fonts need network; opt-in inline-vendor.py downloads supported
+    libraries, removes web fonts and rejects unsupported static remote assets, but cannot certify arbitrary custom
+    JavaScript as network-free. No hosted editor/account, separate skill API key or GPU is documented. Agent/model calls
+    follow host privacy. No skill telemetry; installer may collect its own install telemetry. Source material, notes and
+    embedded data remain readable in shared HTML. Installation copies files; utilities run only when invoked.
+  fetched_sources:
+  - kind: github_readme
+    url: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
+    final_url: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
+    status: 200
+    content_type: text/plain
+    title: Slide Sage
+    bytes: 6963
+  - kind: homepage
+    url: https://rhnfzl.github.io/slide-sage/
+    final_url: https://rhnfzl.github.io/slide-sage/
+    status: 200
+    content_type: text/html
+    title: Slide Sage gallery
+    bytes: 2733
+  official_examples:
+  - kind: showcase
+    title: live gallery
+    url: https://rhnfzl.github.io/slide-sage/
+    source: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
+  - kind: example
+    title: PRODUCT STORY Slide Sage introduction Charts, workflow diagrams, code, and the quality contract in one six-slide
+      deck. Open deck →
+    url: https://rhnfzl.github.io/slide-sage/skills/slide-sage/examples/slide-sage-intro.html
+    source: https://rhnfzl.github.io/slide-sage/
+  - kind: example
+    title: METRICS Engineering delivery review A decision-led monthly review with KPI hierarchy and a labeled sample trend
+      chart. Open deck →
+    url: https://rhnfzl.github.io/slide-sage/skills/slide-sage/examples/metrics-review.html
+    source: https://rhnfzl.github.io/slide-sage/
+  - kind: example
+    title: ARCHITECTURE Event-driven systems A concise teaching deck with a system flow, trade-offs, and code. Open deck →
+    url: https://rhnfzl.github.io/slide-sage/skills/slide-sage/examples/architecture-teaching.html
+    source: https://rhnfzl.github.io/slide-sage/
+  official_effect_assets: []
+  official_links:
+  - kind: showcase
+    title: live gallery
+    url: https://rhnfzl.github.io/slide-sage/
+    source: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
+  - kind: example
+    title: PRODUCT STORY Slide Sage introduction Charts, workflow diagrams, code, and the quality contract in one six-slide
+      deck. Open deck →
+    url: https://rhnfzl.github.io/slide-sage/skills/slide-sage/examples/slide-sage-intro.html
+    source: https://rhnfzl.github.io/slide-sage/
+  - kind: example
+    title: METRICS Engineering delivery review A decision-led monthly review with KPI hierarchy and a labeled sample trend
+      chart. Open deck →
+    url: https://rhnfzl.github.io/slide-sage/skills/slide-sage/examples/metrics-review.html
+    source: https://rhnfzl.github.io/slide-sage/
+  - kind: example
+    title: ARCHITECTURE Event-driven systems A concise teaching deck with a system flow, trade-offs, and code. Open deck →
+    url: https://rhnfzl.github.io/slide-sage/skills/slide-sage/examples/architecture-teaching.html
+    source: https://rhnfzl.github.io/slide-sage/
+  - kind: docs
+    title: Agent workflow
+    url: https://github.com/rhnfzl/slide-sage/blob/HEAD/skills/slide-sage/SKILL.md
+    source: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
+  - kind: docs
+    title: Security and offline boundaries
+    url: https://github.com/rhnfzl/slide-sage/blob/HEAD/SECURITY.md
+    source: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
+  - kind: docs
+    title: Conversion requirements
+    url: https://github.com/rhnfzl/slide-sage/blob/HEAD/skills/slide-sage/scripts/requirements.txt
+    source: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
+  source_headings:
+  - Slide Sage
+  - Quickstart
+  - Examples
+  official_docs:
+  - kind: docs
+    title: Agent workflow
+    url: https://github.com/rhnfzl/slide-sage/blob/HEAD/skills/slide-sage/SKILL.md
+    source: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
+  - kind: docs
+    title: Security and offline boundaries
+    url: https://github.com/rhnfzl/slide-sage/blob/HEAD/SECURITY.md
+    source: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
+  - kind: docs
+    title: Conversion requirements
+    url: https://github.com/rhnfzl/slide-sage/blob/HEAD/skills/slide-sage/scripts/requirements.txt
+    source: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
