@@ -1,4 +1,4 @@
-last_researched: '2026-12-12'
+last_researched: '2026-12-14'
 schema:
   category: paper-visualization | research-report | literature-map | doc-to-knowledge | infographic-report | presentation-tools
     | video-generation | codebase-map | diagram-generation | data-dashboard | commercial-site | meta-index | rendering-primitive
@@ -849,14 +849,26 @@ entries:
   dependencies:
   - 本地语言环境
   - 模型 API
-  - 文档解析/OCR
   - 外部检索/数据源
   - 渲染/导出
   - 模板/素材
-  stars: 6594
+  - 浏览器/账号
+  stars: 8046
   license: Apache-2.0
-  updated: '2026-05-11'
-  note: Reference-driven multi-agent framework for turning scientific method text and figure captions into publication-quality diagrams, plots, and refined image outputs.
+  updated: '2026-12-14'
+  note: Author-maintained evolving fork of the original PaperVizAgent implementation at
+    https://github.com/google-research/papervizagent; keep the two codebases distinct. Turns scientific methods and
+    captions into reference-guided diagrams/plots using Retriever, Planner, Stylist, Visualizer and Critic stages.
+    Python 3.12/uv with Gradio, Streamlit or CLI; local UI/processes still call remote model/image APIs, so generation
+    is not fully offline and supplied text, captions and images follow provider/host privacy. Configure main/image
+    models and at least one Gemini or OpenRouter API key; both are not required, and OpenRouter routing is preferred
+    when both are configured. Hosted Hugging Face Spaces also accepts a user key. No local GPU requirement is documented
+    for this API-based workflow. Download PaperBananaBench using prepare_bench.py; optional direct datasets loading
+    needs the datasets package. Retrieval defaults to auto but falls back to none if the task reference JSON is missing.
+    Outputs downloadable image candidates/PNG/ZIP and optional 2K/4K refinement; the CLI also documents a legacy
+    matplotlib plot-code path. Large parallel candidate batches require provider concurrency capacity. The original
+    Google Research implementation separately states demonstration-only use and is not an officially supported Google
+    product; this is not a production-readiness guarantee for either branch.
   source_types:
   - 论文/科研资料
   - 文本/想法

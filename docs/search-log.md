@@ -1,8 +1,10 @@
 # Search Log
 
-Last researched: 2026-12-12.
+Last researched: 2026-12-14.
 
 This log records the discovery process used to seed the catalog. The goal is broad coverage with a clear audit trail, not a claim that every low-quality demo on GitHub has been included.
+
+Update on 2026-12-14: refreshed PaperBanana using current author README, requirements, GitHub metadata and original Google Research PaperVizAgent documentation. The current author repo is an evolving fork, so its identity/link are retained while the original implementation is explicitly linked. Documented Python 3.12, Gradio/Streamlit/CLI, Gemini or OpenRouter credentials (one sufficient), remote-provider privacy, hosted BYOK, dataset preparation and auto-retrieval fallback, concurrency and PNG/refinement paths. Removed the unsupported mandatory OCR dependency for method-text/caption inputs. Original PaperVizAgent has a separate demonstration-only disclaimer. Targeted scraping fetched two sources; retained actual figure previews, excluded avatars/badges and follow-up-project examples, and curated real demo plus configuration/dataset/requirements/original-code docs. Coverage remains 909. Candidate capabilities are source-backed, not a runtime test. Other discovery results were existing entries or require further verification.
 
 Update on 2026-12-12: added Slide Sage after checking its official README, Agent Skill, security policy, Python requirements and current GitHub metadata (MIT, 4 stars). It converts technical material, metrics, PPTX/PDF and existing HTML into interactive HTML decks and local PDF exports. Recorded Python/Playwright/Chromium requirements, optional CDN/fonts, limited offline vendoring, readable notes/data in shared HTML and host-dependent model privacy. No native PPTX output claim. Two official pages were fetched successfully; kept gallery and three real deck examples, added workflow/security/dependency docs and excluded the branding banner from effect previews. Other discovery results overlapped existing tools. Catalog coverage is 909. Candidate capabilities are documentation-backed; the candidate was not executed.
 

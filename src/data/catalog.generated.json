@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T23:28:27+00:00",
-  "lastResearched": "2026-12-12",
+  "generatedAt": "2026-12-14T04:26:55+00:00",
+  "lastResearched": "2026-12-14",
   "sourceCatalog": "data/catalog.yml",
   "summary": {
     "total": 909,
     "openSource": 220,
     "saas": 81,
     "modelApi": 279,
-    "examples": 1944,
-    "effectAssets": 2351,
-    "docs": 2279
+    "examples": 1943,
+    "effectAssets": 2344,
+    "docs": 2284
   },
   "facets": {
     "sourceTypes": {
@@ -68,13 +68,13 @@
     "dependencies": {
       "本地语言环境": 776,
       "模型 API": 279,
-      "文档解析/OCR": 130,
+      "文档解析/OCR": 129,
       "渲染/导出": 807,
       "GPU/加速器": 24,
       "模板/素材": 456,
       "Agent 宿主": 471,
       "系统工具": 230,
-      "浏览器/账号": 206,
+      "浏览器/账号": 207,
       "存储/索引": 140,
       "MCP Client": 309,
       "外部检索/数据源": 189,
@@ -2926,15 +2926,15 @@
       "dependencies": [
         "本地语言环境",
         "模型 API",
-        "文档解析/OCR",
         "外部检索/数据源",
         "渲染/导出",
-        "模板/素材"
+        "模板/素材",
+        "浏览器/账号"
       ],
-      "stars": 6594,
+      "stars": 8046,
       "license": "Apache-2.0",
-      "updated": "2026-05-11",
-      "note": "Reference-driven multi-agent framework for turning scientific method text and figure captions into publication-quality diagrams, plots, and refined image outputs.",
+      "updated": "2026-12-14",
+      "note": "Author-maintained evolving fork of the original PaperVizAgent implementation at https://github.com/google-research/papervizagent; keep the two codebases distinct. Turns scientific methods and captions into reference-guided diagrams/plots using Retriever, Planner, Stylist, Visualizer and Critic stages. Python 3.12/uv with Gradio, Streamlit or CLI; local UI/processes still call remote model/image APIs, so generation is not fully offline and supplied text, captions and images follow provider/host privacy. Configure main/image models and at least one Gemini or OpenRouter API key; both are not required, and OpenRouter routing is preferred when both are configured. Hosted Hugging Face Spaces also accepts a user key. No local GPU requirement is documented for this API-based workflow. Download PaperBananaBench using prepare_bench.py; optional direct datasets loading needs the datasets package. Retrieval defaults to auto but falls back to none if the task reference JSON is missing. Outputs downloadable image candidates/PNG/ZIP and optional 2K/4K refinement; the CLI also documents a legacy matplotlib plot-code path. Large parallel candidate batches require provider concurrency capacity. The original Google Research implementation separately states demonstration-only use and is not an officially supported Google product; this is not a production-readiness guarantee for either branch.",
       "sourceTypes": [
         "论文/科研资料",
         "文本/想法"
@@ -2948,35 +2948,53 @@
       ],
       "catalogSection": "main",
       "readmeGroup": "paper",
-      "docs": [],
-      "examples": [
+      "docs": [
         {
-          "kind": "paper",
-          "title": "PaperBananaBench",
+          "kind": "docs",
+          "title": "Configuration and provider routing",
+          "url": "https://github.com/dwzhu-pku/PaperBanana#step2-configuration",
+          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Dataset preparation and retrieval fallback",
+          "url": "https://github.com/dwzhu-pku/PaperBanana#step4-downloading-the-dataset",
+          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Dependency requirements",
+          "url": "https://github.com/dwzhu-pku/PaperBanana/blob/HEAD/requirements.txt",
+          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Original PaperVizAgent implementation and disclaimer",
+          "url": "https://github.com/google-research/papervizagent",
+          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "PaperBananaBench dataset",
           "url": "https://huggingface.co/datasets/dwzhu/PaperBananaBench",
           "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
-        },
+        }
+      ],
+      "examples": [
         {
-          "kind": "paper",
-          "title": "PaperBananaDiagramPDFs",
-          "url": "https://huggingface.co/datasets/dwzhu/PaperBananaDiagramPDFs",
+          "kind": "demo",
+          "title": "PaperBanana Gradio on Hugging Face Spaces",
+          "url": "https://huggingface.co/spaces/dwzhu/PaperBanana",
           "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
         },
         {
           "kind": "paper",
-          "title": "arXiv",
+          "title": "PaperBanana paper",
           "url": "https://arxiv.org/abs/2601.23265",
           "source": "https://dwzhu-pku.github.io/PaperBanana/"
         }
       ],
       "effectAssets": [
-        {
-          "kind": "image",
-          "title": "Demo on HF Spaces",
-          "url": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/assets/spaces-on-hf-xl.png",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
-        },
         {
           "kind": "image",
           "title": "Examples",
@@ -3011,53 +3029,11 @@
           "url": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/assets/method_diagram.png",
           "thumbnailUrl": null,
           "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "Dawei Zhu",
-          "url": "https://github.com/dwzhu-pku.png?s=100",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "lemon-prog123",
-          "url": "https://github.com/lemon-prog123.png?s=100",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "memray",
-          "url": "https://github.com/memray.png?s=100",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "elpsykongloo",
-          "url": "https://github.com/elpsykongloo.png?s=100",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "weathon",
-          "url": "https://github.com/weathon.png?s=100",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
-        },
-        {
-          "kind": "image",
-          "title": "arashabadi",
-          "url": "https://github.com/arashabadi.png?s=100",
-          "thumbnailUrl": null,
-          "source": "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
         }
       ],
-      "docsCount": 0,
-      "examplesCount": 3,
-      "effectAssetsCount": 12
+      "docsCount": 5,
+      "examplesCount": 2,
+      "effectAssetsCount": 5
     },
     {
       "name": "PaperBanana Skills",

@@ -1,4 +1,4 @@
-generated_at: '2026-12-11T23:28:27+00:00'
+generated_at: '2026-12-14T04:26:55+00:00'
 source_catalog: data/catalog.yml
 scope: Official project URLs, GitHub README/skill files, and catalog homepages. Stored as research data, not rendered in README.
 schema:
@@ -13,9 +13,9 @@ summary:
   entries: 909
   fetched_sources_ok: 1210
   fetched_sources_failed: 62
-  official_examples: 1944
-  official_effect_assets: 2351
-  official_docs: 2279
+  official_examples: 1943
+  official_effect_assets: 2344
+  official_docs: 2284
 entries:
 - name: Paper2Any
   category: paper-visualization
@@ -1690,12 +1690,23 @@ entries:
   dependencies:
   - 本地语言环境
   - 模型 API
-  - 文档解析/OCR
   - 外部检索/数据源
   - 渲染/导出
   - 模板/素材
-  catalog_note: Reference-driven multi-agent framework for turning scientific method text and figure captions into publication-quality
-    diagrams, plots, and refined image outputs.
+  - 浏览器/账号
+  catalog_note: Author-maintained evolving fork of the original PaperVizAgent implementation at
+    https://github.com/google-research/papervizagent; keep the two codebases distinct. Turns scientific methods and
+    captions into reference-guided diagrams/plots using Retriever, Planner, Stylist, Visualizer and Critic stages.
+    Python 3.12/uv with Gradio, Streamlit or CLI; local UI/processes still call remote model/image APIs, so generation
+    is not fully offline and supplied text, captions and images follow provider/host privacy. Configure main/image
+    models and at least one Gemini or OpenRouter API key; both are not required, and OpenRouter routing is preferred
+    when both are configured. Hosted Hugging Face Spaces also accepts a user key. No local GPU requirement is documented
+    for this API-based workflow. Download PaperBananaBench using prepare_bench.py; optional direct datasets loading
+    needs the datasets package. Retrieval defaults to auto but falls back to none if the task reference JSON is missing.
+    Outputs downloadable image candidates/PNG/ZIP and optional 2K/4K refinement; the CLI also documents a legacy
+    matplotlib plot-code path. Large parallel candidate batches require provider concurrency capacity. The original
+    Google Research implementation separately states demonstration-only use and is not an officially supported Google
+    product; this is not a production-readiness guarantee for either branch.
   fetched_sources:
   - kind: github_readme
     url: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
@@ -1703,33 +1714,25 @@ entries:
     status: 200
     content_type: text/plain
     title: PaperBanana 🍌
-    bytes: 22150
+    bytes: 30467
   - kind: homepage
     url: https://dwzhu-pku.github.io/PaperBanana/
     final_url: https://dwzhu-pku.github.io/PaperBanana/
     status: 200
     content_type: text/html
-    title: 'PaperBanana: Automating Academic Illustration for AI Scientists'
-    description: 'PaperBanana: Automating Academic Illustration for AI Scientists'
+    title: "PaperBanana: Automating Academic Illustration for AI Scientists"
+    description: "PaperBanana: Automating Academic Illustration for AI Scientists"
     bytes: 23687
   official_examples:
-  - kind: paper
-    title: PaperBananaBench
-    url: https://huggingface.co/datasets/dwzhu/PaperBananaBench
+  - kind: demo
+    title: PaperBanana Gradio on Hugging Face Spaces
+    url: https://huggingface.co/spaces/dwzhu/PaperBanana
     source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
   - kind: paper
-    title: PaperBananaDiagramPDFs
-    url: https://huggingface.co/datasets/dwzhu/PaperBananaDiagramPDFs
-    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
-  - kind: paper
-    title: arXiv
+    title: PaperBanana paper
     url: https://arxiv.org/abs/2601.23265
     source: https://dwzhu-pku.github.io/PaperBanana/
   official_effect_assets:
-  - kind: image
-    title: Demo on HF Spaces
-    url: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/assets/spaces-on-hf-xl.png
-    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
   - kind: image
     title: Examples
     url: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/assets/teaser_figure.jpg
@@ -1750,50 +1753,64 @@ entries:
     title: PaperBanana Framework
     url: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/assets/method_diagram.png
     source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
-  - kind: image
-    title: Dawei Zhu
-    url: https://github.com/dwzhu-pku.png?s=100
-    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
-  - kind: image
-    title: lemon-prog123
-    url: https://github.com/lemon-prog123.png?s=100
-    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
-  - kind: image
-    title: memray
-    url: https://github.com/memray.png?s=100
-    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
-  - kind: image
-    title: elpsykongloo
-    url: https://github.com/elpsykongloo.png?s=100
-    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
-  - kind: image
-    title: weathon
-    url: https://github.com/weathon.png?s=100
-    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
-  - kind: image
-    title: arashabadi
-    url: https://github.com/arashabadi.png?s=100
-    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
   official_links:
-  - kind: paper
-    title: PaperBananaBench
-    url: https://huggingface.co/datasets/dwzhu/PaperBananaBench
+  - kind: demo
+    title: PaperBanana Gradio on Hugging Face Spaces
+    url: https://huggingface.co/spaces/dwzhu/PaperBanana
     source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
   - kind: paper
-    title: PaperBananaDiagramPDFs
-    url: https://huggingface.co/datasets/dwzhu/PaperBananaDiagramPDFs
-    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
-  - kind: paper
-    title: arXiv
+    title: PaperBanana paper
     url: https://arxiv.org/abs/2601.23265
     source: https://dwzhu-pku.github.io/PaperBanana/
+  - kind: docs
+    title: Configuration and provider routing
+    url: https://github.com/dwzhu-pku/PaperBanana#step2-configuration
+    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
+  - kind: docs
+    title: Dataset preparation and retrieval fallback
+    url: https://github.com/dwzhu-pku/PaperBanana#step4-downloading-the-dataset
+    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
+  - kind: docs
+    title: Dependency requirements
+    url: https://github.com/dwzhu-pku/PaperBanana/blob/HEAD/requirements.txt
+    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
+  - kind: docs
+    title: Original PaperVizAgent implementation and disclaimer
+    url: https://github.com/google-research/papervizagent
+    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
+  - kind: docs
+    title: PaperBananaBench dataset
+    url: https://huggingface.co/datasets/dwzhu/PaperBananaBench
+    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
   source_headings:
-  - 'Step3: Downloading the Dataset'
-  - 'Option 2: Interactive Demo (Streamlit)'
+  - "Step4: Downloading the Dataset"
+  - Usage Tips
+  - "Option 2: Interactive Demo (Streamlit)"
   - Basic usage with default settings
   - Advanced usage with custom settings
   - Visualization Tools
   - Interactive Demo
+  official_docs:
+  - kind: docs
+    title: Configuration and provider routing
+    url: https://github.com/dwzhu-pku/PaperBanana#step2-configuration
+    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
+  - kind: docs
+    title: Dataset preparation and retrieval fallback
+    url: https://github.com/dwzhu-pku/PaperBanana#step4-downloading-the-dataset
+    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
+  - kind: docs
+    title: Dependency requirements
+    url: https://github.com/dwzhu-pku/PaperBanana/blob/HEAD/requirements.txt
+    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
+  - kind: docs
+    title: Original PaperVizAgent implementation and disclaimer
+    url: https://github.com/google-research/papervizagent
+    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
+  - kind: docs
+    title: PaperBananaBench dataset
+    url: https://huggingface.co/datasets/dwzhu/PaperBananaBench
+    source: https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md
 - name: PaperBanana Skills
   category: paper-visualization
   surface: skill

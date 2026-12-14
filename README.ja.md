@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
 [![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--12-brightgreen)](docs/search-log.md)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--14-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | 日本語 | [한국어](README.ko.md) | [Español](README.es.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md)
 
@@ -26,11 +26,11 @@
 [![カテゴリ別の月間新規リポジトリ数](public/activity/ja/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/ja/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-12)
+## Latest Refresh (2026-12-14)
 
 | プロジェクト | 更新内容 |
 | --- | --- |
-| [Slide Sage](https://github.com/rhnfzl/slide-sage) | 技術資料・指標・PPTX/PDF を対話型 HTML スライドと PDF に変換。任意のオフライン化、ローカル出力、共有ファイル内のノートとデータを明記。 |
+| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 原実装 PaperVizAgent との派生関係を明記。Python/Gradio/CLI、Gemini/OpenRouter の鍵、検索用データとフォールバック、クラウド利用条件を更新。 |
 
 ## ✨ 推奨される使い方
 
@@ -68,7 +68,7 @@
 | [claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer) [![Star](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-writer?style=flat&logo=github&label=Star)](https://github.com/K-Dense-AI/claude-scientific-writer/stargazers) | 論文/研究 | Agent Skill | 長文レポート / エビデンステーブル | Agent ホスト / モデル API / 外部検索/データ / テンプレート/素材 |
 | [SciGA](https://github.com/IyatomiLab/SciGA) [![Star](https://img.shields.io/github/stars/IyatomiLab/SciGA?style=flat&logo=github&label=Star)](https://github.com/IyatomiLab/SciGA/stargazers) | 論文/研究 | データセット/ベンチマーク | グラフィカルアブストラクト/インフォグラフィック / PPT/デッキ / Web/インタラクティブページ | ローカル実行環境 / 文書解析/OCR / GPU/アクセラレータ |
 | [Academic Figures](https://github.com/sai-tv/academic-figures) [![Star](https://img.shields.io/github/stars/sai-tv/academic-figures?style=flat&logo=github&label=Star)](https://github.com/sai-tv/academic-figures/stargazers) | 論文/研究資料 / テキスト/アイデア | Agent Skill | グラフィカルアブストラクト/インフォグラフィック / SVG/PNG/PDF | Agent ホスト / モデル API / レンダリング/エクスポート / テンプレート/素材 |
-| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) [![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana?style=flat&logo=github&label=Star)](https://github.com/dwzhu-pku/PaperBanana/stargazers) | 論文/研究 / テキスト/アイデア | オープンソースアプリ/フレームワーク | グラフィカルアブストラクト/インフォグラフィック / SVG/PNG/PDF | ローカル実行環境 / モデル API / 文書解析/OCR / 外部検索/データ / レンダリング/エクスポート / テンプレート/素材 |
+| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) [![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana?style=flat&logo=github&label=Star)](https://github.com/dwzhu-pku/PaperBanana/stargazers) | 論文/研究 / テキスト/アイデア | オープンソースアプリ/フレームワーク | グラフィカルアブストラクト/インフォグラフィック / SVG/PNG/PDF | ローカル実行環境 / モデル API / 文書解析/OCR / 外部検索/データ / レンダリング/エクスポート / テンプレート/素材 / Browser/account |
 | [PaperBanana Skills](https://github.com/PlutoLei/paperbanana-skill) [![Star](https://img.shields.io/github/stars/PlutoLei/paperbanana-skill?style=flat&logo=github&label=Star)](https://github.com/PlutoLei/paperbanana-skill/stargazers) | 論文/研究資料 / PDF/文書 / データ/表 / テキスト/アイデア | Agent Skill | グラフィカルアブストラクト/インフォグラフィック / PPT/スライド / SVG/PNG/PDF | Agent ホスト / モデル API / ローカル実行環境 / 文書解析/OCR / 外部検索/データソース / レンダリング/エクスポート / テンプレート/素材 |
 | [academic-slides-skill](https://github.com/Rebeccca2000/academic-slides-skill) [![Star](https://img.shields.io/github/stars/Rebeccca2000/academic-slides-skill?style=flat&logo=github&label=Star)](https://github.com/Rebeccca2000/academic-slides-skill/stargazers) | 論文/研究資料 / PDF/文書 / テキスト/アイデア | Agent Skill | PPT/デッキ / Web/インタラクティブページ / SVG/PNG/PDF | Agent ホスト / ローカル実行環境 / レンダリング/エクスポート / テンプレート/素材 |
 | [Academic Slides](https://github.com/rkdud007/academic-slides) [![Star](https://img.shields.io/github/stars/rkdud007/academic-slides?style=flat&logo=github&label=Star)](https://github.com/rkdud007/academic-slides/stargazers) | Papers/research / PDF/documents / Text/ideas | Agent skill | PPT/deck / Web/interactive page / SVG/PNG/PDF | Agent host / Local runtime / Rendering/export / Templates/assets |

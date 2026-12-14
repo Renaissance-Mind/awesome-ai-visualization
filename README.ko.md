@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
 [![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--12-brightgreen)](docs/search-log.md)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--14-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | 한국어 | [Español](README.es.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md)
 
@@ -26,11 +26,11 @@
 [![분류별 월간 신규 저장소 수](public/activity/ko/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/ko/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-12)
+## Latest Refresh (2026-12-14)
 
 | 프로젝트 | 업데이트 내용 |
 | --- | --- |
-| [Slide Sage](https://github.com/rhnfzl/slide-sage) | 기술 자료·지표·PPTX/PDF를 대화형 HTML 슬라이드와 PDF로 변환합니다. 선택적 오프라인 패키징, 로컬 내보내기와 공유 파일의 노트·데이터 노출을 기록했습니다. |
+| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 원본 PaperVizAgent와의 포크 관계를 명확히 하고 Python/Gradio/CLI, Gemini/OpenRouter 키, 검색 데이터·폴백, 클라우드 개인정보 조건을 갱신했습니다. |
 
 ## ✨ 추천 사용법
 
@@ -68,7 +68,7 @@
 | [claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer) [![Star](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-writer?style=flat&logo=github&label=Star)](https://github.com/K-Dense-AI/claude-scientific-writer/stargazers) | 논문/연구 | Agent Skill | 긴 보고서 / 근거 표 | Agent 호스트 / 모델 API / 외부 검색/데이터 / 템플릿/자산 |
 | [SciGA](https://github.com/IyatomiLab/SciGA) [![Star](https://img.shields.io/github/stars/IyatomiLab/SciGA?style=flat&logo=github&label=Star)](https://github.com/IyatomiLab/SciGA/stargazers) | 논문/연구 | 데이터셋/벤치마크 | 그래픽 초록/인포그래픽 / PPT/덱 / 웹/인터랙티브 페이지 | 로컬 런타임 / 문서 파싱/OCR / GPU/가속기 |
 | [Academic Figures](https://github.com/sai-tv/academic-figures) [![Star](https://img.shields.io/github/stars/sai-tv/academic-figures?style=flat&logo=github&label=Star)](https://github.com/sai-tv/academic-figures/stargazers) | 논문/연구 자료 / 텍스트/아이디어 | Agent Skill | 그래픽 초록/인포그래픽 / SVG/PNG/PDF | Agent 호스트 / 모델 API / 렌더링/내보내기 / 템플릿/소재 |
-| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) [![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana?style=flat&logo=github&label=Star)](https://github.com/dwzhu-pku/PaperBanana/stargazers) | 논문/연구 자료 / 텍스트/아이디어 | 오픈소스 앱/프레임워크 | 그래픽 초록/인포그래픽 / SVG/PNG/PDF | 로컬 런타임 / 모델 API / 문서 파싱/OCR / 외부 검색/데이터 / 렌더링/내보내기 / 템플릿/소재 |
+| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) [![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana?style=flat&logo=github&label=Star)](https://github.com/dwzhu-pku/PaperBanana/stargazers) | 논문/연구 자료 / 텍스트/아이디어 | 오픈소스 앱/프레임워크 | 그래픽 초록/인포그래픽 / SVG/PNG/PDF | 로컬 런타임 / 모델 API / 문서 파싱/OCR / 외부 검색/데이터 / 렌더링/내보내기 / 템플릿/소재 / Browser/account |
 | [PaperBanana Skills](https://github.com/PlutoLei/paperbanana-skill) [![Star](https://img.shields.io/github/stars/PlutoLei/paperbanana-skill?style=flat&logo=github&label=Star)](https://github.com/PlutoLei/paperbanana-skill/stargazers) | 논문/연구 자료 / PDF/문서 / 데이터/표 / 텍스트/아이디어 | Agent Skill | 그래픽 초록/인포그래픽 / PPT/발표자료 / SVG/PNG/PDF | Agent 호스트 / 모델 API / 로컬 런타임 / 문서 파싱/OCR / 외부 검색/데이터 소스 / 렌더링/내보내기 / 템플릿/자산 |
 | [academic-slides-skill](https://github.com/Rebeccca2000/academic-slides-skill) [![Star](https://img.shields.io/github/stars/Rebeccca2000/academic-slides-skill?style=flat&logo=github&label=Star)](https://github.com/Rebeccca2000/academic-slides-skill/stargazers) | 논문/연구 자료 / PDF/문서 / 텍스트/아이디어 | Agent Skill | PPT/덱 / 웹/인터랙티브 페이지 / SVG/PNG/PDF | Agent 호스트 / 로컬 런타임 / 렌더링/내보내기 / 템플릿/자산 |
 | [Academic Slides](https://github.com/rkdud007/academic-slides) [![Star](https://img.shields.io/github/stars/rkdud007/academic-slides?style=flat&logo=github&label=Star)](https://github.com/rkdud007/academic-slides/stargazers) | Papers/research / PDF/documents / Text/ideas | Agent skill | PPT/deck / Web/interactive page / SVG/PNG/PDF | Agent host / Local runtime / Rendering/export / Templates/assets |

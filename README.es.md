@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
 [![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--12-brightgreen)](docs/search-log.md)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--14-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | Español | [Türkçe](README.tr.md) | [Русский](README.ru.md)
 
@@ -26,11 +26,11 @@ Datos mensuales desde 2024-01; captura: 2026-12-02 04:40 (UTC+8). Incluye 837 de
 [![Repositorios creados al mes por categoría](public/activity/es/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/es/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-12)
+## Latest Refresh (2026-12-14)
 
 | Proyecto | Novedades |
 | --- | --- |
-| [Slide Sage](https://github.com/rhnfzl/slide-sage) | Material técnico, métricas y PPTX/PDF a diapositivas HTML interactivas y PDF; incluye condiciones de uso sin conexión, exportación local y notas/datos legibles al compartir. |
+| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | Aclarada su relación como bifurcación mantenida de PaperVizAgent; actualizados Python/Gradio/CLI, claves Gemini/OpenRouter, datos de recuperación y privacidad en la nube. |
 
 ## ✨ Uso recomendado
 
@@ -68,7 +68,7 @@ Herramientas que parten de papers, temas de investigación o corpus académicos 
 | [claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer) [![Star](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-writer?style=flat&logo=github&label=Star)](https://github.com/K-Dense-AI/claude-scientific-writer/stargazers) | Papers/investigación | Agent skill | Reporte largo / Tabla de evidencia | Host de Agent / API de modelo / Búsqueda/datos externos / Plantillas/assets |
 | [SciGA](https://github.com/IyatomiLab/SciGA) [![Star](https://img.shields.io/github/stars/IyatomiLab/SciGA?style=flat&logo=github&label=Star)](https://github.com/IyatomiLab/SciGA/stargazers) | Papers/investigación | Dataset/benchmark | Resumen gráfico/infografía / PPT/deck / Página web/interactiva | Runtime local / Parsing de documentos/OCR / GPU/acelerador |
 | [Academic Figures](https://github.com/sai-tv/academic-figures) [![Star](https://img.shields.io/github/stars/sai-tv/academic-figures?style=flat&logo=github&label=Star)](https://github.com/sai-tv/academic-figures/stargazers) | Artículos/investigación / Texto/ideas | Agent skill | Resumen gráfico/infografía / SVG/PNG/PDF | Host de Agent / API de modelo / Renderizado/exportación / Plantillas/recursos |
-| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) [![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana?style=flat&logo=github&label=Star)](https://github.com/dwzhu-pku/PaperBanana/stargazers) | Artículos/investigación / Texto/ideas | App/framework open source | Resumen gráfico/infografía / SVG/PNG/PDF | Runtime local / API de modelo / Parsing de documentos/OCR / Búsqueda/datos externos / Renderizado/exportación / Plantillas/recursos |
+| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) [![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana?style=flat&logo=github&label=Star)](https://github.com/dwzhu-pku/PaperBanana/stargazers) | Artículos/investigación / Texto/ideas | App/framework open source | Resumen gráfico/infografía / SVG/PNG/PDF | Runtime local / API de modelo / Parsing de documentos/OCR / Búsqueda/datos externos / Renderizado/exportación / Plantillas/recursos / Browser/account |
 | [PaperBanana Skills](https://github.com/PlutoLei/paperbanana-skill) [![Star](https://img.shields.io/github/stars/PlutoLei/paperbanana-skill?style=flat&logo=github&label=Star)](https://github.com/PlutoLei/paperbanana-skill/stargazers) | Papers/research / PDF/documents / Data/tables / Text/ideas | Agent skill | Graphical abstract/infographic / PPT/deck / SVG/PNG/PDF | Agent host / Model API / Local runtime / Document parsing/OCR / External search/data / Rendering/export / Templates/assets |
 | [academic-slides-skill](https://github.com/Rebeccca2000/academic-slides-skill) [![Star](https://img.shields.io/github/stars/Rebeccca2000/academic-slides-skill?style=flat&logo=github&label=Star)](https://github.com/Rebeccca2000/academic-slides-skill/stargazers) | Papers/research / PDF/documentos / Texto/ideas | Agent skill | PPT/deck / Web/página interactiva / SVG/PNG/PDF | Host de Agent / Runtime local / Renderizado/exportación / Plantillas/assets |
 | [Academic Slides](https://github.com/rkdud007/academic-slides) [![Star](https://img.shields.io/github/stars/rkdud007/academic-slides?style=flat&logo=github&label=Star)](https://github.com/rkdud007/academic-slides/stargazers) | Papers/research / PDF/documents / Text/ideas | Agent skill | PPT/deck / Web/interactive page / SVG/PNG/PDF | Agent host / Local runtime / Rendering/export / Templates/assets |

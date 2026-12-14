@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "model": "@cf/qwen/qwen3-30b-a3b-fp8",
-  "sourceLastResearched": "2026-12-12",
+  "sourceLastResearched": "2026-12-14",
   "entries": {
     "Paper2Any": {
       "name": "Paper2Any",
@@ -1149,12 +1149,13 @@
     "PaperBanana": {
       "name": "PaperBanana",
       "url": "https://github.com/dwzhu-pku/PaperBanana",
-      "sourceHash": "5fea2610d4414635a21d76d2406ff07a2b5edf657f4550712362813c225b3eea",
-      "summary": "把科研方法描述和图注转成科研图解与图表。",
-      "explanation": "PaperBanana 结合参考资料，通过多个 Agent 协作，将科研方法描述和图注转成图解、图表与经过调整的图像。",
+      "sourceHash": "f042be48e6d4a5201a039faa46de74fd9e32e34847bb8e83f9bbbcab51f76c0e",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "将科学方法和字幕转换为参考引导的图表/绘图",
+      "explanation": "PaperBanana 通过 Retriever、Planner、Stylist、Visualizer 和 Critic 阶段，使用 Python 3.12/uv 和 Gradio、Streamlit 或 CLI 实现图表生成。它需要配置主图像模型和至少一个 Gemini 或 OpenRouter API 密钥，支持远程模型和图像 API 调用。",
       "useCases": [
-        "根据方法描述和图注生成科研图解",
-        "制作论文中的图表与图像"
+        "生成科学方法和字幕的参考引导图表/绘图",
+        "下载图像候选者/PNG/ZIP 和可选的 2K/4K 精细化图像"
       ],
       "input": [
         "论文/科研资料",
@@ -1170,19 +1171,17 @@
       "requirements": [
         "本地语言环境",
         "模型 API",
-        "文档解析/OCR",
         "外部检索/数据源",
         "渲染/导出",
-        "模板/素材"
+        "模板/素材",
+        "浏览器/账号"
       ],
-      "originalDescription": "Reference-driven multi-agent framework for turning scientific method text and figure captions into publication-quality diagrams, plots, and refined image outputs.",
+      "originalDescription": "Author-maintained evolving fork of the original PaperVizAgent implementation at https://github.com/google-research/papervizagent; keep the two codebases distinct. Turns scientific methods and captions into reference-guided diagrams/plots using Retriever, Planner, Stylist, Visualizer and Critic stages. Python 3.12/uv with Gradio, Streamlit or CLI; local UI/processes still call remote model/image APIs, so generation is not fully offline and supplied text, captions and images follow provider/host privacy. Configure main/image models and at least one Gemini or OpenRouter API key; both are not required, and OpenRouter routing is preferred when both are configured. Hosted Hugging Face Spaces also accepts a user key. No local GPU requirement is documented for this API-based workflow. Download PaperBananaBench using prepare_bench.py; optional direct datasets loading needs the datasets package. Retrieval defaults to auto but falls back to none if the task reference JSON is missing. Outputs downloadable image candidates/PNG/ZIP and optional 2K/4K refinement; the CLI also documents a legacy matplotlib plot-code path. Large parallel candidate batches require provider concurrency capacity. The original Google Research implementation separately states demonstration-only use and is not an officially supported Google product; this is not a production-readiness guarantee for either branch.",
       "sources": [
         "https://github.com/dwzhu-pku/PaperBanana",
         "https://dwzhu-pku.github.io/PaperBanana/",
         "https://raw.githubusercontent.com/dwzhu-pku/PaperBanana/HEAD/README.md"
-      ],
-      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "editedBy": "Codex"
+      ]
     },
     "PaperBanana Skills": {
       "name": "PaperBanana Skills",
@@ -33785,7 +33784,7 @@
       ]
     }
   },
-  "generatedAt": "2026-12-11T23:29:22.178Z",
+  "generatedAt": "2026-12-14T04:27:48.363Z",
   "models": [
     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
     "@cf/qwen/qwen3-30b-a3b-fp8"

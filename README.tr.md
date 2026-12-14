@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
 [![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--12-brightgreen)](docs/search-log.md)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--14-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | Türkçe | [Русский](README.ru.md)
 
@@ -26,11 +26,11 @@ Bazı proje adları, resmi terimler ve kısa açıklamalar arama kolaylığı ve
 [![Kategoriye göre aylık yeni depo sayısı](public/activity/tr/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/tr/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-12)
+## Latest Refresh (2026-12-14)
 
 | Proje | Güncelleme |
 | --- | --- |
-| [Slide Sage](https://github.com/rhnfzl/slide-sage) | Teknik içerik, metrik ve PPTX/PDF kaynaklarından etkileşimli HTML sunumları ve PDF; çevrimdışı paketleme, yerel dışa aktarma ve paylaşılan dosyalarda okunabilir not/veri koşulları. |
+| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | Özgün PaperVizAgent ile sürdürülen fork ilişkisi açıklandı; Python/Gradio/CLI, Gemini/OpenRouter anahtarları, referans verileri ve bulut gizliliği koşulları güncellendi. |
 
 ## ✨ Önerilen kullanım
 
@@ -68,7 +68,7 @@ Makalelerden, araştırma konularından veya akademik derlemlerden başlayıp a�
 | [claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer) [![Star](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-writer?style=flat&logo=github&label=Star)](https://github.com/K-Dense-AI/claude-scientific-writer/stargazers) | Makaleler/araştırma | Agent skill | Uzun rapor / Kanıt tablosu | Agent host / Model API / Harici arama/veri / Şablonlar/assetler |
 | [SciGA](https://github.com/IyatomiLab/SciGA) [![Star](https://img.shields.io/github/stars/IyatomiLab/SciGA?style=flat&logo=github&label=Star)](https://github.com/IyatomiLab/SciGA/stargazers) | Makaleler/araştırma | Veri seti/benchmark | Grafik özet/infografik / PPT/deck / Web/interaktif sayfa | Yerel runtime / Belge ayrıştırma/OCR / GPU/hızlandırıcı |
 | [Academic Figures](https://github.com/sai-tv/academic-figures) [![Star](https://img.shields.io/github/stars/sai-tv/academic-figures?style=flat&logo=github&label=Star)](https://github.com/sai-tv/academic-figures/stargazers) | Makaleler/araştırma / Metin/fikirler | Agent skill | Grafik özet/infografik / SVG/PNG/PDF | Agent host / Model API / Render/dışa aktarma / Şablonlar/varlıklar |
-| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) [![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana?style=flat&logo=github&label=Star)](https://github.com/dwzhu-pku/PaperBanana/stargazers) | Makaleler/araştırma / Metin/fikirler | Açık kaynak uygulama/framework | Grafik özet/infografik / SVG/PNG/PDF | Yerel runtime / Model API / Belge ayrıştırma/OCR / Dış arama/veri / Render/dışa aktarma / Şablonlar/assetler |
+| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) [![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana?style=flat&logo=github&label=Star)](https://github.com/dwzhu-pku/PaperBanana/stargazers) | Makaleler/araştırma / Metin/fikirler | Açık kaynak uygulama/framework | Grafik özet/infografik / SVG/PNG/PDF | Yerel runtime / Model API / Belge ayrıştırma/OCR / Dış arama/veri / Render/dışa aktarma / Şablonlar/assetler / Browser/account |
 | [PaperBanana Skills](https://github.com/PlutoLei/paperbanana-skill) [![Star](https://img.shields.io/github/stars/PlutoLei/paperbanana-skill?style=flat&logo=github&label=Star)](https://github.com/PlutoLei/paperbanana-skill/stargazers) | Papers/research / PDF/documents / Data/tables / Text/ideas | Agent skill | Graphical abstract/infographic / PPT/deck / SVG/PNG/PDF | Agent host / Model API / Local runtime / Document parsing/OCR / External search/data / Rendering/export / Templates/assets |
 | [academic-slides-skill](https://github.com/Rebeccca2000/academic-slides-skill) [![Star](https://img.shields.io/github/stars/Rebeccca2000/academic-slides-skill?style=flat&logo=github&label=Star)](https://github.com/Rebeccca2000/academic-slides-skill/stargazers) | Papers/research / PDF/belgeler / Metin/fikirler | Agent skill | PPT/deck / Web/etkileşimli sayfa / SVG/PNG/PDF | Agent host / Yerel runtime / Render/dışa aktarma / Şablonlar/assetler |
 | [Academic Slides](https://github.com/rkdud007/academic-slides) [![Star](https://img.shields.io/github/stars/rkdud007/academic-slides?style=flat&logo=github&label=Star)](https://github.com/rkdud007/academic-slides/stargazers) | Papers/research / PDF/documents / Text/ideas | Agent skill | PPT/deck / Web/interactive page / SVG/PNG/PDF | Agent host / Local runtime / Rendering/export / Templates/assets |

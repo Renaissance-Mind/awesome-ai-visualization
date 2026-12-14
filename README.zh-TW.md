@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
 [![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--12-brightgreen)](docs/search-log.md)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--14-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | 繁體中文 | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md)
 
@@ -24,11 +24,11 @@
 [![各類別每月新建 repo 數](public/activity/zh-TW/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/zh-TW/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-12)
+## Latest Refresh (2026-12-14)
 
 | 專案 | 本次更新 |
 | --- | --- |
-| [Slide Sage](https://github.com/rhnfzl/slide-sage) | 將技術材料、指標與 PPTX/PDF 轉成互動 HTML 簡報與 PDF；記錄選用離線打包、本機匯出及分享檔案中可讀的備註與資料。 |
+| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 釐清其與原始 PaperVizAgent 的維護分支關係；更新 Python/Gradio/CLI、Gemini/OpenRouter 金鑰、檢索資料與回退、雲端隱私需求。 |
 
 ## ✨ 推薦使用方式
 
@@ -66,7 +66,7 @@
 | [claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer) [![Star](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-writer?style=flat&logo=github&label=Star)](https://github.com/K-Dense-AI/claude-scientific-writer/stargazers) | 論文/科研資料 | Agent Skill | 報告/長文件 / 證據表 | Agent 宿主 / 模型 API / 外部檢索/資料來源 / 範本/素材 |
 | [SciGA](https://github.com/IyatomiLab/SciGA) [![Star](https://img.shields.io/github/stars/IyatomiLab/SciGA?style=flat&logo=github&label=Star)](https://github.com/IyatomiLab/SciGA/stargazers) | 論文/科研資料 | 資料集/評測 | 圖形摘要/資訊圖 / PPT/簡報 / 網頁/互動頁面 | 本機語言環境 / 文件解析/OCR / GPU/加速器 |
 | [Academic Figures](https://github.com/sai-tv/academic-figures) [![Star](https://img.shields.io/github/stars/sai-tv/academic-figures?style=flat&logo=github&label=Star)](https://github.com/sai-tv/academic-figures/stargazers) | 論文/研究資料 / 文字/想法 | Agent Skill | 圖形摘要/資訊圖 / SVG/PNG/PDF | Agent 宿主 / 模型 API / 渲染/匯出 / 模板/素材 |
-| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) [![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana?style=flat&logo=github&label=Star)](https://github.com/dwzhu-pku/PaperBanana/stargazers) | 論文/科研資料 / 文字/想法 | 開源應用/框架 | 圖形摘要/資訊圖 / SVG/PNG/PDF | 本機語言環境 / 模型 API / 文件解析/OCR / 外部檢索/資料來源 / 渲染/匯出 / 範本/素材 |
+| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) [![Star](https://img.shields.io/github/stars/dwzhu-pku/PaperBanana?style=flat&logo=github&label=Star)](https://github.com/dwzhu-pku/PaperBanana/stargazers) | 論文/科研資料 / 文字/想法 | 開源應用/框架 | 圖形摘要/資訊圖 / SVG/PNG/PDF | 本機語言環境 / 模型 API / 文件解析/OCR / 外部檢索/資料來源 / 渲染/匯出 / 範本/素材 / Browser/account |
 | [PaperBanana Skills](https://github.com/PlutoLei/paperbanana-skill) [![Star](https://img.shields.io/github/stars/PlutoLei/paperbanana-skill?style=flat&logo=github&label=Star)](https://github.com/PlutoLei/paperbanana-skill/stargazers) | 論文/科研資料 / PDF/文件 / 資料/表格 / 文字/想法 | Agent Skill | 圖形摘要/資訊圖 / PPT/簡報 / SVG/PNG/PDF | Agent 宿主 / 模型 API / 本地語言環境 / 文件解析/OCR / 外部檢索/資料源 / 渲染/匯出 / 模板/素材 |
 | [academic-slides-skill](https://github.com/Rebeccca2000/academic-slides-skill) [![Star](https://img.shields.io/github/stars/Rebeccca2000/academic-slides-skill?style=flat&logo=github&label=Star)](https://github.com/Rebeccca2000/academic-slides-skill/stargazers) | 論文/科研資料 / PDF/文件 / 文字/想法 | Agent Skill | PPT/簡報 / 網頁/互動頁面 / SVG/PNG/PDF | Agent 宿主 / 本地語言環境 / 渲染/匯出 / 範本/素材 |
 | [Academic Slides](https://github.com/rkdud007/academic-slides) [![Star](https://img.shields.io/github/stars/rkdud007/academic-slides?style=flat&logo=github&label=Star)](https://github.com/rkdud007/academic-slides/stargazers) | Papers/research / PDF/documents / Text/ideas | Agent skill | PPT/deck / Web/interactive page / SVG/PNG/PDF | Agent host / Local runtime / Rendering/export / Templates/assets |
