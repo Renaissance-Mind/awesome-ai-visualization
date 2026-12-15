@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "model": "@cf/qwen/qwen3-30b-a3b-fp8",
-  "sourceLastResearched": "2026-12-14",
+  "sourceLastResearched": "2026-12-16",
   "entries": {
     "Paper2Any": {
       "name": "Paper2Any",
@@ -33782,9 +33782,47 @@
         "https://rhnfzl.github.io/slide-sage/",
         "https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md"
       ]
+    },
+    "Code2LiveDeck": {
+      "name": "Code2LiveDeck",
+      "url": "https://github.com/Ruize-Ma/Code2LiveDeck",
+      "sourceHash": "8210a023029b1816a46d1a131b73e35971b70fff03e5ed6ff7cc5e8017710c45",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "将自然语言请求转化为动态HTML演示文稿",
+      "explanation": "Code2LiveDeck通过LiveDeck研究代理将自然语言请求转化为deck.html、局部资产、动画和观众控制的交互。它使用Python、httpx、Pillow和Playwright等技术，需要OpenAI兼容的视觉语言端点。",
+      "useCases": [
+        "生成动态HTML演示文稿",
+        "创建交互式展示"
+      ],
+      "input": [
+        "文本/想法",
+        "代码/技术描述"
+      ],
+      "output": [
+        "网页/交互页面",
+        "SVG/PNG/PDF"
+      ],
+      "form": [
+        "研究原型",
+        "开源应用/框架"
+      ],
+      "requirements": [
+        "本地语言环境",
+        "模型 API",
+        "浏览器/账号",
+        "渲染/导出",
+        "GPU/加速器",
+        "系统工具"
+      ],
+      "originalDescription": "LiveDeck research agent turns natural-language requests into deck.html plus local assets, animations and audience-controlled interactions by writing code, inspecting rendered screenshots and revising through browser feedback. Python >=3.10 on Linux/macOS (Windows via WSL), httpx/Pillow and Playwright/Chromium; install browser system libraries and CJK fonts when needed. Requires an OpenAI-compatible vision-language endpoint with tool calling; default localhost:8000, optional MODEL_API_KEY. Model serving may be on another GPU machine; published BF16 LiveDeck-27B-SFT serving recipe uses four GPUs with vLLM/Qwen3_5 architecture and qwen3_coder parser support, but memory depends on context/concurrency and four GPUs is not a universal minimum. Optional separate image-generation endpoint/model/key; supplied examples use native browser graphics without image service. Installed local model, assets and browser graphics can avoid external inference; remote model/image providers receive supplied content/screenshots and generation is not inherently offline. Executes model-generated workspace commands; workspace guards are not an OS security boundary. Local traces may contain prompts, content and endpoint details; share deck/assets selectively. No native PPTX or PDF export is documented. LiveDeck-SFT-8k training data is announced but not linked as released. Code Apache-2.0; model/data/assets have separate license boundaries. Model card provides qualitative examples without checkpoint benchmark claims.",
+      "sources": [
+        "https://github.com/Ruize-Ma/Code2LiveDeck",
+        "https://ruize-ma.github.io/Code2LiveDeck/",
+        "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
+      ]
     }
   },
-  "generatedAt": "2026-12-14T04:27:48.363Z",
+  "generatedAt": "2026-12-15T23:09:14.399Z",
   "models": [
     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
     "@cf/qwen/qwen3-30b-a3b-fp8"

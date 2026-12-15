@@ -2,8 +2,8 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
-[![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--14-brightgreen)](docs/search-log.md)
+[![Catalog](https://img.shields.io/badge/catalog-910_items-blue)](data/catalog.yml)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--16-brightgreen)](docs/search-log.md)
 
 [English](README.md) | 简体中文 | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md)
 
@@ -24,11 +24,11 @@
 [![各类别每月新建 repo 数](public/activity/zh-CN/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/zh-CN/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-14)
+## Latest Refresh (2026-12-16)
 
 | 项目 | 本次更新 |
 | --- | --- |
-| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 明确其与原始 PaperVizAgent 的维护分支关系；更新 Python/Gradio/CLI、Gemini/OpenRouter 密钥、检索数据与回退、云端隐私要求。 |
+| [Code2LiveDeck](https://github.com/Ruize-Ma/Code2LiveDeck) | 通过代码、截图和浏览器反馈生成可交互 HTML 演示；记录 Python/Chromium、本地或远端视觉模型服务、GPU 示例配置和执行记录隐私。 |
 
 ## ✨ 推荐使用方式
 
@@ -645,6 +645,7 @@
 | [presentation-skill](https://github.com/siril9/presentation-skill) [![Star](https://img.shields.io/github/stars/siril9/presentation-skill?style=flat&logo=github&label=Star)](https://github.com/siril9/presentation-skill/stargazers) | 文本/想法 / PDF/文档 / 数据/表格 / 论文/科研资料 | Agent Skill | PPT/演示文稿 / 图表/仪表盘 / 架构图/流程图 / SVG/PNG/PDF | Agent 宿主 / 本地语言环境 / 渲染/导出 / 模板/素材 |
 | [Oil Slide](https://github.com/oil-oil/oil-slide) [![Star](https://img.shields.io/github/stars/oil-oil/oil-slide?style=flat&logo=github&label=Star)](https://github.com/oil-oil/oil-slide/stargazers) | 文本/想法 / Office 文档 | Agent Skill | PPT/演示文稿 / 网页/交互页面 / 信息图/视觉报告 | Agent 宿主 / 本地语言环境 / 模型 API / 渲染/导出 |
 | [Slide Sage](https://github.com/rhnfzl/slide-sage) [![Star](https://img.shields.io/github/stars/rhnfzl/slide-sage?style=flat&logo=github&label=Star)](https://github.com/rhnfzl/slide-sage/stargazers) | 文本/想法 / 数据/表格 / 代码/技术描述 / Office 文档 / PDF/文档 / 网页/搜索结果 | Agent Skill | 网页/交互页面 / SVG/PNG/PDF | Agent 宿主 / 浏览器/账号 / 本地语言环境 / 渲染/导出 / 外部检索/数据源 |
+| [Code2LiveDeck](https://github.com/Ruize-Ma/Code2LiveDeck) [![Star](https://img.shields.io/github/stars/Ruize-Ma/Code2LiveDeck?style=flat&logo=github&label=Star)](https://github.com/Ruize-Ma/Code2LiveDeck/stargazers) | 文本/想法 / 代码/技术描述 | 研究原型 / 开源应用/框架 | 网页/交互页面 / SVG/PNG/PDF | 本地语言环境 / 模型 API / 浏览器/账号 / 渲染/导出 / GPU/加速器 / 系统工具 |
 | [PowerPoint Agent Skills by geekfujiwara](https://github.com/geekfujiwara/powerpoint-agent-skills) [![Star](https://img.shields.io/github/stars/geekfujiwara/powerpoint-agent-skills?style=flat&logo=github&label=Star)](https://github.com/geekfujiwara/powerpoint-agent-skills/stargazers) | Office documents / Text/ideas / Data/tables | Skill collection / Agent skill | PPT/deck / Architecture/flow diagram / Chart/dashboard | Agent host / Browser/account / Templates/assets |
 | [Open Presentation Format (OPF)](https://github.com/OpenPresentation/opf) [![Star](https://img.shields.io/github/stars/OpenPresentation/opf?style=flat&logo=github&label=Star)](https://github.com/OpenPresentation/opf/stargazers) | Text/ideas / Data/tables / DSL/code / Office documents | API/SDK/library / Skill collection / MCP server | PPT/deck / SVG/PNG/PDF / Structured data/Markdown | Agent host / Local runtime / Rendering/export / Templates/assets |
 | [deck](https://github.com/k1LoW/deck) [![Star](https://img.shields.io/github/stars/k1LoW/deck?style=flat&logo=github&label=Star)](https://github.com/k1LoW/deck/stargazers) | 文本/想法 / PDF/文档 / 网页/搜索结果 | API/SDK/库 | PPT/演示文稿 | 本地语言环境 / 浏览器/账号 / 外部检索/数据源 / 渲染/导出 / 模板/素材 |

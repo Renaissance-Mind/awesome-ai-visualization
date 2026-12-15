@@ -2,8 +2,8 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
-[![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--14-brightgreen)](docs/search-log.md)
+[![Catalog](https://img.shields.io/badge/catalog-910_items-blue)](data/catalog.yml)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--16-brightgreen)](docs/search-log.md)
 
 English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md)
 
@@ -24,11 +24,11 @@ Monthly bins from 2024-01; snapshot: 2026-12-02 04:40 (UTC+8). Covers 837 of 865
 [![Repositories created per month by category](public/activity/en/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/en/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-14)
+## Latest Refresh (2026-12-16)
 
 | Project | What changed |
 | --- | --- |
-| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | Clarified its maintained fork relationship to PaperVizAgent; updated Python/Gradio/CLI, Gemini/OpenRouter keys, retrieval data/fallback and cloud privacy requirements. |
+| [Code2LiveDeck](https://github.com/Ruize-Ma/Code2LiveDeck) | Generates interactive HTML decks through code, screenshots and browser feedback; documents Python/Chromium, local or remote VLM serving, GPU recipe and trace privacy. |
 
 ## ✨ Recommended Use
 
@@ -660,6 +660,7 @@ Tools that turn text, documents, web pages, research material, or outlines into 
 | [presentation-skill](https://github.com/siril9/presentation-skill) [![Star](https://img.shields.io/github/stars/siril9/presentation-skill?style=flat&logo=github&label=Star)](https://github.com/siril9/presentation-skill/stargazers) | Text/ideas / PDF/documents / Data/tables / Papers/research | Agent skill | PPT/deck / Chart/dashboard / Architecture/flow diagram / SVG/PNG/PDF | Agent host / Local runtime / Rendering/export / Templates/assets |
 | [Oil Slide](https://github.com/oil-oil/oil-slide) [![Star](https://img.shields.io/github/stars/oil-oil/oil-slide?style=flat&logo=github&label=Star)](https://github.com/oil-oil/oil-slide/stargazers) | Text/ideas / Office docs | Agent skill | PPT/deck / Web/interactive page / Infographic/visual report | Agent host / Local runtime / Model API / Rendering/export |
 | [Slide Sage](https://github.com/rhnfzl/slide-sage) [![Star](https://img.shields.io/github/stars/rhnfzl/slide-sage?style=flat&logo=github&label=Star)](https://github.com/rhnfzl/slide-sage/stargazers) | Text/ideas / Data/tables / Code/technical text / Office docs / PDF/docs / Web/search | Agent skill | Web/interactive page / SVG/PNG/PDF | Agent host / Browser/account / Local runtime / Rendering/export / External data sources |
+| [Code2LiveDeck](https://github.com/Ruize-Ma/Code2LiveDeck) [![Star](https://img.shields.io/github/stars/Ruize-Ma/Code2LiveDeck?style=flat&logo=github&label=Star)](https://github.com/Ruize-Ma/Code2LiveDeck/stargazers) | Text/ideas / Code/technical text | Research prototype / Open-source app/framework | Web/interactive page / SVG/PNG/PDF | Local runtime / Model API / Browser/account / Rendering/export / GPU/accelerator / System tools |
 | [PowerPoint Agent Skills by geekfujiwara](https://github.com/geekfujiwara/powerpoint-agent-skills) [![Star](https://img.shields.io/github/stars/geekfujiwara/powerpoint-agent-skills?style=flat&logo=github&label=Star)](https://github.com/geekfujiwara/powerpoint-agent-skills/stargazers) | Office documents / Text/ideas / Data/tables | Skill collection / Agent skill | PPT/deck / Architecture/flow diagram / Chart/dashboard | Agent host / Browser/account / Templates/assets |
 | [Open Presentation Format (OPF)](https://github.com/OpenPresentation/opf) [![Star](https://img.shields.io/github/stars/OpenPresentation/opf?style=flat&logo=github&label=Star)](https://github.com/OpenPresentation/opf/stargazers) | Text/ideas / Data/tables / DSL/code / Office documents | API/SDK/library / Skill collection / MCP server | PPT/deck / SVG/PNG/PDF / Structured data/Markdown | Agent host / Local runtime / Rendering/export / Templates/assets |
 | [deck](https://github.com/k1LoW/deck) [![Star](https://img.shields.io/github/stars/k1LoW/deck?style=flat&logo=github&label=Star)](https://github.com/k1LoW/deck/stargazers) | Text/ideas / PDF/documents / Web/search | API/SDK/library | PPT/deck | Local runtime / Browser/account / External search/data / Rendering/export / Templates/assets |

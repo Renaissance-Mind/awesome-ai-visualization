@@ -1,4 +1,4 @@
-generated_at: '2026-12-14T04:26:55+00:00'
+generated_at: '2026-12-15T23:07:14+00:00'
 source_catalog: data/catalog.yml
 scope: Official project URLs, GitHub README/skill files, and catalog homepages. Stored as research data, not rendered in README.
 schema:
@@ -10,12 +10,12 @@ schema:
   official_links: All official links matching research keywords, including examples and docs.
   source_headings: README or page headings that mention examples, demos, docs, templates, papers, or tutorials.
 summary:
-  entries: 909
-  fetched_sources_ok: 1210
+  entries: 910
+  fetched_sources_ok: 1212
   fetched_sources_failed: 62
-  official_examples: 1943
-  official_effect_assets: 2344
-  official_docs: 2284
+  official_examples: 1945
+  official_effect_assets: 2347
+  official_docs: 2290
 entries:
 - name: Paper2Any
   category: paper-visualization
@@ -71649,3 +71649,131 @@ entries:
     title: Conversion requirements
     url: https://github.com/rhnfzl/slide-sage/blob/HEAD/skills/slide-sage/scripts/requirements.txt
     source: https://raw.githubusercontent.com/rhnfzl/slide-sage/HEAD/README.md
+
+- name: Code2LiveDeck
+  category: presentation-tools
+  surface: research
+  primary_url: https://github.com/Ruize-Ma/Code2LiveDeck
+  homepage: https://ruize-ma.github.io/Code2LiveDeck/
+  dependencies:
+  - 本地语言环境
+  - 模型 API
+  - 浏览器/账号
+  - 渲染/导出
+  - GPU/加速器
+  - 系统工具
+  catalog_note: LiveDeck research agent turns natural-language requests into deck.html plus local assets, animations and
+    audience-controlled interactions by writing code, inspecting rendered screenshots and revising through browser
+    feedback. Python >=3.10 on Linux/macOS (Windows via WSL), httpx/Pillow and Playwright/Chromium; install browser
+    system libraries and CJK fonts when needed. Requires an OpenAI-compatible vision-language endpoint with tool
+    calling; default localhost:8000, optional MODEL_API_KEY. Model serving may be on another GPU machine; published BF16
+    LiveDeck-27B-SFT serving recipe uses four GPUs with vLLM/Qwen3_5 architecture and qwen3_coder parser support, but
+    memory depends on context/concurrency and four GPUs is not a universal minimum. Optional separate image-generation
+    endpoint/model/key; supplied examples use native browser graphics without image service. Installed local model,
+    assets and browser graphics can avoid external inference; remote model/image providers receive supplied
+    content/screenshots and generation is not inherently offline. Executes model-generated workspace commands; workspace
+    guards are not an OS security boundary. Local traces may contain prompts, content and endpoint details; share
+    deck/assets selectively. No native PPTX or PDF export is documented. LiveDeck-SFT-8k training data is announced but
+    not linked as released. Code Apache-2.0; model/data/assets have separate license boundaries. Model card provides
+    qualitative examples without checkpoint benchmark claims.
+  fetched_sources:
+  - kind: github_readme
+    url: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+    final_url: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+    status: 200
+    content_type: text/plain
+    title: Quick start
+    bytes: 7376
+  - kind: homepage
+    url: https://ruize-ma.github.io/Code2LiveDeck/
+    final_url: https://ruize-ma.github.io/Code2LiveDeck/
+    status: 200
+    content_type: text/html
+    title: "Code2LiveDeck: Agentic Generation of Dynamic Presentations"
+    description: Code2LiveDeck explores agentic generation of dynamic HTML presentations with the LiveDeck framework. Read
+      the research and try interactive showcases.
+    bytes: 33009
+  official_examples:
+  - kind: showcase
+    title: Interactive English and Chinese LiveDeck showcases
+    url: https://ruize-ma.github.io/Code2LiveDeck/#showcase
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: paper
+    title: Code2LiveDeck research paper
+    url: https://arxiv.org/abs/2612.11425
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  official_effect_assets:
+  - kind: image
+    title: LiveDeck framework
+    url: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/assets/main-figure.webp
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: image
+    title: Paper teaser contrasting static slide evaluation with browser execution of entry animations, continuous rotation,
+      and click-triggered changes.
+    url: https://ruize-ma.github.io/Code2LiveDeck/paper/teaser.webp
+    source: https://ruize-ma.github.io/Code2LiveDeck/
+  - kind: image
+    title: "LiveDeck overview: intent-grounded trajectory synthesis, trajectory SFT and stage-local on-policy
+      self-distillation, and LiveDeckBench browser-based evaluation."
+    url: https://ruize-ma.github.io/Code2LiveDeck/paper/main-figure.webp
+    source: https://ruize-ma.github.io/Code2LiveDeck/
+  official_links:
+  - kind: showcase
+    title: Interactive English and Chinese LiveDeck showcases
+    url: https://ruize-ma.github.io/Code2LiveDeck/#showcase
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: paper
+    title: Code2LiveDeck research paper
+    url: https://arxiv.org/abs/2612.11425
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: Agent setup and browser feedback
+    url: https://github.com/Ruize-Ma/Code2LiveDeck#quick-start
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: Python and browser dependencies
+    url: https://github.com/Ruize-Ma/Code2LiveDeck/blob/HEAD/pyproject.toml
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: Model serving recipe
+    url: https://github.com/Ruize-Ma/Code2LiveDeck/blob/HEAD/scripts/serve.sh
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: LiveDeck model card and GPU caveats
+    url: https://huggingface.co/NJURuizeMa/LiveDeck-27B-SFT
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: Execution traces and tool boundary
+    url: https://github.com/Ruize-Ma/Code2LiveDeck#agent-loop-and-tools
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: Runtime benchmark
+    url: https://github.com/ZUOHS/LiveDeckBench
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  source_headings:
+  - Benchmark
+  official_docs:
+  - kind: docs
+    title: Agent setup and browser feedback
+    url: https://github.com/Ruize-Ma/Code2LiveDeck#quick-start
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: Python and browser dependencies
+    url: https://github.com/Ruize-Ma/Code2LiveDeck/blob/HEAD/pyproject.toml
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: Model serving recipe
+    url: https://github.com/Ruize-Ma/Code2LiveDeck/blob/HEAD/scripts/serve.sh
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: LiveDeck model card and GPU caveats
+    url: https://huggingface.co/NJURuizeMa/LiveDeck-27B-SFT
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: Execution traces and tool boundary
+    url: https://github.com/Ruize-Ma/Code2LiveDeck#agent-loop-and-tools
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+  - kind: docs
+    title: Runtime benchmark
+    url: https://github.com/ZUOHS/LiveDeckBench
+    source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md

@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-14T04:26:55+00:00",
-  "lastResearched": "2026-12-14",
+  "generatedAt": "2026-12-15T23:07:14+00:00",
+  "lastResearched": "2026-12-16",
   "sourceCatalog": "data/catalog.yml",
   "summary": {
-    "total": 909,
-    "openSource": 220,
+    "total": 910,
+    "openSource": 221,
     "saas": 81,
-    "modelApi": 279,
-    "examples": 1943,
-    "effectAssets": 2344,
-    "docs": 2284
+    "modelApi": 280,
+    "examples": 1945,
+    "effectAssets": 2347,
+    "docs": 2290
   },
   "facets": {
     "sourceTypes": {
       "论文/科研资料": 92,
       "PDF/文档": 266,
-      "文本/想法": 600,
-      "代码/技术描述": 195,
+      "文本/想法": 601,
+      "代码/技术描述": 196,
       "数据/表格": 386,
       "任意/多源": 172,
       "网页/搜索结果": 220,
@@ -30,8 +30,8 @@
       "视频/音频": 3
     },
     "toolForms": {
-      "开源应用/框架": 220,
-      "研究原型": 14,
+      "开源应用/框架": 221,
+      "研究原型": 15,
       "Agent Skill": 377,
       "Skill 集合": 91,
       "MCP Server": 299,
@@ -45,8 +45,8 @@
       "图形摘要/信息图": 71,
       "架构图/流程图": 206,
       "PPT/演示文稿": 386,
-      "SVG/PNG/PDF": 408,
-      "网页/交互页面": 335,
+      "SVG/PNG/PDF": 409,
+      "网页/交互页面": 336,
       "问答/学习材料": 23,
       "报告/长文档": 133,
       "证据表": 84,
@@ -66,15 +66,15 @@
       "图表/渲染输出": 30
     },
     "dependencies": {
-      "本地语言环境": 776,
-      "模型 API": 279,
+      "本地语言环境": 777,
+      "模型 API": 280,
       "文档解析/OCR": 129,
-      "渲染/导出": 807,
-      "GPU/加速器": 24,
+      "渲染/导出": 808,
+      "GPU/加速器": 25,
       "模板/素材": 456,
       "Agent 宿主": 471,
-      "系统工具": 230,
-      "浏览器/账号": 207,
+      "系统工具": 231,
+      "浏览器/账号": 208,
       "存储/索引": 140,
       "MCP Client": 309,
       "外部检索/数据源": 189,
@@ -88,7 +88,7 @@
       "data-dashboard": 140,
       "diagram-generation": 107,
       "literature-map": 5,
-      "presentation-tools": 279,
+      "presentation-tools": 280,
       "rendering-primitive": 29,
       "video-generation": 31,
       "codebase-map": 54,
@@ -102,7 +102,7 @@
       "support_mindmap": 20,
       "docs": 44,
       "support_doc_parse": 24,
-      "presentation": 287,
+      "presentation": 288,
       "data": 133,
       "video": 32,
       "code": 61,
@@ -74803,6 +74803,118 @@
       "docsCount": 3,
       "examplesCount": 4,
       "effectAssetsCount": 0
+    },
+    {
+      "name": "Code2LiveDeck",
+      "url": "https://github.com/Ruize-Ma/Code2LiveDeck",
+      "primaryUrl": "https://github.com/Ruize-Ma/Code2LiveDeck",
+      "homepage": "https://ruize-ma.github.io/Code2LiveDeck/",
+      "category": "presentation-tools",
+      "surface": "research",
+      "dependencies": [
+        "本地语言环境",
+        "模型 API",
+        "浏览器/账号",
+        "渲染/导出",
+        "GPU/加速器",
+        "系统工具"
+      ],
+      "stars": 16,
+      "license": "Apache-2.0",
+      "updated": "2026-12-15",
+      "note": "LiveDeck research agent turns natural-language requests into deck.html plus local assets, animations and audience-controlled interactions by writing code, inspecting rendered screenshots and revising through browser feedback. Python >=3.10 on Linux/macOS (Windows via WSL), httpx/Pillow and Playwright/Chromium; install browser system libraries and CJK fonts when needed. Requires an OpenAI-compatible vision-language endpoint with tool calling; default localhost:8000, optional MODEL_API_KEY. Model serving may be on another GPU machine; published BF16 LiveDeck-27B-SFT serving recipe uses four GPUs with vLLM/Qwen3_5 architecture and qwen3_coder parser support, but memory depends on context/concurrency and four GPUs is not a universal minimum. Optional separate image-generation endpoint/model/key; supplied examples use native browser graphics without image service. Installed local model, assets and browser graphics can avoid external inference; remote model/image providers receive supplied content/screenshots and generation is not inherently offline. Executes model-generated workspace commands; workspace guards are not an OS security boundary. Local traces may contain prompts, content and endpoint details; share deck/assets selectively. No native PPTX or PDF export is documented. LiveDeck-SFT-8k training data is announced but not linked as released. Code Apache-2.0; model/data/assets have separate license boundaries. Model card provides qualitative examples without checkpoint benchmark claims.",
+      "sourceTypes": [
+        "文本/想法",
+        "代码/技术描述"
+      ],
+      "toolForms": [
+        "研究原型",
+        "开源应用/框架"
+      ],
+      "outputForms": [
+        "网页/交互页面",
+        "SVG/PNG/PDF"
+      ],
+      "catalogSection": "main",
+      "readmeGroup": "presentation",
+      "docs": [
+        {
+          "kind": "docs",
+          "title": "Agent setup and browser feedback",
+          "url": "https://github.com/Ruize-Ma/Code2LiveDeck#quick-start",
+          "source": "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Python and browser dependencies",
+          "url": "https://github.com/Ruize-Ma/Code2LiveDeck/blob/HEAD/pyproject.toml",
+          "source": "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Model serving recipe",
+          "url": "https://github.com/Ruize-Ma/Code2LiveDeck/blob/HEAD/scripts/serve.sh",
+          "source": "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "LiveDeck model card and GPU caveats",
+          "url": "https://huggingface.co/NJURuizeMa/LiveDeck-27B-SFT",
+          "source": "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Execution traces and tool boundary",
+          "url": "https://github.com/Ruize-Ma/Code2LiveDeck#agent-loop-and-tools",
+          "source": "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Runtime benchmark",
+          "url": "https://github.com/ZUOHS/LiveDeckBench",
+          "source": "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "showcase",
+          "title": "Interactive English and Chinese LiveDeck showcases",
+          "url": "https://ruize-ma.github.io/Code2LiveDeck/#showcase",
+          "source": "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
+        },
+        {
+          "kind": "paper",
+          "title": "Code2LiveDeck research paper",
+          "url": "https://arxiv.org/abs/2612.11425",
+          "source": "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
+        }
+      ],
+      "effectAssets": [
+        {
+          "kind": "image",
+          "title": "LiveDeck framework",
+          "url": "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/assets/main-figure.webp",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
+        },
+        {
+          "kind": "image",
+          "title": "Paper teaser contrasting static slide evaluation with browser execution of entry animations, continuous rotation, and click-triggered changes.",
+          "url": "https://ruize-ma.github.io/Code2LiveDeck/paper/teaser.webp",
+          "thumbnailUrl": null,
+          "source": "https://ruize-ma.github.io/Code2LiveDeck/"
+        },
+        {
+          "kind": "image",
+          "title": "LiveDeck overview: intent-grounded trajectory synthesis, trajectory SFT and stage-local on-policy self-distillation, and LiveDeckBench browser-based evaluation.",
+          "url": "https://ruize-ma.github.io/Code2LiveDeck/paper/main-figure.webp",
+          "thumbnailUrl": null,
+          "source": "https://ruize-ma.github.io/Code2LiveDeck/"
+        }
+      ],
+      "docsCount": 6,
+      "examplesCount": 2,
+      "effectAssetsCount": 3
     }
   ]
 }

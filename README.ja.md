@@ -2,8 +2,8 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
-[![Catalog](https://img.shields.io/badge/catalog-909_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--14-brightgreen)](docs/search-log.md)
+[![Catalog](https://img.shields.io/badge/catalog-910_items-blue)](data/catalog.yml)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--16-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | 日本語 | [한국어](README.ko.md) | [Español](README.es.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md)
 
@@ -26,11 +26,11 @@
 [![カテゴリ別の月間新規リポジトリ数](public/activity/ja/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/ja/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-14)
+## Latest Refresh (2026-12-16)
 
 | プロジェクト | 更新内容 |
 | --- | --- |
-| [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 原実装 PaperVizAgent との派生関係を明記。Python/Gradio/CLI、Gemini/OpenRouter の鍵、検索用データとフォールバック、クラウド利用条件を更新。 |
+| [Code2LiveDeck](https://github.com/Ruize-Ma/Code2LiveDeck) | コード・スクリーンショット・ブラウザーのフィードバックから対話型 HTML スライドを生成。Python/Chromium、VLM サーバー、GPU 構成例と実行記録の扱いを明記。 |
 
 ## ✨ 推奨される使い方
 
@@ -647,6 +647,7 @@ Tools that turn text, documents, web pages, research material, or outlines into 
 | [presentation-skill](https://github.com/siril9/presentation-skill) [![Star](https://img.shields.io/github/stars/siril9/presentation-skill?style=flat&logo=github&label=Star)](https://github.com/siril9/presentation-skill/stargazers) | テキスト/アイデア / PDF/文書 / データ/表 / 論文/研究資料 | Agent Skill | PPT/デッキ / チャート/ダッシュボード / アーキテクチャ/フロー図 / SVG/PNG/PDF | Agent ホスト / ローカル実行環境 / レンダリング/エクスポート / テンプレート/素材 |
 | [Oil Slide](https://github.com/oil-oil/oil-slide) [![Star](https://img.shields.io/github/stars/oil-oil/oil-slide?style=flat&logo=github&label=Star)](https://github.com/oil-oil/oil-slide/stargazers) | テキスト/アイデア / Office 文書 | Agent Skill | PPT/デッキ / Web/インタラクティブページ / インフォグラフィック/ビジュアルレポート | Agent ホスト / ローカル実行環境 / モデル API / レンダリング/エクスポート |
 | [Slide Sage](https://github.com/rhnfzl/slide-sage) [![Star](https://img.shields.io/github/stars/rhnfzl/slide-sage?style=flat&logo=github&label=Star)](https://github.com/rhnfzl/slide-sage/stargazers) | Text/ideas / Data/tables / Code/technical text / Office docs / PDF/docs / Web/search | Agent skill | Web/interactive page / SVG/PNG/PDF | Agent host / Browser/account / Local runtime / Rendering/export / External data sources |
+| [Code2LiveDeck](https://github.com/Ruize-Ma/Code2LiveDeck) [![Star](https://img.shields.io/github/stars/Ruize-Ma/Code2LiveDeck?style=flat&logo=github&label=Star)](https://github.com/Ruize-Ma/Code2LiveDeck/stargazers) | Text/ideas / Code/technical text | Research prototype / Open-source app/framework | Web/interactive page / SVG/PNG/PDF | Local runtime / Model API / Browser/account / Rendering/export / GPU/accelerator / System tools |
 | [PowerPoint Agent Skills by geekfujiwara](https://github.com/geekfujiwara/powerpoint-agent-skills) [![Star](https://img.shields.io/github/stars/geekfujiwara/powerpoint-agent-skills?style=flat&logo=github&label=Star)](https://github.com/geekfujiwara/powerpoint-agent-skills/stargazers) | Office documents / Text/ideas / Data/tables | Skill collection / Agent skill | PPT/deck / Architecture/flow diagram / Chart/dashboard | Agent host / Browser/account / Templates/assets |
 | [Open Presentation Format (OPF)](https://github.com/OpenPresentation/opf) [![Star](https://img.shields.io/github/stars/OpenPresentation/opf?style=flat&logo=github&label=Star)](https://github.com/OpenPresentation/opf/stargazers) | Text/ideas / Data/tables / DSL/code / Office documents | API/SDK/library / Skill collection / MCP server | PPT/deck / SVG/PNG/PDF / Structured data/Markdown | Agent host / Local runtime / Rendering/export / Templates/assets |
 | [deck](https://github.com/k1LoW/deck) [![Star](https://img.shields.io/github/stars/k1LoW/deck?style=flat&logo=github&label=Star)](https://github.com/k1LoW/deck/stargazers) | テキスト/アイデア / PDF/文書 / Web/検索 | API/SDK/ライブラリ | PPT/デッキ | ローカル実行環境 / ブラウザ/アカウント / 外部検索/データ / レンダリング/エクスポート / テンプレート/素材 |

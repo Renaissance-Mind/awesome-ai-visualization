@@ -1,8 +1,10 @@
 # Search Log
 
-Last researched: 2026-12-14.
+Last researched: 2026-12-16.
 
 This log records the discovery process used to seed the catalog. The goal is broad coverage with a clear audit trail, not a claim that every low-quality demo on GitHub has been included.
+
+Update on 2026-12-16: added Code2LiveDeck after official README, package manifest, serving script, model card and current GitHub API verification (Apache-2.0, 16 stars). Recorded natural-language-to-interactive-HTML authoring with browser feedback, Python/Chromium/font/system requirements, compatible VLM/tool-calling endpoint, optional image API, remote/local privacy and model-generated command/trace boundaries. Model card four-GPU BF16 recipe is an example, not a fixed minimum; training data remains announced. No undocumented PPTX/PDF export claim. Initial scraper failed on stale local proxy; process-only NO_PROXY bypass fetched both official sources HTTP 200. Curated showcase/paper links, real research illustrations and setup/model/benchmark docs. Other discovery overlapped existing tools; web search transport failed, so research used official GitHub API and direct author sources. Coverage is 910. Candidate capabilities were source-verified, not runtime-tested.
 
 Update on 2026-12-14: refreshed PaperBanana using current author README, requirements, GitHub metadata and original Google Research PaperVizAgent documentation. The current author repo is an evolving fork, so its identity/link are retained while the original implementation is explicitly linked. Documented Python 3.12, Gradio/Streamlit/CLI, Gemini or OpenRouter credentials (one sufficient), remote-provider privacy, hosted BYOK, dataset preparation and auto-retrieval fallback, concurrency and PNG/refinement paths. Removed the unsupported mandatory OCR dependency for method-text/caption inputs. Original PaperVizAgent has a separate demonstration-only disclaimer. Targeted scraping fetched two sources; retained actual figure previews, excluded avatars/badges and follow-up-project examples, and curated real demo plus configuration/dataset/requirements/original-code docs. Coverage remains 909. Candidate capabilities are source-backed, not a runtime test. Other discovery results were existing entries or require further verification.
 
