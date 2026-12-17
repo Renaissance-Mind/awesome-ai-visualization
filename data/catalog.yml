@@ -24024,6 +24024,33 @@ entries:
   - 结构化数据/Markdown
   catalog_section: main
   readme_group: video
+- name: Magic Hour MCP
+  url: https://github.com/magichourhq/magic-hour-mcp
+  homepage: https://magichour.ai/mcp
+  category: video-generation
+  surface: mcp
+  dependencies:
+  - MCP Client
+  - 浏览器/账号
+  - 模型 API
+  - 渲染/导出
+  stars: 10
+  license: Apache-2.0
+  updated: '2026-12-17'
+  note: Hosted Streamable HTTP MCP server (https://mcp.magichour.ai/) and open-source companion repository for Magic Hour's browser-based AI video, image, and audio creation platform (text-to-video, image-to-video, lip sync, image editing, voice generation). Connects via OAuth 2.1 or API key; free signup credits are included, with usage-based credits for paid generation.
+  source_types:
+  - 文本/想法
+  - 视频/音频
+  - 任意/多源
+  tool_forms:
+  - MCP Server
+  - 产品/SaaS
+  - API/SDK/库
+  output_forms:
+  - 视频/音频
+  - SVG/PNG/PDF
+  catalog_section: main
+  readme_group: video
 - name: stack-diagram
   url: https://github.com/caru-ini/stack-diagram
   category: diagram-generation
