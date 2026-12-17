@@ -2,6 +2,8 @@
 
 Last researched: 2026-12-18.
 
+Publication follow-up on 2026-12-18: the live release check exposed that semantic-only ranking could omit SlidesWeaver even for its exact name. Added case-insensitive NFKC name promotion within the eligible filter set, invalidated the previous result-cache key and strengthened the real API acceptance checks for exact names, case/whitespace variants and excluded filters. This fixes lookup behavior without changing the source-backed catalog evidence.
+
 This log records the discovery process used to seed the catalog. The goal is broad coverage with a clear audit trail, not a claim that every low-quality demo on GitHub has been included.
 
 Update on 2026-12-18: added SlidesWeaver from official README, running guide, Conda environment, validation limits, root tree and GitHub metadata (6 stars, updated Nov 30, no declared license). Recorded JSON content/style input, Topology First/Text First schedules, native text versus selectable raster boundaries, Python 3.11/Node 22/CUDA/NVIDIA/local Z-Image-Turbo and APIMART live generation, system render/font dependencies, cloud privacy, PPTX/PDF/montage and degraded quality state. No candidate or mock pipeline was run. Official paper figures provide preview evidence; bundled input JSON was classified as instructions, not a generated artifact. Targeted direct scraper fetched the README HTTP 200; curated two official research images and running/environment/validation/appendix links. Broader paper/video/diagram/skills discovery mainly overlapped existing tools or required further verification. Catalog coverage is 911.

@@ -131,7 +131,7 @@ export default {
     // Canonical keys let equal queries and filters reuse the same cached result.
     filtered.sort();
     try {
-      const cacheKey = await key(request, "results", query + "\n" + filtered.toString());
+      const cacheKey = await key(request, "results-exact-name-v1", query + "\n" + filtered.toString());
       const cached = await cache().match(cacheKey);
       if (cached) return json(await cached.json());
       const allowed = manifest.entries.filter(entry => eligible(entry, filtered));
@@ -143,7 +143,11 @@ export default {
         ? await filteredRanking(request, env, vector, filtered)
         : (await env.VECTORIZE.query(vector, { namespace: manifest.version, topK: SEARCH_LIMIT, returnMetadata: "none" })).matches;
       if (!ranked.length && !filtered.size) throw new Error("Vectorize index is not ready.");
-      const names = ranked.map(match => entriesById.get(match.id)?.name).filter((name): name is string => !!name);
+      // Project names need a deterministic lookup even when their embedding
+      // resembles a different tool. Match only within the eligible subset.
+      const exactNames = allowed.filter(entry => entry.name.normalize("NFKC").toLowerCase() === query.toLowerCase()).map(entry => entry.name);
+      const semanticNames = ranked.map(match => entriesById.get(match.id)?.name).filter((name): name is string => !!name);
+      const names = [...new Set([...exactNames, ...semanticNames])].slice(0, SEARCH_LIMIT);
       const result = { names, version: manifest.version, limit: SEARCH_LIMIT };
       context.waitUntil(cache().put(cacheKey, Response.json(result, { headers: { "Cache-Control": "public, max-age=3600" } })));
       return json(result);

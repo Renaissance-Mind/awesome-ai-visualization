@@ -20,7 +20,13 @@ assert.deepEqual((await (await post({ q: "Graphify" })).json()).names, result.na
 const newest = manifest.entries.at(-1).name;
 const newestResponse = await post({ q: newest });
 assert.equal(newestResponse.status, 200);
-assert((await newestResponse.json()).names.slice(0, 10).includes(newest), "The latest catalog entry must be searchable.");
+assert.equal((await newestResponse.json()).names[0], newest, "An exact project name must be the first search result.");
+const nameVariant = await post({ q: `  ${newest.toUpperCase()}  ` });
+assert.equal(nameVariant.status, 200);
+assert.equal((await nameVariant.json()).names[0], newest, "Exact names must tolerate case and surrounding whitespace.");
+const excludedName = await post({ q: newest, form: "not-a-catalog-form" });
+assert.equal(excludedName.status, 200);
+assert.deepEqual((await excludedName.json()).names, [], "Exact names must not bypass selected filters.");
 
 const filters = { q: "把数据表格转成交互式图表和仪表盘", source: "数据/表格", output: "图表/仪表盘", form: "MCP Server" };
 const filteredResponse = await post(filters);
