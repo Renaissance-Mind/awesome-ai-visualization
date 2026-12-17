@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-15T23:07:14+00:00",
-  "lastResearched": "2026-12-16",
+  "generatedAt": "2026-12-17T22:56:43+00:00",
+  "lastResearched": "2026-12-18",
   "sourceCatalog": "data/catalog.yml",
   "summary": {
-    "total": 910,
+    "total": 911,
     "openSource": 221,
     "saas": 81,
-    "modelApi": 280,
-    "examples": 1945,
-    "effectAssets": 2347,
-    "docs": 2290
+    "modelApi": 281,
+    "examples": 1946,
+    "effectAssets": 2349,
+    "docs": 2296
   },
   "facets": {
     "sourceTypes": {
       "论文/科研资料": 92,
       "PDF/文档": 266,
-      "文本/想法": 601,
+      "文本/想法": 602,
       "代码/技术描述": 196,
       "数据/表格": 386,
       "任意/多源": 172,
@@ -31,7 +31,7 @@
     },
     "toolForms": {
       "开源应用/框架": 221,
-      "研究原型": 15,
+      "研究原型": 16,
       "Agent Skill": 377,
       "Skill 集合": 91,
       "MCP Server": 299,
@@ -44,8 +44,8 @@
     "outputForms": {
       "图形摘要/信息图": 71,
       "架构图/流程图": 206,
-      "PPT/演示文稿": 386,
-      "SVG/PNG/PDF": 409,
+      "PPT/演示文稿": 387,
+      "SVG/PNG/PDF": 410,
       "网页/交互页面": 336,
       "问答/学习材料": 23,
       "报告/长文档": 133,
@@ -66,15 +66,15 @@
       "图表/渲染输出": 30
     },
     "dependencies": {
-      "本地语言环境": 777,
-      "模型 API": 280,
+      "本地语言环境": 778,
+      "模型 API": 281,
       "文档解析/OCR": 129,
-      "渲染/导出": 808,
-      "GPU/加速器": 25,
-      "模板/素材": 456,
+      "渲染/导出": 809,
+      "GPU/加速器": 26,
+      "模板/素材": 457,
       "Agent 宿主": 471,
-      "系统工具": 231,
-      "浏览器/账号": 208,
+      "系统工具": 232,
+      "浏览器/账号": 209,
       "存储/索引": 140,
       "MCP Client": 309,
       "外部检索/数据源": 189,
@@ -88,7 +88,7 @@
       "data-dashboard": 140,
       "diagram-generation": 107,
       "literature-map": 5,
-      "presentation-tools": 280,
+      "presentation-tools": 281,
       "rendering-primitive": 29,
       "video-generation": 31,
       "codebase-map": 54,
@@ -102,7 +102,7 @@
       "support_mindmap": 20,
       "docs": 44,
       "support_doc_parse": 24,
-      "presentation": 288,
+      "presentation": 289,
       "data": 133,
       "video": 32,
       "code": 61,
@@ -74915,6 +74915,104 @@
       "docsCount": 6,
       "examplesCount": 2,
       "effectAssetsCount": 3
+    },
+    {
+      "name": "SlidesWeaver",
+      "url": "https://github.com/William030422/WSDM27-SlidesWeaver",
+      "primaryUrl": "https://github.com/William030422/WSDM27-SlidesWeaver",
+      "homepage": null,
+      "category": "presentation-tools",
+      "surface": "research",
+      "dependencies": [
+        "本地语言环境",
+        "模型 API",
+        "GPU/加速器",
+        "系统工具",
+        "浏览器/账号",
+        "渲染/导出",
+        "模板/素材"
+      ],
+      "stars": 6,
+      "license": "unknown",
+      "updated": "2026-11-30",
+      "note": "Research framework combines language/vision agents and local diffusion composition proposals to turn JSON content/style requests into PPTX with native editable text. Topology First prioritizes composition and capacity-aware copy; Text First preserves committed copy/HTML geometry and additionally places generated visuals/holders as separate selectable raster objects, not native editable drawing internals. Live generation requires Conda/Python 3.11/CUDA, compatible NVIDIA GPU and local Z-Image-Turbo weights, plus APIMART chat/vision/image endpoint, supported models and API key. Setup also installs Node 22, Playwright Chromium and Poppler; host LibreOffice/fontconfig/Noto Latin+CJK fonts are separate rendering dependencies. No precise VRAM floor is documented. Real outputs include PPTX, LibreOffice PDF, preview montage and fit/render/quality diagnostics. Local diffusion does not make live generation offline: remote model/image calls transmit supplied content/visual context under provider policies. Bundled mock modes only test orchestration/export and do not evidence live synthesis quality. Inspect quality_status as well as completion: degraded can preserve output with unresolved render/fitting findings. Fixed raster aspect contracts apply; fonts/render versions affect parity. Root has no published LICENSE file and GitHub reports no license; verify reuse terms independently.",
+      "sourceTypes": [
+        "文本/想法"
+      ],
+      "toolForms": [
+        "研究原型"
+      ],
+      "outputForms": [
+        "PPT/演示文稿",
+        "SVG/PNG/PDF"
+      ],
+      "catalogSection": "main",
+      "readmeGroup": "presentation",
+      "docs": [
+        {
+          "kind": "docs",
+          "title": "Running guide",
+          "url": "https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/docs/running.md",
+          "source": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Architecture",
+          "url": "https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/docs/architecture.md",
+          "source": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Input request JSON (not generated output evidence)",
+          "url": "https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/examples/feedback.json",
+          "source": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Conda environment versions",
+          "url": "https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/environment.yml",
+          "source": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Validation limitations and quality status",
+          "url": "https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/RESULTS.md",
+          "source": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md"
+        },
+        {
+          "kind": "docs",
+          "title": "Paper supplementary appendix",
+          "url": "https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/Appendix.pdf",
+          "source": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md"
+        }
+      ],
+      "examples": [
+        {
+          "kind": "showcase",
+          "title": "Representative live slides and editable layers",
+          "url": "https://github.com/William030422/WSDM27-SlidesWeaver#two-generation-paths",
+          "source": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md"
+        }
+      ],
+      "effectAssets": [
+        {
+          "kind": "image",
+          "title": "SlidesWeaver examples with editable text, separate visual assets, illustrations, and backgrounds",
+          "url": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/docs/assets/teaser.webp",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md"
+        },
+        {
+          "kind": "image",
+          "title": "SlidesWeaver framework: shared planning, Topology First and Text First, visual synthesis, and editable assembly",
+          "url": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/docs/assets/overview.png",
+          "thumbnailUrl": null,
+          "source": "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md"
+        }
+      ],
+      "docsCount": 6,
+      "examplesCount": 1,
+      "effectAssetsCount": 2
     }
   ]
 }

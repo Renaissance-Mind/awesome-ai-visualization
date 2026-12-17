@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "model": "@cf/qwen/qwen3-30b-a3b-fp8",
-  "sourceLastResearched": "2026-12-16",
+  "sourceLastResearched": "2026-12-18",
   "entries": {
     "Paper2Any": {
       "name": "Paper2Any",
@@ -33820,9 +33820,45 @@
         "https://ruize-ma.github.io/Code2LiveDeck/",
         "https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md"
       ]
+    },
+    "SlidesWeaver": {
+      "name": "SlidesWeaver",
+      "url": "https://github.com/William030422/WSDM27-SlidesWeaver",
+      "sourceHash": "ac8bc2094ccdc1c8305827e5fdd81861f45503eb9e59ca04a26253b7c8998f52",
+      "generatedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "summary": "将 JSON 内容和样式请求转换为 PPTX 文件",
+      "explanation": "SlidesWeaver 是一个研究框架，结合语言和视觉代理，以及局部扩散组合提案，生成 PPTX 文件。它支持两种模式：Topology First 和 Text First，分别优先考虑组合和容量感知复制，以及保留提交的复制和 HTML 几何。",
+      "useCases": [
+        "生成 PPTX 文件",
+        "创建可编辑的文本和图像"
+      ],
+      "input": [
+        "文本/想法"
+      ],
+      "output": [
+        "PPT/演示文稿",
+        "SVG/PNG/PDF"
+      ],
+      "form": [
+        "研究原型"
+      ],
+      "requirements": [
+        "本地语言环境",
+        "模型 API",
+        "GPU/加速器",
+        "系统工具",
+        "浏览器/账号",
+        "渲染/导出",
+        "模板/素材"
+      ],
+      "originalDescription": "Research framework combines language/vision agents and local diffusion composition proposals to turn JSON content/style requests into PPTX with native editable text. Topology First prioritizes composition and capacity-aware copy; Text First preserves committed copy/HTML geometry and additionally places generated visuals/holders as separate selectable raster objects, not native editable drawing internals. Live generation requires Conda/Python 3.11/CUDA, compatible NVIDIA GPU and local Z-Image-Turbo weights, plus APIMART chat/vision/image endpoint, supported models and API key. Setup also installs Node 22, Playwright Chromium and Poppler; host LibreOffice/fontconfig/Noto Latin+CJK fonts are separate rendering dependencies. No precise VRAM floor is documented. Real outputs include PPTX, LibreOffice PDF, preview montage and fit/render/quality diagnostics. Local diffusion does not make live generation offline: remote model/image calls transmit supplied content/visual context under provider policies. Bundled mock modes only test orchestration/export and do not evidence live synthesis quality. Inspect quality_status as well as completion: degraded can preserve output with unresolved render/fitting findings. Fixed raster aspect contracts apply; fonts/render versions affect parity. Root has no published LICENSE file and GitHub reports no license; verify reuse terms independently.",
+      "sources": [
+        "https://github.com/William030422/WSDM27-SlidesWeaver",
+        "https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md"
+      ]
     }
   },
-  "generatedAt": "2026-12-15T23:09:14.399Z",
+  "generatedAt": "2026-12-17T22:58:10.272Z",
   "models": [
     "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
     "@cf/qwen/qwen3-30b-a3b-fp8"

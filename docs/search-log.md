@@ -1,8 +1,10 @@
 # Search Log
 
-Last researched: 2026-12-16.
+Last researched: 2026-12-18.
 
 This log records the discovery process used to seed the catalog. The goal is broad coverage with a clear audit trail, not a claim that every low-quality demo on GitHub has been included.
+
+Update on 2026-12-18: added SlidesWeaver from official README, running guide, Conda environment, validation limits, root tree and GitHub metadata (6 stars, updated Nov 30, no declared license). Recorded JSON content/style input, Topology First/Text First schedules, native text versus selectable raster boundaries, Python 3.11/Node 22/CUDA/NVIDIA/local Z-Image-Turbo and APIMART live generation, system render/font dependencies, cloud privacy, PPTX/PDF/montage and degraded quality state. No candidate or mock pipeline was run. Official paper figures provide preview evidence; bundled input JSON was classified as instructions, not a generated artifact. Targeted direct scraper fetched the README HTTP 200; curated two official research images and running/environment/validation/appendix links. Broader paper/video/diagram/skills discovery mainly overlapped existing tools or required further verification. Catalog coverage is 911.
 
 Update on 2026-12-16: added Code2LiveDeck after official README, package manifest, serving script, model card and current GitHub API verification (Apache-2.0, 16 stars). Recorded natural-language-to-interactive-HTML authoring with browser feedback, Python/Chromium/font/system requirements, compatible VLM/tool-calling endpoint, optional image API, remote/local privacy and model-generated command/trace boundaries. Model card four-GPU BF16 recipe is an example, not a fixed minimum; training data remains announced. No undocumented PPTX/PDF export claim. Initial scraper failed on stale local proxy; process-only NO_PROXY bypass fetched both official sources HTTP 200. Curated showcase/paper links, real research illustrations and setup/model/benchmark docs. Other discovery overlapped existing tools; web search transport failed, so research used official GitHub API and direct author sources. Coverage is 910. Candidate capabilities were source-verified, not runtime-tested.
 

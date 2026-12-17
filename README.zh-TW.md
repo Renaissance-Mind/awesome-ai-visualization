@@ -2,8 +2,8 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
-[![Catalog](https://img.shields.io/badge/catalog-910_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--16-brightgreen)](docs/search-log.md)
+[![Catalog](https://img.shields.io/badge/catalog-911_items-blue)](data/catalog.yml)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--18-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | 繁體中文 | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md)
 
@@ -24,11 +24,11 @@
 [![各類別每月新建 repo 數](public/activity/zh-TW/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/zh-TW/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-16)
+## Latest Refresh (2026-12-18)
 
 | 專案 | 本次更新 |
 | --- | --- |
-| [Code2LiveDeck](https://github.com/Ruize-Ma/Code2LiveDeck) | 透過程式碼、截圖與瀏覽器回饋產生互動 HTML 簡報；記錄 Python/Chromium、本機或遠端視覺模型服務、GPU 範例設定與執行紀錄隱私。 |
+| [SlidesWeaver](https://github.com/William030422/WSDM27-SlidesWeaver) | 結合本機擴散與遠端模型產生可編輯文字 PPTX 和算繪 PDF；記錄 NVIDIA/API/算繪相依、點陣圖編輯界線、品質狀態與未聲明授權。 |
 
 ## ✨ 推薦使用方式
 
@@ -646,6 +646,7 @@
 | [Oil Slide](https://github.com/oil-oil/oil-slide) [![Star](https://img.shields.io/github/stars/oil-oil/oil-slide?style=flat&logo=github&label=Star)](https://github.com/oil-oil/oil-slide/stargazers) | 文字/想法 / Office 文件 | Agent Skill | PPT/簡報 / 網頁/互動頁面 / 資訊圖/視覺報告 | Agent 宿主 / 本機語言環境 / 模型 API / 渲染/匯出 |
 | [Slide Sage](https://github.com/rhnfzl/slide-sage) [![Star](https://img.shields.io/github/stars/rhnfzl/slide-sage?style=flat&logo=github&label=Star)](https://github.com/rhnfzl/slide-sage/stargazers) | Text/ideas / Data/tables / Code/technical text / Office docs / PDF/docs / Web/search | Agent skill | Web/interactive page / SVG/PNG/PDF | Agent host / Browser/account / Local runtime / Rendering/export / External data sources |
 | [Code2LiveDeck](https://github.com/Ruize-Ma/Code2LiveDeck) [![Star](https://img.shields.io/github/stars/Ruize-Ma/Code2LiveDeck?style=flat&logo=github&label=Star)](https://github.com/Ruize-Ma/Code2LiveDeck/stargazers) | Text/ideas / Code/technical text | Research prototype / Open-source app/framework | Web/interactive page / SVG/PNG/PDF | Local runtime / Model API / Browser/account / Rendering/export / GPU/accelerator / System tools |
+| [SlidesWeaver](https://github.com/William030422/WSDM27-SlidesWeaver) [![Star](https://img.shields.io/github/stars/William030422/WSDM27-SlidesWeaver?style=flat&logo=github&label=Star)](https://github.com/William030422/WSDM27-SlidesWeaver/stargazers) | Text/ideas | Research prototype | PPT/deck / SVG/PNG/PDF | Local runtime / Model API / GPU/accelerator / System tools / Browser/account / Rendering/export / Templates/assets |
 | [PowerPoint Agent Skills by geekfujiwara](https://github.com/geekfujiwara/powerpoint-agent-skills) [![Star](https://img.shields.io/github/stars/geekfujiwara/powerpoint-agent-skills?style=flat&logo=github&label=Star)](https://github.com/geekfujiwara/powerpoint-agent-skills/stargazers) | Office documents / Text/ideas / Data/tables | Skill collection / Agent skill | PPT/deck / Architecture/flow diagram / Chart/dashboard | Agent host / Browser/account / Templates/assets |
 | [Open Presentation Format (OPF)](https://github.com/OpenPresentation/opf) [![Star](https://img.shields.io/github/stars/OpenPresentation/opf?style=flat&logo=github&label=Star)](https://github.com/OpenPresentation/opf/stargazers) | Text/ideas / Data/tables / DSL/code / Office documents | API/SDK/library / Skill collection / MCP server | PPT/deck / SVG/PNG/PDF / Structured data/Markdown | Agent host / Local runtime / Rendering/export / Templates/assets |
 | [deck](https://github.com/k1LoW/deck) [![Star](https://img.shields.io/github/stars/k1LoW/deck?style=flat&logo=github&label=Star)](https://github.com/k1LoW/deck/stargazers) | 文字/想法 / PDF/文件 / 網頁/搜尋結果 | API/SDK/庫 | PPT/簡報 | 本機語言環境 / 瀏覽器/帳號 / 外部檢索/資料源 / 渲染/匯出 / 範本/素材 |

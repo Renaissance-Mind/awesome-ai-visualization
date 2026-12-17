@@ -2,8 +2,8 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Homepage](https://img.shields.io/badge/Homepage-Visit-0ea5e9)](https://awesome-ai-visualization.renaissancemind.ai/)
-[![Catalog](https://img.shields.io/badge/catalog-910_items-blue)](data/catalog.yml)
-[![Last researched](https://img.shields.io/badge/last_researched-2026--12--16-brightgreen)](docs/search-log.md)
+[![Catalog](https://img.shields.io/badge/catalog-911_items-blue)](data/catalog.yml)
+[![Last researched](https://img.shields.io/badge/last_researched-2026--12--18-brightgreen)](docs/search-log.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | Türkçe | [Русский](README.ru.md)
 
@@ -26,11 +26,11 @@ Bazı proje adları, resmi terimler ve kısa açıklamalar arama kolaylığı ve
 [![Kategoriye göre aylık yeni depo sayısı](public/activity/tr/repos-created.svg)](https://awesome-ai-visualization.renaissancemind.ai/activity/tr/#repos-created)
 <!-- repository-activity:end -->
 
-## Latest Refresh (2026-12-16)
+## Latest Refresh (2026-12-18)
 
 | Proje | Güncelleme |
 | --- | --- |
-| [Code2LiveDeck](https://github.com/Ruize-Ma/Code2LiveDeck) | Kod, ekran görüntüleri ve tarayıcı geri bildirimiyle etkileşimli HTML sunumları oluşturur; Python/Chromium, VLM sunucusu, GPU örneği ve kayıt gizliliği koşulları belgelenmiştir. |
+| [SlidesWeaver](https://github.com/William030422/WSDM27-SlidesWeaver) | Yerel difüzyon ve uzak modellerle düzenlenebilir metinli PPTX ve PDF üretir; NVIDIA/API, işleme bağımlılıkları, raster sınırları, kalite durumları ve belirtilmemiş lisans kaydedildi. |
 
 ## ✨ Önerilen kullanım
 
@@ -648,6 +648,7 @@ Tools that turn text, documents, web pages, research material, or outlines into 
 | [Oil Slide](https://github.com/oil-oil/oil-slide) [![Star](https://img.shields.io/github/stars/oil-oil/oil-slide?style=flat&logo=github&label=Star)](https://github.com/oil-oil/oil-slide/stargazers) | Metin/fikirler / Office belgeleri | Agent Skill | PPT/sunum / Web/etkileşimli sayfa / İnfografik/görsel rapor | Agent host / Yerel runtime / Model API / Render/dışa aktarma |
 | [Slide Sage](https://github.com/rhnfzl/slide-sage) [![Star](https://img.shields.io/github/stars/rhnfzl/slide-sage?style=flat&logo=github&label=Star)](https://github.com/rhnfzl/slide-sage/stargazers) | Text/ideas / Data/tables / Code/technical text / Office docs / PDF/docs / Web/search | Agent skill | Web/interactive page / SVG/PNG/PDF | Agent host / Browser/account / Local runtime / Rendering/export / External data sources |
 | [Code2LiveDeck](https://github.com/Ruize-Ma/Code2LiveDeck) [![Star](https://img.shields.io/github/stars/Ruize-Ma/Code2LiveDeck?style=flat&logo=github&label=Star)](https://github.com/Ruize-Ma/Code2LiveDeck/stargazers) | Text/ideas / Code/technical text | Research prototype / Open-source app/framework | Web/interactive page / SVG/PNG/PDF | Local runtime / Model API / Browser/account / Rendering/export / GPU/accelerator / System tools |
+| [SlidesWeaver](https://github.com/William030422/WSDM27-SlidesWeaver) [![Star](https://img.shields.io/github/stars/William030422/WSDM27-SlidesWeaver?style=flat&logo=github&label=Star)](https://github.com/William030422/WSDM27-SlidesWeaver/stargazers) | Text/ideas | Research prototype | PPT/deck / SVG/PNG/PDF | Local runtime / Model API / GPU/accelerator / System tools / Browser/account / Rendering/export / Templates/assets |
 | [PowerPoint Agent Skills by geekfujiwara](https://github.com/geekfujiwara/powerpoint-agent-skills) [![Star](https://img.shields.io/github/stars/geekfujiwara/powerpoint-agent-skills?style=flat&logo=github&label=Star)](https://github.com/geekfujiwara/powerpoint-agent-skills/stargazers) | Office documents / Text/ideas / Data/tables | Skill collection / Agent skill | PPT/deck / Architecture/flow diagram / Chart/dashboard | Agent host / Browser/account / Templates/assets |
 | [Open Presentation Format (OPF)](https://github.com/OpenPresentation/opf) [![Star](https://img.shields.io/github/stars/OpenPresentation/opf?style=flat&logo=github&label=Star)](https://github.com/OpenPresentation/opf/stargazers) | Text/ideas / Data/tables / DSL/code / Office documents | API/SDK/library / Skill collection / MCP server | PPT/deck / SVG/PNG/PDF / Structured data/Markdown | Agent host / Local runtime / Rendering/export / Templates/assets |
 | [deck](https://github.com/k1LoW/deck) [![Star](https://img.shields.io/github/stars/k1LoW/deck?style=flat&logo=github&label=Star)](https://github.com/k1LoW/deck/stargazers) | Metin/fikirler / PDF/belgeler / Web/arama | API/SDK/kütüphane | PPT/sunum | Yerel runtime / Tarayıcı/hesap / Harici arama/veri / Render/dışa aktarma / Şablonlar/assetler |

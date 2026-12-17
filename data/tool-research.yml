@@ -1,4 +1,4 @@
-generated_at: '2026-12-15T23:07:14+00:00'
+generated_at: '2026-12-17T22:56:43+00:00'
 source_catalog: data/catalog.yml
 scope: Official project URLs, GitHub README/skill files, and catalog homepages. Stored as research data, not rendered in README.
 schema:
@@ -10,12 +10,12 @@ schema:
   official_links: All official links matching research keywords, including examples and docs.
   source_headings: README or page headings that mention examples, demos, docs, templates, papers, or tutorials.
 summary:
-  entries: 910
-  fetched_sources_ok: 1212
+  entries: 911
+  fetched_sources_ok: 1213
   fetched_sources_failed: 62
-  official_examples: 1945
-  official_effect_assets: 2347
-  official_docs: 2290
+  official_examples: 1946
+  official_effect_assets: 2349
+  official_docs: 2296
 entries:
 - name: Paper2Any
   category: paper-visualization
@@ -71777,3 +71777,107 @@ entries:
     title: Runtime benchmark
     url: https://github.com/ZUOHS/LiveDeckBench
     source: https://raw.githubusercontent.com/Ruize-Ma/Code2LiveDeck/HEAD/README.md
+
+- name: SlidesWeaver
+  category: presentation-tools
+  surface: research
+  primary_url: https://github.com/William030422/WSDM27-SlidesWeaver
+  dependencies:
+  - 本地语言环境
+  - 模型 API
+  - GPU/加速器
+  - 系统工具
+  - 浏览器/账号
+  - 渲染/导出
+  - 模板/素材
+  catalog_note: "Research framework combines language/vision agents and local diffusion composition proposals to turn JSON
+    content/style requests into PPTX with native editable text. Topology First prioritizes composition and
+    capacity-aware copy; Text First preserves committed copy/HTML geometry and additionally places generated
+    visuals/holders as separate selectable raster objects, not native editable drawing internals. Live generation
+    requires Conda/Python 3.11/CUDA, compatible NVIDIA GPU and local Z-Image-Turbo weights, plus APIMART
+    chat/vision/image endpoint, supported models and API key. Setup also installs Node 22, Playwright Chromium and
+    Poppler; host LibreOffice/fontconfig/Noto Latin+CJK fonts are separate rendering dependencies. No precise VRAM floor
+    is documented. Real outputs include PPTX, LibreOffice PDF, preview montage and fit/render/quality diagnostics. Local
+    diffusion does not make live generation offline: remote model/image calls transmit supplied content/visual context
+    under provider policies. Bundled mock modes only test orchestration/export and do not evidence live synthesis
+    quality. Inspect quality_status as well as completion: degraded can preserve output with unresolved render/fitting
+    findings. Fixed raster aspect contracts apply; fonts/render versions affect parity. Root has no published LICENSE
+    file and GitHub reports no license; verify reuse terms independently."
+  fetched_sources:
+  - kind: github_readme
+    url: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+    final_url: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+    status: 200
+    content_type: text/plain
+    title: "Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations"
+    bytes: 7268
+  official_examples:
+  - kind: showcase
+    title: Representative live slides and editable layers
+    url: https://github.com/William030422/WSDM27-SlidesWeaver#two-generation-paths
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  official_docs:
+  - kind: docs
+    title: Running guide
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/docs/running.md
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Architecture
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/docs/architecture.md
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Input request JSON (not generated output evidence)
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/examples/feedback.json
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Conda environment versions
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/environment.yml
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Validation limitations and quality status
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/RESULTS.md
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Paper supplementary appendix
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/Appendix.pdf
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  official_effect_assets:
+  - kind: image
+    title: SlidesWeaver examples with editable text, separate visual assets, illustrations, and backgrounds
+    url: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/docs/assets/teaser.webp
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: image
+    title: "SlidesWeaver framework: shared planning, Topology First and Text First, visual synthesis, and editable assembly"
+    url: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/docs/assets/overview.png
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  official_links:
+  - kind: showcase
+    title: Representative live slides and editable layers
+    url: https://github.com/William030422/WSDM27-SlidesWeaver#two-generation-paths
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Running guide
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/docs/running.md
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Architecture
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/docs/architecture.md
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Input request JSON (not generated output evidence)
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/examples/feedback.json
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Conda environment versions
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/environment.yml
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Validation limitations and quality status
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/RESULTS.md
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  - kind: docs
+    title: Paper supplementary appendix
+    url: https://github.com/William030422/WSDM27-SlidesWeaver/blob/HEAD/Appendix.pdf
+    source: https://raw.githubusercontent.com/William030422/WSDM27-SlidesWeaver/HEAD/README.md
+  source_headings:
+  - "Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations"
