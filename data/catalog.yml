@@ -24268,3 +24268,24 @@ entries:
   - SVG/PNG/PDF
   catalog_section: main
   readme_group: presentation
+- name: MartLLM
+  url: https://martllm.com/docs/mcp
+  homepage: https://martllm.com
+  category: video-generation
+  surface: mcp
+  dependencies:
+  - 模型 API
+  - MCP Client
+  stars: 1
+  license: proprietary
+  updated: '2026-12-23'
+  note: Hosted MCP server that reads a product or store page into structured JSON (name, price, description, up to 12 images), then renders product shots and short ad video from it across 340+ media models. Each call is priced first and a max_cost ceiling refuses one above it. Paid, prepaid from $5.
+  source_types:
+  - 网页/交互页面
+  tool_forms:
+  - MCP Server
+  output_forms:
+  - 视频/音频
+  - SVG/PNG/PDF
+  catalog_section: main
+  readme_group: video
